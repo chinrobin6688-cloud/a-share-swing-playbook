@@ -8,6 +8,8 @@
 
 [v0.3 规则审查与反例](docs/audit.md) · [如何检验筛选效果](docs/review.md)
 
+[二十年牛熊转折研究与风险检验](research/README.md) · [复算脚本](research/cycles.py)
+
 ## 三类推送各读一份文件
 
 均使用北京时间。GitHub 只保存规则，实际推送由定时任务执行。每次读取 main 上对应文件的最新完整版本。
