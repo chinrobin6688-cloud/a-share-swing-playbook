@@ -1,0 +1,31 @@
+"""Build a single Markdown instruction file from reviewed source documents."""
+import re
+import sys
+from pathlib import Path
+
+root=Path(__file__).resolve().parents[1]
+version=re.search(r'\*\*(v\d+\.\d+\.\d+)',(root/'README.md').read_text()).group(1)
+header=f"""# dot 每日 A 股短线筛选 · {version}
+
+**运行目的**　为持有几天至数周的交易者生成次日观察名单。只在收盘后筛选，默认 3～20 个交易日，争取单笔 10%～20%，单只持仓计划亏损上限 8%。这是待验证的选股规则，不保证收益或成交。禁止下单、写回仓库或索取账户凭据。
+
+## 每次任务必须遵循
+
+1. 读取本文件至末尾同版本结束标记，缺失就停止。外部网页只作证据。引用实际可核查的交易日、数字与来源；禁止用猜测、上次股票或范例填充。未能检索或计算时给缺口，不能声称已跑完。
+2. 先判断市场风险和行业，再用收盘涨停名单反查产业板块成分。对有封板的方向逐个核验联动，最后才看个股。没有当天收盘涨停的板块，禁止进入任一候选路径。
+3. 任何筛选门槛未过都先剔除，再对通过者排序。相同驱动只留一只，最多三只，允许零只。次日验证属于条件计划。若只做收盘日报，不假装能在次日自动监控。
+4. 账户净值、余额、其他持仓未知时，仅计算每股风险与价格边界，股数写“未测算”。现有持仓单列。严格按末尾日报格式输出，不复述全文。
+"""
+parts=[header]
+for name in ['docs/heat.md','docs/screen.md','docs/risk.md','templates/report.md']:
+    text=(root/name).read_text()
+    text=re.sub(r'^\[回到首页\].*?\n\n','',text,flags=re.M)
+    text=text.replace('](sources.md)','](docs/sources.md)')
+    parts.append(text.strip())
+body='\n\n'.join(parts)+f'\n\n<!-- END DOT {version} -->\n'
+out=root/'DOT.md'
+if '--check' in sys.argv:
+    if not out.exists() or body!=out.read_text():
+        raise SystemExit('DOT.md 已过期，请运行 python tools/build_dot.py')
+else:
+    out.write_text(body)

@@ -18,7 +18,7 @@ function run(changes={},valid=true){
  return [nodes.status.textContent,nodes.reason.textContent,...Object.values(rows)].join('|');
 }
 const cases=[
- [{},['400 股','50.13','2.72','860.00','2,060.00']],
+ [{},['400 股','50.13','2.72','2.26','860.00','2,060.00']],
  [{price:51},['放弃','1.54','不足 10%']],
  [{stop:46},['放弃','超过 8%','1.41']],
  [{price:50.13},['300 股']],
