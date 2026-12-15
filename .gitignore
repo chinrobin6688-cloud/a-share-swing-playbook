@@ -1,0 +1,4 @@
+private/
+*.local.csv
+.env
+.DS_Store
