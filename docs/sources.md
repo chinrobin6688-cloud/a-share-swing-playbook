@@ -14,3 +14,7 @@
 
 - [东方财富涨停板行情](https://quote.eastmoney.com/ztb/)分别展示涨停股池、昨日涨停股池和炸板股池。核对页面日期，不能把盘中触板或前一日封板算入 D。若页面无细项应换用可核验的同日历史收盘数据。
 - [上交所交易规则第 3.3.13 条](https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml)与[深交所交易规则第 3.3.13 条](https://docs.static.szse.cn/www/lawrules/rule/stock/trade/W020260424690713155663.pdf#page=13)包含价格涨跌幅限制、例外等规定。逐证券核对当日真实涨停价、是否有限制及交易状态，不使用固定百分比替代。
+
+## 风险判断口径
+
+参阅[中证全指指数编制方案](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/20231208175438-000985_Index_Methodology_cn.pdf)。中证全指覆盖范围与本手册的沪深涨跌家数统计范围不同。前者用于观察市场总体趋势，后者反映沪深个股参与度。红橙档位、均线窗口、回撤和恢复条件为个人假设。

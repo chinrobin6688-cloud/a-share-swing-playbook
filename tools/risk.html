@@ -17,7 +17,7 @@ dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600}aside small{color:
 @media(max-width:720px){article{grid-template-columns:1fr}section,aside{padding:16px}form{gap:10px}}
 </style>
 <main>
-<header><small>A 股短线波段选股手册　/　v0.4.0</small>
+<header><small>A 股短线波段选股手册　/　v0.5.0</small>
 <h1>这个价格，值得承担多少风险？</h1>
 <p>输入计划和账户余量，检查新开一笔仓位的上限。预填为虚构示例。所有计算均在本机完成。</p></header>
 <article><section><h2>01　交易假设</h2>
@@ -30,12 +30,12 @@ dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600}aside small{color:
 <label>费用与滑点（%）<input id="fee" type="number" min="0" max="7.99" step=".01" value=".30" required></label>
 <label>已有持仓风险（元）<input id="used" type="number" min="0" step=".01" value="0" required></label>
 <label>同一驱动市值（元）<input id="sector" type="number" min="0" step=".01" value="0" required></label>
-<label>市场档位<select id="budget"><option value="1">正常 1%</option><option value=".5">谨慎 0.5%</option><option value="0">不开仓</option></select></label>
+<label>市场档位<select id="budget"><option value="1">绿色 · 正常 1%</option><option value=".5">黄色 · 谨慎 0.5%</option><option value="0" selected>红 / 橙 / 灰 · 不开仓</option></select></label>
 <label>隔夜跌幅假设<select id="gap"><option value="10">10%</option><option value="20">20%</option></select></label>
 <button type="reset">恢复演练数字</button>
 </form></section>
 <aside aria-live="polite"><h2>02　计算结果</h2><output id="status"></output><p id="reason"></p><dl id="details"></dl>
-<small>仅检查价格与仓位。未检查板块涨停、热点证据、行情、公告、权限、形态或成交条件。冲击测试按拟买价下跌计算，并非损失上限。</small></aside></article>
+<small>先按市场风险规则核实档位。计算器默认不开仓，不自动读取市场。仅检查价格与仓位。未检查板块涨停、热点证据、行情、公告、权限、形态或成交条件。冲击测试按拟买价下跌计算，并非损失上限。</small></aside></article>
 <footer>限本版范围的普通 A 股新仓，每手按 100 股计算。已用风险按现有持仓从市价到退出价的风险加缓冲填入。同一驱动市值取同行业或同主题已持市值中较大者。单票上限 20%，同一驱动 30%，组合风险 3%。首次减仓空间至少 2R，费用 0.3% 时只接受含成本风险不超过 4.85% 的计划。跳空或无法卖出可能使实际亏损超过 8%。</footer>
 </main>
 <script>

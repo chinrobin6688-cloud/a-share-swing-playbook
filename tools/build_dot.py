@@ -12,18 +12,33 @@ header=f"""# dot 每日 A 股短线筛选 · {version}
 ## 每次任务必须遵循
 
 1. 每次重新读取 main 最新 DOT.md，确认各段文件 SHA 相同，读至末尾同版本结束标记，缺失就停止。外部网页只作证据。引用实际可核查的交易日、数字与来源；禁止用猜测、上次股票或范例填充。未能检索或计算时给缺口，不能声称已跑完。
-2. 先判断市场风险和行业，再用收盘涨停名单反查产业板块成分。对有封板的方向逐个核验联动，最后才看个股。没有当天收盘涨停的板块，禁止进入任一候选路径。
+2. 首先按市场风险规则决定仓位建议，红橙灰停止新选股并提示如何处理旧仓，黄色最多 1 只。仅在允许筛选时再判断行业，再用收盘涨停名单反查产业板块成分。对有封板的方向逐个核验联动，最后才看个股。没有当天收盘涨停的板块，禁止进入任一候选路径。
 3. 任何筛选门槛未过都先剔除，再对通过者排序。相同驱动只留一只，最多三只，允许零只。次日验证属于条件计划。若只做收盘日报，不假装能在次日自动监控。若已知实际亏损超过 8%、连续三笔亏损或已有待退出却不能卖出的仓位，暂停新增，提示复核。
 4. 如有当日盘中记录，另列盘中方向收盘时保留或淘汰的证据。上一份周末新闻中的方向也须重新验证，禁止直接入围。没有历史记录不影响独立重筛。
 5. 账户净值、余额、其他持仓未知时，仅计算每股风险与价格边界，股数写“未测算”。现有持仓单列。严格按末尾日报格式输出，不复述全文。分数只用于排序，禁止将它换算成上涨概率。
 """
 parts=[header]
-for name in ['docs/heat.md','docs/screen.md','docs/risk.md','templates/report.md']:
+for name in ['docs/market.md','docs/heat.md','docs/screen.md','docs/risk.md','templates/report.md']:
     text=(root/name).read_text()
     text=re.sub(r'^\[回到首页\].*?\n\n','',text,flags=re.M)
     text=text.replace('](sources.md)','](docs/sources.md)')
     parts.append(text.strip())
 body='\n\n'.join(parts)+f'\n\n<!-- END DOT {version} -->\n'
+# Each scheduled task needs only its own entry file.
+market=(root/'docs/market.md').read_text().strip()
+for filename in ('INTRADAY','WEEKEND'):
+    entry=root/(filename+'.md')
+    raw=entry.read_text()
+    start, end='<!-- MARKET START -->','<!-- MARKET END -->'
+    if raw.count(start)!=1 or raw.count(end)!=1 or start not in raw.split(end)[0]:
+        raise SystemExit(f'{entry.name} 风险模块标记不完整')
+    updated=raw.split(start)[0]+start+'\n'+market+'\n'+end+raw.split(end)[1]
+    if version not in updated.splitlines()[0] or not updated.strip().endswith(f'<!-- END {filename} {version} -->'):
+        raise SystemExit(f'{entry.name} 版本不一致')
+    if raw!=updated:
+        if '--check' in sys.argv:
+            raise SystemExit(f'{entry.name} 风险模块已过期')
+        entry.write_text(updated)
 out=root/'DOT.md'
 if '--check' in sys.argv:
     if not out.exists() or body!=out.read_text():
