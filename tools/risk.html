@@ -17,7 +17,7 @@ dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600}aside small{color:
 @media(max-width:720px){article{grid-template-columns:1fr}section,aside{padding:16px}form{gap:10px}}
 </style>
 <main>
-<header><small>A 股短线波段选股手册　/　v0.2.0</small>
+<header><small>A 股短线波段选股手册　/　v0.3.0</small>
 <h1>这个价格，值得承担多少风险？</h1>
 <p>输入计划和账户余量，检查新开一笔仓位的上限。预填为虚构示例。所有计算均在本机完成。</p></header>
 <article><section><h2>01　交易假设</h2>
@@ -36,7 +36,7 @@ dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600}aside small{color:
 </form></section>
 <aside aria-live="polite"><h2>02　计算结果</h2><output id="status"></output><p id="reason"></p><dl id="details"></dl>
 <small>仅检查价格与仓位。未检查板块涨停、热点证据、行情、公告、权限、形态或成交条件。冲击测试按拟买价下跌计算，并非损失上限。</small></aside></article>
-<footer>限本版范围的普通 A 股新仓，每手按 100 股计算。已用风险按现有持仓从市价到退出价的风险加缓冲填入。同一驱动市值取同行业或同主题已持市值中较大者。单票上限 20%，同一驱动 30%，组合风险 3%。跳空或无法卖出可能使实际亏损超过 8%。</footer>
+<footer>限本版范围的普通 A 股新仓，每手按 100 股计算。已用风险按现有持仓从市价到退出价的风险加缓冲填入。同一驱动市值取同行业或同主题已持市值中较大者。单票上限 20%，同一驱动 30%，组合风险 3%。首次减仓空间至少 2R，费用 0.3% 时只接受含成本风险不超过 4.85% 的计划。跳空或无法卖出可能使实际亏损超过 8%。</footer>
 </main>
 <script>
 'use strict';
@@ -50,21 +50,22 @@ function show(){
  const [E,C,P,S,T,f0,U,V,b,g]=Array.from(form.querySelectorAll('input,select'),i=>Number(i.value));
  if(!form.checkValidity()||!(S<P&&P<T)||C>E||V>E||C+V>E+1e-7){
  why.textContent='请补齐数字，确保失效价低于拟买价，拟买价低于压力位。无杠杆时，现金与同一驱动市值之和不能超过净值。';return;}
- const f=f0/100,R=P-S+P*f,G=T-P-P*f,ratio=G/R;
- const cap=Math.floor(Math.min(T/1.1,(T+2.5*S)/(3.5*(1+f)),S/(.92+f))*100+1e-8)/100;
+ const f=f0/100,R=P-S+P*f,G=Math.min(T,1.2*P)-P-P*f,ratio=G/R,first=(.1-f)*P/R;
+ const cap=Math.floor(Math.min(T/1.1,(T+2.5*S)/(3.5*(1+f)),S/(.92+f),S/(1+f-(.10-f)/2))*100+1e-8)/100;
  const B=Math.max(0,Math.min(E*b/100,E*.03-U)),A=Math.max(0,Math.min(C/(1+f),E*.2,E*.3-V));
  const lots=Math.floor(Math.min(B/R,A/P)/100+1e-10);
  const fail=[];
  if(!+b)fail.push('当前市场档位不开仓');
  if(T/P<1.1-1e-10)fail.push('至压力位空间不足 10%');
  if(R/P>.08+1e-10)fail.push('计划风险超过 8%');
- if(ratio<2.5-1e-10)fail.push('净盈亏比低于 2.5');
+ if(ratio<2.5-1e-10)fail.push('封顶净空间低于 2.5R');
+ if(first<2-1e-10)fail.push('涨 10% 时净空间低于 2R');
  if(!lots)fail.push('风险或资金余量不足一手');
  const N=fail.length?0:lots*100;
  out.textContent=N?'测算上限 '+N+' 股':'放弃这笔计划';
  if(N)out.className='';
  why.textContent=fail.join('。')||'通过数值检查，仍需核对买点与公告。';
- const rows=[['最高允许买价',fmt(cap)+' 元'],['至压力位空间',pct(T/P-1)],['含成本风险',pct(R/P)],['到压力位净盈亏比',fmt(ratio)],['到 10% 净盈亏比',fmt((.1-f)*P/R)],['每股风险',R.toFixed(3)+' 元'],['可用风险预算',fmt(B)+' 元'],['仓位市值',fmt(N*P)+' 元'],['计划损失',fmt(N*R)+' 元'],['占净值比例',pct(N*R/E)],['隔夜压力损失',fmt(N*P*(g/100+f))+' 元'],['压力损失占净值',pct(N*P*(g/100+f)/E)]];
+ const rows=[['最高允许买价',fmt(cap)+' 元'],['至压力位空间',pct(T/P-1)],['含成本风险',pct(R/P)],['净空间上限（最多计涨 20%）',fmt(ratio)+'R'],['涨 10% 时净空间',fmt(first)+'R'],['假设减半后余仓保本',fmt(first/2)+'R'],['每股风险',R.toFixed(3)+' 元'],['可用风险预算',fmt(B)+' 元'],['仓位市值',fmt(N*P)+' 元'],['计划损失',fmt(N*R)+' 元'],['占净值比例',pct(N*R/E)],['隔夜压力损失',fmt(N*P*(g/100+f))+' 元'],['压力损失占净值',pct(N*P*(g/100+f)/E)]];
  for(const [k,v] of rows){const row=document.createElement('div');for(const [tag,t] of [['dt',k],['dd',v]]){let e=document.createElement(tag);e.textContent=t;row.append(e)}list.append(row)}
 }
 form.addEventListener('input',show);form.addEventListener('reset',()=>setTimeout(show,0));show();

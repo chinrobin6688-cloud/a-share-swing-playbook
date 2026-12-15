@@ -33,16 +33,18 @@ def summarize(day):
     seals = sorted(k for k,(c,u,_) in members.items() if c==u)
     peers = sorted(k for k,(c,u,r) in members.items() if c<u and r>=3)
     breadth = sum(r>0 for c,u,r in members.values()) / len(members)
-    return seals,peers,breadth,sorted(members)
+    rest = [r for c,u,r in members.values() if c<u]
+    counts = dict(up=sum(r>0 for r in rest),down=sum(r<0 for r in rest),flat=rest.count(0))
+    return seals,peers,breadth,sorted(members),counts,{k:v[2] for k,v in members.items()}
 
 def board(y,d):
     """Same board, consecutive exchange dates confirmed by caller. pct is in points."""
     try:
         if not y['board'] or y['board']!=d['board'] or date.fromisoformat(y['date'])>=date.fromisoformat(d['date']):
             raise ValueError("date/board")
-        today,peers,breadth,members=summarize(d)
-        before=summarize(y)[0]
-        out=dict(y=before,d=today,peers=peers,breadth=breadth,members=members,
+        today,peers,breadth,members,rest,d_rates=summarize(d)
+        before,_,_,previous,_,y_rates=summarize(y)
+        out=dict(rest=rest,previous=previous,y=before,d=today,peers=peers,breadth=breadth,members=members,
                  board=d["board"],date=d["date"],prev=y["date"])
         if not today:
             return dict(out,status='exclude',reason='仅昨日涨停' if before else '无涨停')
@@ -58,8 +60,13 @@ def board(y,d):
         checks=sum((change>max(0,benchmark),breadth>=.55,ratio>=1.2))
         if checks<2:
             return dict(out,status='exclude',reason='联动不足')
-        return dict(out,status='pass',points=(10 if checks==3 else 5)+5*(len(today)>=2)+5*bool(before),
-                    reason='连续活跃' if before else '新出现')
+        if rest['up'] <= rest['down']:
+            return dict(out,status='exclude',reason='扩散不足')
+        trend = '新出现' if not before else ('扩散' if len(today)>len(before)
+                 else '持平' if len(today)==len(before) else '收缩')
+        out.update(d_rates=d_rates,y_rates=y_rates,d_index=change,y_index=number(y['pct']))
+        return dict(out,status='pass',points=(10 if checks==3 else 5)+5*(len(today)>=2)
+                    +5*(0<len(before)<=len(today)),reason=trend)
     except (KeyError,TypeError,ValueError,InvalidOperation,AttributeError,OverflowError):
         return dict(status='unknown',reason='板块数据缺失或冲突')
 
@@ -79,17 +86,23 @@ def path(result,stock):
         d,y=stock['d'],stock['y']
         if d['date']!=result['date'] or y['date']!=result['prev']:
             return '待核实'
-        if number(d['high'])==number(d['low']):
+        code=stock['code']
+        if (d['pct'] != result['d_rates'][code] or d['sector_pct'] != result['d_index']
+            or y['sector_pct'] != result['y_index']
+            or (code in result['previous'] and y['pct'] != result['y_rates'][code])):
+            return '待核实'
+        hot_d,hot_y=recent(d),recent(y)
+        if d['high']==d['low']:
             return '一字线不入选'
-        if recent(d):
+        if hot_d:
             return '近期热门·D'
-        if recent(y) and 2*d['close']>=y['high']+y['low']:
+        if hot_y and stock['code'] in result['previous'] and 2*d['close']>=y['high']+y['low']:
             return '近期热门·Y'
         event=stock.get("event")
         if not event:
             return '缺乏个股热度'
         if (event['verified'] is True and type(event['offset']) is int and 1<=event['offset']<=5
-            and event['source'] and event['link_evidence'] and event['invalid_if']
+            and all(isinstance(event[k],str) and event[k].strip() for k in ('source','link_evidence','invalid_if'))
             and d['close']>max(y['close'],number(d['ma5']))
             and (d['vol_ratio']>=1.2 or stock.get('pullback') is True)):
             return '未来事件'
