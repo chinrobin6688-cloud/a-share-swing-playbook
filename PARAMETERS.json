@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version": "v0.7.0",
+  "cycle": {
+    "start": "2026-12-17",
+    "trading_days": 10,
+    "timezone": "Asia/Shanghai",
+    "review_slot": "18:30",
+    "non_overlapping": true
+  },
+  "authorization": {
+    "automatic_rule_changes": false,
+    "automatic_rollback": false,
+    "automatic_data_append": true,
+    "data_branch": "learning-data",
+    "protected_branch": "main",
+    "user_approval_required_for_all_rule_changes": true
+  },
+  "validation": {
+    "historical_years": [
+      3,
+      5
+    ],
+    "minimum_mature_oos_samples": 100,
+    "minimum_signal_days": 30,
+    "holdout_fraction": 0.2,
+    "proposed_shadow_trading_days": 20
+  },
+  "max_proposals_per_cycle": 3,
+  "notes": "No strategy parameters overridden by this file. All current strategy thresholds remain in reviewed entry/source files."
+}

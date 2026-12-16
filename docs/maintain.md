@@ -1,8 +1,9 @@
 # 怎样给 dot 更新规则
 
+0. 所有规则变更（含报告、参数和回退）须先有用户对具体提案的明确确认；定时任务不得写main。核对 EVOLUTION.md。
 1. 修改[热点规则](heat.md)、[个股形态](screen.md)、[风险规则](risk.md)或[日报格式](../templates/report.md)。只改 README 不会改变 dot 的筛选规则。
 2. 调整版本时一起改首页版本、版本记录与相关示例。若改热度条件，请同步核对 [Python 检查函数](../tools/heat.py) 与 [边界测试](../tests/test_heat.py)。若改仓位公式，检查离线计算器。
-3. 在根目录运行以下命令，连同生成的 DOT.md 一起提交。可直接让助手按这套流程完成。dot 每次只需读取 main 上的 DOT.md，不依赖 Python 或本地环境。
+3. 在根目录运行以下命令，连同生成的 DOT.md 一起提交。可直接让助手按这套流程完成。dot 每次读取同一main提交上的入口、EVOLUTION.md与DATA_SCHEMA.md，不依赖Python。构建头部源为docs/dot-header.md，维护时同步README版本及三个入口末尾。
 
 ```sh
 python tools/build_dot.py
@@ -24,3 +25,6 @@ node --test tests/risk.test.cjs
 - 单元测试只测判断一致性，模拟数据不验证行情渠道、收益或 dot 的访问权。完整回测另按[复盘方法](review.md)执行。
 
 [风险核验函数](../tools/market.py)只处理已核实的快照，不抓行情。示例见[边界测试](../tests/test_market.py)。涨跌幅、最低点相对昨收变幅和上涨占比按百分数值填入，跌 2% 填 -2，上涨家数占 40% 填 40。未核实或过时字段传入 None。传给 assess 的 completed 为最近两个完整交易日各自的快照，盘中不含今天，收盘后包含今天。每个 Snapshot 的 down、up、prev_down 分别填同口径 L、U、Lprev。earlier 填当日此前最严的原始触发（红、橙或空字符串）。有未分级的预警时可继续传 earlier_alert=True，保守不降级。prior15 为同日向前15个交易分钟的实测快照。仅在能核实两点时序、最近触发早于两点且期间未见再触发时传 clean_window=True。包括历史收盘在内，逐日单独提供这些证据。raw 记录原始信号，independent 复核当日，assess 再叠加两日限制。函数返回颜色与新候选上限，周末另强制为零。定时任务只读对应 Markdown，不要求运行 Python。
+
+
+十交易日周期的自动化只允许追加learning-data脱敏记录；不自动执行构建发布、改规则或回退。
