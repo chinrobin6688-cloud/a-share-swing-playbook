@@ -1,0 +1,1055 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-16/1830.json",
+  "date": "2026-12-16",
+  "slot": "1830",
+  "created_at": "2026-12-16T10:37:00.774Z",
+  "as_of": "2026-12-16T15:00:00+08:00",
+  "rules_commit": "f1e2f1420d9643480338db4232698d9769062261",
+  "rules_blob": "79d30ebe2a8870b2bab60b4b6f6a32ebe8244b6e",
+  "rules_version": "v0.7.0",
+  "coverage": {
+    "expected": null,
+    "verified": 35,
+    "missing": null,
+    "reason": "5细分35只时点初筛，其中16只有效日线技术计算，非全市场；申万31/31当日。"
+  },
+  "sources": [
+    {
+      "url": "https://quote.eastmoney.com/ztb/",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "池与腾讯逐股实际限价交叉"
+    },
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/day/query?code=sh000985",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "分时"
+    },
+    {
+      "url": "https://m.thepaper.cn/newsDetail_forward_34712164",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "含北交所广度代理，报道15:27"
+    },
+    {
+      "url": "https://www.swsresearch.com/institute-sw/",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "一级行业"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612163956210340.html",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "美东12/15收盘，北京06:27报"
+    },
+    {
+      "url": "https://www.ieee-ras.org/events/2026-12-16/",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "预定产业活动而非订单"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "indices": [
+        {
+          "n": "中证全指",
+          "c": 4989.18,
+          "r": -0.08,
+          "gap": -0.65,
+          "id": 0.57,
+          "low": -0.84,
+          "ma20": 4929.74,
+          "prev20": 4932.14,
+          "ma60": 5206.25,
+          "prev60": 5273.67,
+          "dd20": 2.01,
+          "dd60": 15.77,
+          "day5": 0.55
+        },
+        {
+          "n": "上证指数",
+          "c": 3622.14,
+          "r": -0.15,
+          "gap": -0.53,
+          "id": 0.38,
+          "low": -0.58,
+          "ma20": 3603.81,
+          "prev20": 3598.86,
+          "ma60": 3692.34,
+          "prev60": 3715,
+          "dd20": 1.42,
+          "dd60": 8.35,
+          "day5": -0.36
+        },
+        {
+          "n": "深证成指",
+          "c": 10806.19,
+          "r": 0.32,
+          "gap": -0.72,
+          "id": 1.05,
+          "low": -0.85,
+          "ma20": 10674.86,
+          "prev20": 10692.31,
+          "ma60": 11519.52,
+          "prev60": 11747.49,
+          "dd20": 3.12,
+          "dd60": 21.3,
+          "day5": 1.3
+        },
+        {
+          "n": "创业板指",
+          "c": 2359.21,
+          "r": 1.29,
+          "gap": -0.86,
+          "id": 2.17,
+          "low": -1.13,
+          "ma20": 2340.23,
+          "prev20": 2349.84,
+          "ma60": 2635.04,
+          "prev60": 2716.4,
+          "dd20": 7.2,
+          "dd60": 30.61,
+          "day5": 2.38
+        },
+        {
+          "n": "中证1000",
+          "c": 6192.54,
+          "r": -0.05,
+          "gap": -0.74,
+          "id": 0.69,
+          "low": -1.06,
+          "ma20": 6027.01,
+          "prev20": 6042.96,
+          "ma60": 6560.57,
+          "prev60": 6671.97,
+          "dd20": 1.95,
+          "dd60": 20.26,
+          "day5": 1.25
+        }
+      ],
+      "risk": "orange",
+      "formal_candidates": 0,
+      "research_qualified": null,
+      "overnight_simulated": 0,
+      "breadth": null,
+      "breadth_proxy": {
+        "up": 1512,
+        "down": 3942,
+        "scope": "沪深北 Wind转引"
+      },
+      "U": 32,
+      "L": 25,
+      "E": false,
+      "broken": 21,
+      "overnight_US_pct": {
+        "nasdaq": -0.87,
+        "sp500": -1.3,
+        "dow": -1.62,
+        "sox": -0.52,
+        "hxc": -1.2
+      },
+      "recovery": "12/15独立橙；12/16收盘广度代理低于45%，14:45沪深同口径广度与E缺证"
+    },
+    "boards": [
+      {
+        "code": "BK1145",
+        "vendor": "Eastmoney",
+        "close_metrics": {
+          "r": [
+            3.1751566705302325,
+            7.1701135586821785,
+            8.301069725480081,
+            5.820513595470533
+          ],
+          "m": [
+            2009.3139999999999,
+            1954.4189999999999,
+            1887.3029999999999
+          ],
+          "sl": [
+            109.78999999999996,
+            58.888999999999896,
+            16.934999999999945
+          ],
+          "sl3": [
+            92.49199999999996,
+            17.916999999999916
+          ],
+          "delta20": 0.9054367910485972,
+          "since20": 0.007783840241444739,
+          "v": 1.7371106580565645,
+          "a20": 23066183953,
+          "p": 2100.77,
+          "A": 2062.63,
+          "a": 1794.58,
+          "C": 2062.63,
+          "c": 1890.64
+        },
+        "observed_members": 42,
+        "eligible_sample": 36,
+        "up": 28,
+        "down": 6,
+        "verified_pool_seals": [
+          "300508",
+          "002472",
+          "603728",
+          "002979"
+        ],
+        "score": null,
+        "gap": "公告、产业驱动、历史成员或完整扩散评分未核齐"
+      },
+      {
+        "code": "BK1136",
+        "vendor": "Eastmoney",
+        "close_metrics": {
+          "r": [
+            1.741253450280933,
+            3.1405023241279695,
+            2.487967706877825,
+            -5.78391493613073
+          ],
+          "m": [
+            2857.558,
+            2875.072,
+            2804.5275
+          ],
+          "sl": [
+            -35.02799999999979,
+            -15.228999999999814,
+            13.434500000000298
+          ],
+          "sl3": [
+            21.583999999999833,
+            -50.096000000000004
+          ],
+          "delta20": 0.4813347315908212,
+          "since20": 0.0036678520054462815,
+          "v": 1.1487560723424883,
+          "a20": 172606075060.5,
+          "p": 2904.55,
+          "A": 3156.97,
+          "a": 2732.52,
+          "C": 2958.96,
+          "c": 2739.68
+        },
+        "observed_members": 134,
+        "eligible_sample": 99,
+        "up": 74,
+        "down": 25,
+        "verified_pool_seals": [
+          "600103",
+          "000818"
+        ],
+        "score": null,
+        "gap": "公告、产业驱动、历史成员或完整扩散评分未核齐"
+      },
+      {
+        "code": "BK1766",
+        "vendor": "Eastmoney",
+        "close_metrics": {
+          "r": [
+            2.1751752166880856,
+            4.273576620710817,
+            4.706757331066713,
+            0.01319301379176796
+          ],
+          "m": [
+            957.364,
+            952.79,
+            944.913
+          ],
+          "sl": [
+            9.148000000000025,
+            -3.3600000000000136,
+            -13.966999999999985
+          ],
+          "sl3": [
+            14.734000000000037,
+            -7.633000000000038
+          ],
+          "delta20": -1.4565951943934619,
+          "since20": 0.0008733291423419498,
+          "v": 1.3743383601242238,
+          "a20": 11017041488.25,
+          "p": 985.5,
+          "A": 998.25,
+          "a": 910.78,
+          "C": 971.58,
+          "c": 919.84
+        },
+        "observed_members": 19,
+        "eligible_sample": 15,
+        "up": 11,
+        "down": 4,
+        "verified_pool_seals": [
+          "000676",
+          "002045"
+        ],
+        "score": null,
+        "gap": "公告、产业驱动、历史成员或完整扩散评分未核齐"
+      },
+      {
+        "code": "BK1173",
+        "vendor": "Eastmoney",
+        "close_metrics": null,
+        "observed_members": 39,
+        "eligible_sample": 38,
+        "up": 30,
+        "down": 8,
+        "verified_pool_seals": [
+          "000546"
+        ],
+        "score": null,
+        "gap": "公告、产业驱动、历史成员或完整扩散评分未核齐"
+      },
+      {
+        "code": "BK1326",
+        "vendor": "Eastmoney",
+        "close_metrics": {
+          "r": [
+            0.35954733376259984,
+            2.1520273485366115,
+            0.8901298320293405,
+            -1.499796683014476
+          ],
+          "m": [
+            39433.972,
+            39259.433,
+            37423.396
+          ],
+          "sl": [
+            349.07800000000134,
+            1059.7350000000006,
+            878.1260000000038
+          ],
+          "sl3": [
+            283.33000000000175,
+            -173.6690000000017
+          ],
+          "delta20": 2.4028444720753273,
+          "since20": 0.005617484332990363,
+          "v": 0.9020327488449176,
+          "a20": 43983211298.6,
+          "p": 39823.12,
+          "A": 44141.84,
+          "a": 36697.71,
+          "C": 44141.84,
+          "c": 37677.47
+        },
+        "observed_members": 27,
+        "eligible_sample": 11,
+        "up": 3,
+        "down": 8,
+        "verified_pool_seals": [],
+        "score": null,
+        "gap": "公告、产业驱动、历史成员或完整扩散评分未核齐"
+      },
+      {
+        "code": "BK0968",
+        "vendor": "Eastmoney",
+        "close_metrics": null,
+        "observed_members": 100,
+        "eligible_sample": 77,
+        "up": 16,
+        "down": 54,
+        "verified_pool_seals": [],
+        "score": null,
+        "gap": "公告、产业驱动、历史成员或完整扩散评分未核齐"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "603667",
+        "board": "BK1145",
+        "role": null,
+        "close_return_pct": 4.9,
+        "amount_cny": 4901221562,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002050",
+        "board": "BK1145",
+        "role": null,
+        "close_return_pct": 4.53,
+        "amount_cny": 4568491406.12,
+        "qfq_return_pct": [
+          4.5269,
+          7.1236,
+          6.5496,
+          2.5208
+        ],
+        "volume_ratio": 2.4146,
+        "distance_ma20_pct": 6.6973,
+        "research_path": null,
+        "technical_path_signal": [
+          "T"
+        ],
+        "reject_reason": [
+          "关键公告、产业及流动性和评分未闭合"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002472",
+        "board": "BK1145",
+        "role": null,
+        "close_return_pct": 10.01,
+        "amount_cny": 4045928053,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "601689",
+        "board": "BK1145",
+        "role": null,
+        "close_return_pct": 7.76,
+        "amount_cny": 3370291999,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300115",
+        "board": "BK1145",
+        "role": null,
+        "close_return_pct": 2.94,
+        "amount_cny": 2524095299.44,
+        "qfq_return_pct": [
+          2.9444,
+          5.3484,
+          5.2691,
+          -0.4626
+        ],
+        "volume_ratio": 1.7381,
+        "distance_ma20_pct": 9.2407,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "不在MA20允许区间或低于MA5"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002031",
+        "board": "BK1145",
+        "role": null,
+        "close_return_pct": 1.76,
+        "amount_cny": 2045603678.92,
+        "qfq_return_pct": [
+          1.7647,
+          13.0719,
+          12.8261,
+          10.661
+        ],
+        "volume_ratio": 4.6878,
+        "distance_ma20_pct": 11.95,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "累计涨幅超限",
+          "不在MA20允许区间或低于MA5"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002164",
+        "board": "BK1145",
+        "role": null,
+        "close_return_pct": 0.12,
+        "amount_cny": 1740754103.12,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300308",
+        "board": "BK1136",
+        "role": null,
+        "close_return_pct": 6.41,
+        "amount_cny": 20625820349.22,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300502",
+        "board": "BK1136",
+        "role": null,
+        "close_return_pct": 5.37,
+        "amount_cny": 18047043709.1,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002384",
+        "board": "BK1136",
+        "role": null,
+        "close_return_pct": 4.06,
+        "amount_cny": 9047281176.07,
+        "qfq_return_pct": [
+          4.0615,
+          6.0069,
+          5.1684,
+          -13.4261
+        ],
+        "volume_ratio": 1.3984,
+        "distance_ma20_pct": 0.602,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002475",
+        "board": "BK1136",
+        "role": null,
+        "close_return_pct": 3.54,
+        "amount_cny": 4835617190.71,
+        "qfq_return_pct": [
+          3.5371,
+          5.9665,
+          2.6629,
+          -4.4144
+        ],
+        "volume_ratio": 1.4434,
+        "distance_ma20_pct": -0.0822,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300570",
+        "board": "BK1136",
+        "role": null,
+        "close_return_pct": 1.07,
+        "amount_cny": 3698898258.11,
+        "qfq_return_pct": [
+          1.0744,
+          -1.7677,
+          -4.9921,
+          9.4126
+        ],
+        "volume_ratio": 0.915,
+        "distance_ma20_pct": 9.3463,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "不在MA20允许区间或低于MA5"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "603083",
+        "board": "BK1136",
+        "role": null,
+        "close_return_pct": 7.54,
+        "amount_cny": 3683698842,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002579",
+        "board": "BK1136",
+        "role": null,
+        "close_return_pct": 5.96,
+        "amount_cny": 2917172539.63,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "603893",
+        "board": "BK1766",
+        "role": null,
+        "close_return_pct": 0.73,
+        "amount_cny": 4337246633,
+        "qfq_return_pct": [
+          0.7303,
+          5.7351,
+          1.0994,
+          -4.0987
+        ],
+        "volume_ratio": 0.9519,
+        "distance_ma20_pct": 4.0381,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002241",
+        "board": "BK1766",
+        "role": null,
+        "close_return_pct": 3.86,
+        "amount_cny": 2742219665.02,
+        "qfq_return_pct": [
+          3.8621,
+          6.0066,
+          5.5114,
+          3.1507
+        ],
+        "volume_ratio": 2.1274,
+        "distance_ma20_pct": 2.6188,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "000676",
+        "board": "BK1766",
+        "role": null,
+        "close_return_pct": 10.05,
+        "amount_cny": 616227767.95,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "603068",
+        "board": "BK1766",
+        "role": null,
+        "close_return_pct": -0.31,
+        "amount_cny": 367311955,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "603296",
+        "board": "BK1766",
+        "role": null,
+        "close_return_pct": -0.6,
+        "amount_cny": 361077263,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002045",
+        "board": "BK1766",
+        "role": null,
+        "close_return_pct": 9.98,
+        "amount_cny": 306612894.44,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300793",
+        "board": "BK1766",
+        "role": null,
+        "close_return_pct": 4.97,
+        "amount_cny": 283538544.46,
+        "qfq_return_pct": [
+          4.97,
+          6.6144,
+          6.7073,
+          1.3234
+        ],
+        "volume_ratio": 3.4498,
+        "distance_ma20_pct": 4.988,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300750",
+        "board": "BK1173",
+        "role": null,
+        "close_return_pct": 0.42,
+        "amount_cny": 6152657512.15,
+        "qfq_return_pct": [
+          0.4189,
+          -0.0872,
+          3.2969,
+          -3.1203
+        ],
+        "volume_ratio": 0.7045,
+        "distance_ma20_pct": -2.9449,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "601899",
+        "board": "BK1173",
+        "role": null,
+        "close_return_pct": 0.08,
+        "amount_cny": 2383650335,
+        "qfq_return_pct": [
+          0.0812,
+          -0.4443,
+          -0.6048,
+          1.6076
+        ],
+        "volume_ratio": 0.5839,
+        "distance_ma20_pct": 1.1261,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "不在MA20允许区间或低于MA5"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300390",
+        "board": "BK1173",
+        "role": null,
+        "close_return_pct": 3.99,
+        "amount_cny": 1754026233.4,
+        "qfq_return_pct": [
+          3.9904,
+          6.1562,
+          7.4063,
+          -1.3098
+        ],
+        "volume_ratio": 2.1914,
+        "distance_ma20_pct": 5.0876,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "603799",
+        "board": "BK1173",
+        "role": null,
+        "close_return_pct": 1.42,
+        "amount_cny": 1435726880,
+        "qfq_return_pct": [
+          1.4184,
+          2.3866,
+          4.3161,
+          2.7237
+        ],
+        "volume_ratio": 1.1739,
+        "distance_ma20_pct": 5.8426,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002460",
+        "board": "BK1173",
+        "role": null,
+        "close_return_pct": 1.84,
+        "amount_cny": 1303814190.18,
+        "qfq_return_pct": [
+          1.8419,
+          2.8503,
+          3.565,
+          -0.9249
+        ],
+        "volume_ratio": 1.8503,
+        "distance_ma20_pct": 2.2749,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002240",
+        "board": "BK1173",
+        "role": null,
+        "close_return_pct": 3.87,
+        "amount_cny": 1193679951.9,
+        "qfq_return_pct": [
+          3.8653,
+          5.6148,
+          8.2902,
+          3.4653
+        ],
+        "volume_ratio": 2.201,
+        "distance_ma20_pct": 8.1438,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "不在MA20允许区间或低于MA5"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "000792",
+        "board": "BK1173",
+        "role": null,
+        "close_return_pct": 0.46,
+        "amount_cny": 1100478222.07,
+        "qfq_return_pct": [
+          0.457,
+          3.3333,
+          1.7677,
+          5.5895
+        ],
+        "volume_ratio": 0.9842,
+        "distance_ma20_pct": 6.0364,
+        "research_path": null,
+        "technical_path_signal": [],
+        "reject_reason": [
+          "未取得完整路径证据"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "002371",
+        "board": "BK1326",
+        "role": null,
+        "close_return_pct": -0.39,
+        "amount_cny": 7139983720.63,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "300604",
+        "board": "BK1326",
+        "role": null,
+        "close_return_pct": -1.42,
+        "amount_cny": 3805859065.29,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "301583",
+        "board": "BK1326",
+        "role": null,
+        "close_return_pct": -2.36,
+        "amount_cny": 1321866019.78,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "603690",
+        "board": "BK1326",
+        "role": null,
+        "close_return_pct": 5.41,
+        "amount_cny": 1045278747,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "603061",
+        "board": "BK1326",
+        "role": null,
+        "close_return_pct": -2.43,
+        "amount_cny": 1027650184,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "301629",
+        "board": "BK1326",
+        "role": null,
+        "close_return_pct": 11.59,
+        "amount_cny": 839486807.12,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      },
+      {
+        "code": "301717",
+        "board": "BK1326",
+        "role": null,
+        "close_return_pct": -0.27,
+        "amount_cny": 741153382.78,
+        "qfq_return_pct": null,
+        "volume_ratio": null,
+        "distance_ma20_pct": null,
+        "research_path": null,
+        "technical_path_signal": null,
+        "reject_reason": [
+          "前瞻当日收益门槛；风向标需另验"
+        ],
+        "research_score": null,
+        "formal_status": "risk_blocked"
+      }
+    ],
+    "news": [
+      {
+        "topic": "IEEE ROBIO 12月16日议程",
+        "source": "https://www.ieee-ras.org/events/2026-12-16/",
+        "note": "议程不是订单；不给因果权重"
+      }
+    ],
+    "audit": {
+      "phase": "cycle_not_started",
+      "formal_status": "risk_blocked",
+      "research_status": "partial_not_confirmed",
+      "phase_start": "2026-12-17",
+      "gaps": "同口径历史广度、外围配对、完整风险公告、板块分数、近5日全量封板、12月15日规范历史信号尚缺；本轮后续标签未到期"
+    }
+  }
+}
