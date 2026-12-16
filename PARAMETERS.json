@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.8.0",
+  "version": "v0.8.1",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -57,5 +57,28 @@
         "risk": 10
       }
     }
+  },
+  "report_v081": {
+    "homepage_sections": 5,
+    "folded_audit": true,
+    "allow_repeated_qualified_recommendations": true,
+    "require_fresh_requalification": true,
+    "continuity_score_bonus": 0,
+    "max_unqualified_pending_materials": 3,
+    "metric_definitions": {
+      "V5": "volume/current comparable prior-5 mean volume",
+      "A5": "amount/current comparable prior-5 mean amount",
+      "separate": true
+    },
+    "historical_review": "original_full_denominator_first",
+    "checkpoints": [
+      "09:00",
+      "09:25 (manual/retrospective only)",
+      "10:00",
+      "11:00",
+      "13:30",
+      "14:30"
+    ],
+    "changes_schedule": false
   }
 }
