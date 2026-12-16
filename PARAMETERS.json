@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.8.3",
+  "version": "v0.8.4",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -94,6 +94,18 @@
     "allow_relative_research_with_explicit_gaps": true,
     "no_buy_recommendation_for_supplemental": true,
     "require_core_business_revenue_profit_evidence": true,
-    "exception": "insufficient verifiable basic evidence after expanding sources; disclose shortage"
+    "exception": "insufficient verified basic evidence or risk-cleared stocks after expanding sources; disclose shortage, never waive gate",
+    "basic_risk_gate": {
+      "mandatory_for_all_watchlist": true,
+      "unknown_risk_excluded": true,
+      "announcement_lookback_trading_days": 10,
+      "active_reduction_threshold_total_shares_pct": 1,
+      "recent_executed_reduction_threshold_total_shares_pct": 1,
+      "aggregate_nonoverlapping_active_reductions": true,
+      "unlock_lookahead_trading_days": 5,
+      "unlock_threshold_total_shares_pct": 1,
+      "report_lookahead_trading_days": 3,
+      "material_black_swan_excluded": true
+    }
   }
 }
