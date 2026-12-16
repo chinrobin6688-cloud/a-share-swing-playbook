@@ -66,8 +66,9 @@
     "continuity_score_bonus": 0,
     "max_unqualified_pending_materials": 3,
     "metric_definitions": {
-      "V5": "volume/current comparable prior-5 mean volume",
-      "A5": "amount/current comparable prior-5 mean amount",
+      "V5": "current volume / mean comparable volume of previous 5 completed trading days",
+      "A5": "current amount / mean comparable amount of previous 5 completed trading days",
+      "turnover_ratio": "current turnover rate / mean comparable turnover rate of previous 5 completed trading days",
       "separate": true
     },
     "historical_review": "original_full_denominator_first",
