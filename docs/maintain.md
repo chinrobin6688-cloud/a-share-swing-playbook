@@ -28,3 +28,5 @@ node --test tests/risk.test.cjs
 
 
 十交易日周期的自动化只允许追加learning-data脱敏记录；不自动执行构建发布、改规则或回退。
+
+共享研究源docs/research.md：收盘/盘中全文同步，周末只同步扫描前缀并执行新闻限制。交易日HTML规范源为templates/report.md；构建检查三个入口，禁止只改生成段。S2仅影子试验，旧S/J保留。

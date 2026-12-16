@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.7.0",
+  "version": "v0.8.0",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -27,5 +27,35 @@
     "proposed_shadow_trading_days": 20
   },
   "max_proposals_per_cycle": 3,
-  "notes": "No strategy parameters overridden by this file. All current strategy thresholds remain in reviewed entry/source files."
+  "notes": "Coverage is a goal, not a quota. Existing risk and strategy thresholds remain in reviewed sources. S2/J2 is shadow only.",
+  "research_v08": {
+    "coverage_targets_close": {
+      "sectors": [
+        10,
+        15
+      ],
+      "initial_unique_stocks": [
+        100,
+        300
+      ],
+      "deep_research": [
+        30,
+        50
+      ]
+    },
+    "max_c_leads": 5,
+    "shadow_scoring": {
+      "enabled": true,
+      "affects_live_rank": false,
+      "weights": {
+        "sector_trend": 20,
+        "catalyst": 15,
+        "competitive_advantage": 15,
+        "relative_strength": 15,
+        "technical": 15,
+        "price_position": 10,
+        "risk": 10
+      }
+    }
+  }
 }

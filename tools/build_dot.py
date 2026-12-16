@@ -23,6 +23,21 @@ for filename in ('INTRADAY','WEEKEND'):
     updated=raw.split(start)[0]+start+'\n'+market+'\n'+end+raw.split(end)[1]
     if version not in updated.splitlines()[0] or not updated.strip().endswith(f'<!-- END {filename} {version} -->'):
         raise SystemExit(path+' version mismatch')
+    research = read('docs/research.md')
+    research_start = '## 全市场扫描、热点生命周期与证据分级'
+    research_end = '## 这次要回答什么' if filename == 'INTRADAY' else '## 时间与范围'
+    if updated.count(research_start)!=1 or updated.count(research_end)!=1:
+        raise SystemExit(path+' research markers invalid')
+    research_text = research if filename == 'INTRADAY' else research.split('## 独立潜力研究模块',1)[0].strip()
+    updated = updated.split(research_start,1)[0]+research_text+'\n\n'+research_end+updated.split(research_end,1)[1]
+    if filename == 'INTRADAY':
+        report = read('templates/report.md')
+        report_start = '## 极简交互式HTML报告'
+        report_end = '<!-- END INTRADAY'
+        if updated.count(report_start)!=1 or updated.count(report_end)!=1:
+            raise SystemExit(path+' report markers invalid')
+        shared_html = report[report.index(report_start):report.index('## 上线前自检')].strip()
+        updated = updated.split(report_start,1)[0]+shared_html+'\n\n'+report_end+updated.split(report_end,1)[1]
     targets[path]=updated
 for path, value in targets.items():
     file=root/path
