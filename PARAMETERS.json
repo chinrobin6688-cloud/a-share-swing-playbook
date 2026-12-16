@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.8.2",
+  "version": "v0.8.3",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -64,7 +64,6 @@
     "allow_repeated_qualified_recommendations": true,
     "require_fresh_requalification": true,
     "continuity_score_bonus": 0,
-    "max_unqualified_pending_materials": 3,
     "metric_definitions": {
       "V5": "current volume / mean comparable volume of previous 5 completed trading days",
       "A5": "current amount / mean comparable amount of previous 5 completed trading days",
@@ -81,5 +80,20 @@
       "14:30"
     ],
     "changes_schedule": false
+  },
+  "research_delivery": {
+    "minimum_unique_stocks": 10,
+    "slots": [
+      "10:00",
+      "11:00",
+      "13:30",
+      "14:30",
+      "18:30"
+    ],
+    "separate_from_qualified_candidates": true,
+    "allow_relative_research_with_explicit_gaps": true,
+    "no_buy_recommendation_for_supplemental": true,
+    "require_core_business_revenue_profit_evidence": true,
+    "exception": "insufficient verifiable basic evidence after expanding sources; disclose shortage"
   }
 }
