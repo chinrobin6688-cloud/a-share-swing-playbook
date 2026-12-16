@@ -3,7 +3,7 @@ from dataclasses import replace
 from tools.market import Index, Snapshot, raw, assess
 
 up=Index(1,-.5,101,100,99,102)
-good=Snapshot(up,up,55)
+good=Snapshot(up,up,55,down=10)
 history=[good,good]
 
 class Market(unittest.TestCase):
@@ -25,7 +25,7 @@ class Market(unittest.TestCase):
         weak=replace(up,price=98,ma=99,old_ma=101,peak=102)
         volatile=replace(up,peak=115)
         self.assertEqual(raw(Snapshot(weak,volatile,80)),'橙')
-    def test_low_remains(self):
+    def test_low_without_confirmation(self):
         self.assertEqual(assess(replace(good,sh=replace(up,low=-1.5)),history),('橙',0))
     def test_breadth(self):
         for w,c in [(25,'橙'),(25.01,'黄'),(49.99,'黄'),(50,'绿')]:
@@ -46,3 +46,43 @@ class Market(unittest.TestCase):
             self.assertEqual(assess(good,prior),('橙',0))
         self.assertEqual(assess(good,history,earlier_alert=True),('橙',0))
         self.assertEqual(assess(good,history),('绿',3))
+
+    def test_intraday_recovery_and_close(self):
+        low=replace(good,sh=replace(up,low=-1.5))
+        healed=replace(low,prior15=low,clean_window=True)
+        self.assertEqual(raw(healed),'橙')
+        self.assertEqual(assess(healed,history),('黄',1))
+        self.assertEqual(assess(healed,[good,healed]),('黄',1))
+        self.assertEqual(assess(good,[healed,good]),('绿',3))
+        self.assertEqual(assess(healed,[good,low]),('橙',0))
+        self.assertEqual(assess(healed,[good]),('灰',0))
+
+    def test_breadth_or_emotion_can_recover(self):
+        a=replace(good,breadth=45,down=None,earlier='橙')
+        b=replace(a,prior15=a,clean_window=True)
+        self.assertEqual(assess(b,history),('黄',1))
+        for x in (replace(b,clean_window=False),replace(b,prior15=None),
+                  replace(b,breadth=44.99),replace(b,prior15=replace(a,breadth=44.99)),
+                  replace(b,sh=replace(up,low=-1,change=-1)),
+                  replace(b,all_share=replace(up,price=97,old_ma=101)),
+                  replace(b,breadth=None),replace(b,earlier='红'),
+                  replace(b,sh=replace(up,low=-1.51))):
+            self.assertEqual(assess(x,history),('橙',0))
+        self.assertEqual(assess(replace(b,sh=replace(up,low=-3,change=-3)),history),('红',0))
+
+    def test_red_floor_and_fresh_lows(self):
+        for low,new in [(-3,-3),(-1.6,-1.7),(-1.6,-1.5)]:
+            prev=replace(good,sh=replace(up,low=low))
+            now=replace(good,sh=replace(up,low=new),prior15=prev,clean_window=True)
+            self.assertEqual(assess(now,history),('橙',0))
+
+    def test_emotion_boundaries(self):
+        s=replace(good,breadth=44.99,down=30,up=40,prev_down=0)
+        self.assertEqual(raw(s),'橙')
+        self.assertEqual(raw(replace(s,up=0)),'橙')
+        self.assertEqual(raw(replace(s,up=41)),'黄')
+        self.assertEqual(raw(replace(s,prev_down=8)),'黄')
+        self.assertEqual(raw(replace(s,prev_down=None)),'灰')
+        self.assertEqual(raw(replace(s,down=None,breadth=45)),'黄')
+        self.assertEqual(assess(good,[s,good]),('橙',0))
+        self.assertEqual(assess(replace(s,earlier='橙',prior15=good,clean_window=True),history),('橙',0))

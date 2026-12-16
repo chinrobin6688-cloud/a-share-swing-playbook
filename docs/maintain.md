@@ -13,7 +13,7 @@ node --test tests/risk.test.cjs
 
 ## 盘中与周末任务
 
-三个入口共用 docs/market.md。更新它后运行构建并提交三个入口。盘中、周末特有内容编辑根目录 INTRADAY.md 与 WEEKEND.md 的 MARKET 标记之外部分，首尾版本须与 README 一致。构建自动同步标记内的风控段落。盘中必须有当前封板，新闻不作为选股凭证，收盘继续使用正式封板。调整运行时点时需同步更新定时任务。
+三个入口共用 docs/market.md。收盘版扫描与独立研究源为 docs/research.md，其他入口的独立研究仍直接维护。更新它后运行构建并提交三个入口。盘中、周末特有内容编辑根目录 INTRADAY.md 与 WEEKEND.md 的 MARKET 标记之外部分，首尾版本须与 README 一致。构建自动同步标记内的风控段落。盘中必须有当前封板，新闻不作为选股凭证，收盘继续使用正式封板。调整运行时点时需同步更新定时任务。
 
 ## 离线验证的范围
 
@@ -23,4 +23,4 @@ node --test tests/risk.test.cjs
 - `path(result,stock)` 检查代码及板块归属、直接业务证据 linked、两日量价与未来事件。技术价格字段使用可比口径；sector_pct 为同期板块涨幅，vol_ratio 为相对前 5 日均量倍数。event.offset 须由实际日历算出，外部核实原文、时间与业务关系后才标记 verified。两日个股涨幅和板块涨幅须与对应行情核对，函数不验证外部来源和实时事件是否已发生。pullback 仅在完整 B 形态通过后为真。
 - 单元测试只测判断一致性，模拟数据不验证行情渠道、收益或 dot 的访问权。完整回测另按[复盘方法](review.md)执行。
 
-[风险核验函数](../tools/market.py)只处理已核实的快照，不抓行情。示例见[边界测试](../tests/test_market.py)。涨跌幅、最低点相对昨收变幅和上涨占比按百分数值填入，跌 2% 填 -2，上涨家数占 40% 填 40。未核实或过时字段传入 None。传给 assess 的 completed 为最近两个完整交易日各自的快照，盘中不含今天，收盘后包含今天。earlier_alert 只记录当日实际触发过的原始红橙信号。函数返回颜色与新候选上限，周末另强制为零。定时任务只读对应 Markdown，不要求运行 Python。
+[风险核验函数](../tools/market.py)只处理已核实的快照，不抓行情。示例见[边界测试](../tests/test_market.py)。涨跌幅、最低点相对昨收变幅和上涨占比按百分数值填入，跌 2% 填 -2，上涨家数占 40% 填 40。未核实或过时字段传入 None。传给 assess 的 completed 为最近两个完整交易日各自的快照，盘中不含今天，收盘后包含今天。每个 Snapshot 的 down、up、prev_down 分别填同口径 L、U、Lprev。earlier 填当日此前最严的原始触发（红、橙或空字符串）。有未分级的预警时可继续传 earlier_alert=True，保守不降级。prior15 为同日向前15个交易分钟的实测快照。仅在能核实两点时序、最近触发早于两点且期间未见再触发时传 clean_window=True。包括历史收盘在内，逐日单独提供这些证据。raw 记录原始信号，independent 复核当日，assess 再叠加两日限制。函数返回颜色与新候选上限，周末另强制为零。定时任务只读对应 Markdown，不要求运行 Python。
