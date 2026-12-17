@@ -20,8 +20,11 @@ def number(v):
 
 def code(v):
     s = str(v).strip().lower().replace(".", "")
-    if s.startswith(("sh", "sz")):
+    prefix = s[:2] if s.startswith(("sh", "sz")) else None
+    if prefix:
         s = s[2:]
+        if (prefix == "sh" and not s.startswith("6")) or (prefix == "sz" and s.startswith("6")):
+            return None
     if not re.fullmatch(r"(?:60[0135]|68[89]|00[0123]|30[01])\d{3}", s):
         return None
     return s
