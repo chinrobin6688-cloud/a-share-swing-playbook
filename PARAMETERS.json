@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.4",
+  "version": "v0.9.5",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -263,5 +263,24 @@
     "retain_original_denominators": true,
     "changes_schedule": false,
     "formal_thresholds_changed": false
+  },
+  "stock_display_v095": {
+    "mandatory_visible_fields": [
+      "primary_relevant_theme",
+      "largest_profit_contributing_business"
+    ],
+    "applies_to_all_displayed_stocks": true,
+    "primary_theme_max": 1,
+    "secondary_direct_themes_max": 2,
+    "financial_metric_preference": [
+      "comparable_segment_net_profit",
+      "comparable_segment_operating_profit",
+      "gross_profit_amount"
+    ],
+    "unknown_if_not_disclosed": true,
+    "require_period_metric_source": true,
+    "keep_revenue_and_theme_separate": true,
+    "changes_qualification_or_scoring": false,
+    "changes_schedule": false
   }
 }
