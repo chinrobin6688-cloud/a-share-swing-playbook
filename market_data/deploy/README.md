@@ -1,0 +1,2 @@
+# Linux部署示例（未安装）
+仅在已有服务器明确授权且验证数据源条款后操作。示例需systemd支持OnCalendar时区语法。服务采用独立非root用户marketdata，仓库目录只读，数据库/SQLite WAL目录/var/lib/market-data可写，API只监听回环地址。将API令牌通过/etc/market-data/api.env（权限0600，root管理）注入MARKET_DATA_TOKEN；不要提交实际凭据。先由marketdata账户初始化数据库，再启动collector/API，最后启用daily timer。需要远程访问时配置已授权的HTTPS反向代理、认证、限速和访问控制；未经供应商许可不可对外再分发。实际部署前检查服务器磁盘、内存、出站网络、Python依赖版本及服务日志；不要修改现有WordPress或其他业务服务。以上文件不自动开启任何任务。

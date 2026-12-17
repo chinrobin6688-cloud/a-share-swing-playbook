@@ -2,7 +2,9 @@ import json
 import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
-from .core import stamp
+from .core import stamp, now
+from datetime import timedelta
+from statistics import median
 
 SCHEMA="""
 CREATE TABLE IF NOT EXISTS snapshots(
@@ -81,6 +83,30 @@ class Store:
     def sources(self,limit=100):
         with self.connect() as db:
             return [dict(r) for r in db.execute("SELECT * FROM attempts ORDER BY id DESC LIMIT ?",(limit,))]
+    def stability(self,days=5):
+        since=stamp(now()-timedelta(days=days))
+        with self.connect() as db:
+            attempts=[dict(r) for r in db.execute("SELECT * FROM attempts WHERE at>=? ORDER BY id",(since,))]
+            snapshots=[json.loads(r[0]) for r in db.execute("SELECT payload FROM snapshots WHERE observed_at>=?",(since,))]
+        by={}
+        for a in attempts:
+            k=(a["operation"],a["source"])
+            by.setdefault(k,[]).append(a)
+        metrics=[]
+        for (op,source),rows in sorted(by.items()):
+            times=sorted(x["elapsed"] for x in rows)
+            good=sum(x["ok"] for x in rows)
+            metrics.append({"operation":op,"source":source,"attempts":len(rows),"responses":good,
+                            "response_rate":good/len(rows),"median_seconds":median(times),
+                            "max_seconds":max(times)})
+        coverage=[x["audit"]["coverage"] for x in snapshots if x["audit"]["coverage"] is not None]
+        comparable=sum((s.get("comparison") or {}).get("comparable",0) for s in snapshots)
+        disagreements=sum(len((s.get("comparison") or {}).get("disagreements",[])) for s in snapshots)
+        return {"since":since,"attempts_by_source":metrics,"saved_snapshots":len(snapshots),
+                "complete_snapshots":sum(s["audit"]["quality"]=="complete" for s in snapshots),
+                "known_coverage_samples":len(coverage),"median_coverage":median(coverage) if coverage else None,
+                "comparable_quotes":comparable,"quote_agreement":1-disagreements/comparable if comparable else None,
+                "scheduled_success_rate":None,"note":"response rate is not data completeness; calendar days, not 5 trading days; planned slots and true quote latency require separate deployment acceptance"}
     def checkpoint(self,job,payload=None):
         with self.connect() as db:
             if payload is None:

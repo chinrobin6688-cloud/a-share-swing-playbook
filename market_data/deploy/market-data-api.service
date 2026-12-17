@@ -1,0 +1,19 @@
+# Example; adjust paths and create a dedicated unprivileged service account.
+[Unit]
+Description=A-share read-only market data API
+After=network.target
+[Service]
+Type=simple
+User=marketdata
+Group=marketdata
+WorkingDirectory=/opt/a-share-swing-playbook
+EnvironmentFile=/etc/market-data/api.env
+ExecStart=/opt/a-share-swing-playbook/.venv/bin/python -m market_data --db /var/lib/market-data/market.sqlite3 serve
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/market-data
+[Install]
+WantedBy=multi-user.target

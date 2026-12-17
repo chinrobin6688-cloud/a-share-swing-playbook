@@ -80,6 +80,13 @@ class Storage(unittest.TestCase):
         self.assertEqual(result["provider"],"sina")
         self.assertIsNone(result["audit"]["W"])
         self.assertTrue(any(not a["ok"] for a in self.s.sources()))
+    def test_stability_empty_and_failure(self):
+        self.assertIsNone(self.s.stability()["median_coverage"])
+        self.s.attempt("spot","sina",True,1,"fixture")
+        self.s.attempt("spot","sina",False,2,"fixture")
+        r=self.s.stability()
+        self.assertEqual(r["attempts_by_source"][0]["response_rate"],.5)
+        self.assertIsNone(r["quote_agreement"])
     def test_bars_and_asof(self):
         b={"code":"600000","period":"daily","adjustment":"raw","ts":"2026-12-01","source":"baostock","retrieved_at":"2026-12-02T18:00:00+08:00","close":10}
         self.s.bars([b,{**b,"retrieved_at":"2026-12-03T18:00:00+08:00","close":11}])

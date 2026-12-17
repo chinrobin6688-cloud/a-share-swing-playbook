@@ -1,0 +1,14 @@
+[Unit]
+Description=Incremental A-share daily history download
+After=network-online.target
+[Service]
+Type=oneshot
+User=marketdata
+Group=marketdata
+WorkingDirectory=/opt/a-share-swing-playbook
+ExecStart=/opt/a-share-swing-playbook/.venv/bin/python -m market_data --db /var/lib/market-data/market.sqlite3 daily
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/market-data

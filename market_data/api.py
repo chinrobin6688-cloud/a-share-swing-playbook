@@ -56,10 +56,12 @@ def handler(store,token):
                 if u.path=="/v1/history":
                     c=get("code"); period=get("period","daily"); adj=get("adjustment","raw"); source=get("source","baostock")
                     start=day(get("start","")); end=day(get("end","")); as_of=get("as_of")
-                    if code(c)!=c or period not in ("daily","5m","15m","30m","60m") or adj not in ("raw","qfq","hfq") or source not in ("baostock","eastmoney") or start>end: raise ValueError("invalid history params")
+                    if not c or code(c)!=c or period not in ("daily","5m","15m","30m","60m") or adj not in ("raw","qfq","hfq") or source not in ("baostock","eastmoney") or start>end: raise ValueError("invalid history params")
                     if as_of and not quote_time(as_of): raise ValueError("invalid as_of")
                     rows=store.history(c,period,adj,start,end,source,integer("limit",10000,1,10000),stamp(quote_time(as_of)) if as_of else None)
                     self.send_json(200,{"rows":rows,"source":source,"adjustment":adj,"period":period,"coverage":"not certified","point_in_time_warning":"current qfq is not automatically valid for historical backtests; as_of filters retrieval not corporate-action availability"}); return
+                if u.path=="/v1/stability":
+                    self.send_json(200,store.stability(integer("days",5,1,90))); return
                 if u.path=="/v1/sources":
                     self.send_json(200,{"attempts":store.sources(integer("limit",100,1,500))}); return
                 self.send_json(404,{"error":"not found"})

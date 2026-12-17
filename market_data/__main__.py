@@ -23,6 +23,7 @@ def main():
     l=sub.add_parser("loop"); l.add_argument("--interval",type=int,default=300); l.add_argument("--universe-json"); l.add_argument("--pools",action="store_true")
     a=sub.add_parser("serve"); a.add_argument("--port",type=int,default=8765)
     sub.add_parser("probe")
+    v=sub.add_parser("stability"); v.add_argument("--days",type=int,default=5)
     args=p.parse_args()
     if not (5<=args.timeout<=300 and 1<=args.pause<=60): p.error("timeout/pause outside safe range")
     if args.cmd=="serve": serve(args.db,args.port); return 0
@@ -34,11 +35,15 @@ def main():
         return None
     if args.cmd=="init": result={"initialized":True}
     elif args.cmd in ("snapshot","probe"): result=c.snapshot(universe(),args.cmd=="probe" or args.probe,getattr(args,"pools",False))
+    elif args.cmd=="stability":
+        if not 1<=args.days<=90: p.error("days 1..90")
+        result=store.stability(args.days)
     elif args.cmd=="history": result=c.backfill(args.code,args.start,args.end,args.adjustment,args.period)
     elif args.cmd=="backfill": result=c.batch(args.start,args.end)
     elif args.cmd=="daily":
         if not 1<=args.lookback<=30: p.error("lookback 1..30")
-        today=now().date(); result=c.batch((today-timedelta(days=args.lookback)).isoformat(),(today-timedelta(days=1)).isoformat())
+        t=now(); today=t.date(); end=today if t.hour>=19 else today-timedelta(days=1)
+        result=c.batch((today-timedelta(days=args.lookback)).isoformat(),end.isoformat())
     elif args.cmd=="loop":
         if not 60<=args.interval<=3600: p.error("interval 60..3600 seconds")
         checked=None; allowed=False

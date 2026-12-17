@@ -69,7 +69,7 @@ class Collector:
         result["id"]=self.store.snapshot(result,rows)
         return result
     def backfill(self,c,start,end,adjustment="raw",period="daily"):
-        if code(c)!=c or day(start)>day(end) or end>=now().date().isoformat():
+        if not c or code(c)!=c or day(start)>day(end) or end>=now().date().isoformat():
             raise ValueError("invalid code/range; historical end must precede today")
         # whole requested series per source; no false guarantee of completeness.
         days=set(self.call("calendar","baostock",start,end))
@@ -91,7 +91,9 @@ class Collector:
                 self.store.attempt("history_quality",source,False,0,type(e).__name__)
         return {"code":c,"status":"partial_or_failed","note":"inspect source attempts and retained data"}
     def batch(self,start,end):
-        if day(start)>day(end) or end>=now().date().isoformat(): raise ValueError("use completed past calendar dates")
+        today=now()
+        if day(start)>day(end) or end>today.date().isoformat() or (end==today.date().isoformat() and today.hour<19):
+            raise ValueError("use past dates or today after 19:00 Beijing")
         days=self.call("calendar","baostock",start,end)
         out=[]
         for d in days:

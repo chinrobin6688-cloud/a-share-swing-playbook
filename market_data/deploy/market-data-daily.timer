@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily history update at Beijing 19:30
+[Timer]
+OnCalendar=*-*-* 19:30:00 Asia/Shanghai
+Persistent=true
+[Install]
+WantedBy=timers.target

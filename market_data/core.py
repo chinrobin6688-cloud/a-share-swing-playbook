@@ -25,12 +25,12 @@ def code(v):
         s = s[2:]
         if (prefix == "sh" and not s.startswith("6")) or (prefix == "sz" and s.startswith("6")):
             return None
-    if not re.fullmatch(r"(?:60[0135]|68[89]|00[0123]|30[01])\d{3}", s):
+    if not re.fullmatch(r"(?:60[0135]|688|00[0123]|30[01])\d{3}", s):
         return None
     return s
 
 def exchange(c):
-    if code(c) != c:
+    if not c or code(c) != c:
         raise ValueError("invalid A-share code")
     return "sh" if c.startswith("6") else "sz"
 
@@ -58,7 +58,7 @@ def quote(row, source, observed, volume_multiplier):
     prev = number(row.get("昨收"))
     vol = number(row.get("成交量"))
     amount = number(row.get("成交额"))
-    t = quote_time(row.get("行情时间"))
+    t = quote_time(row.get("行情时间")) or quote_time(row.get("时间戳"))
     status = row.get("交易状态")
     status = {"正常交易":"trading", "停牌":"suspended",
               "trading":"trading", "suspended":"suspended"}.get(status, "unknown")
