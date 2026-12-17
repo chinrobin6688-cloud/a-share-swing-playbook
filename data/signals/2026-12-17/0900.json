@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-17/0900.json",
+  "date": "2026-12-17",
+  "slot": "0900",
+  "created_at": "2026-12-17T00:59:52.717Z",
+  "as_of": "2026-12-17T09:00:00+08:00",
+  "rules_commit": "9c8cb38202cfb0177a4ef434db0c3ebf397ccdfe",
+  "rules_blob": "2229fd7b717aa7097fc4340e65ec0275db583303",
+  "rules_version": "v0.8.4",
+  "coverage": {
+    "expected": null,
+    "verified": null,
+    "missing": null,
+    "reason": "盘前无需当日股票或全市场筛选；按已核昨收、主要海外市场与公告发布。昨收精确沪深上涨广度未独立刷新，沿用最近收盘风险，不以跨市场代理替代。"
+  },
+  "sources": [
+    {
+      "url": "https://finance.eastmoney.com/a/202612173957302782.html",
+      "as_of": "2026-12-17T05:00:00+08:00",
+      "basis": "美股正式收盘，07:29报道"
+    },
+    {
+      "url": "https://indexes.nasdaq.com/Index/Overview/SOX",
+      "as_of": "2026-12-17T05:00:00+08:00",
+      "basis": "指数商，正式收盘"
+    },
+    {
+      "url": "https://ca.investing.com/indices/nq-golden-dragon-china-historical-data",
+      "as_of": "2026-12-17T05:00:00+08:00",
+      "basis": "正式收盘"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612173957292947.html",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "A股昨收；欧亚指数各市场当地收盘"
+    },
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000985,day,,2026-12-16,24,qfq",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "中证全指日线"
+    },
+    {
+      "url": "https://quote.eastmoney.com/ztb/",
+      "as_of": "2026-12-16T15:00:00+08:00",
+      "basis": "昨收涨跌停池筛查"
+    },
+    {
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "as_of": "2026-12-16T15:30:00-05:00",
+      "basis": "财政部每日国债平价收益率"
+    },
+    {
+      "url": "https://www.cboe.com/data/quotes/vix/multiple",
+      "as_of": "2026-12-17T05:15:00+08:00",
+      "basis": "Cboe现金指数"
+    },
+    {
+      "url": "https://news.ifeng.com/c/8yv0b5Han8T",
+      "as_of": "2026-12-17T05:59:00+08:00",
+      "basis": "纽约尾盘快照"
+    },
+    {
+      "url": "https://www.cls.cn/detail/2564330",
+      "as_of": "2026-12-17T05:15:00+08:00",
+      "basis": "连续期指夜盘"
+    },
+    {
+      "url": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
+      "as_of": "2026-12-16T15:23:00+08:00",
+      "basis": "上交所官方页面日期，15:23有公开报道"
+    },
+    {
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
+      "as_of": null,
+      "basis": "上交所休市安排"
+    },
+    {
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "as_of": null,
+      "basis": "深交所休市安排"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "orange",
+      "basis": "12月16日完整收盘，盘前沿用；未获得本日开盘",
+      "indices": [
+        {
+          "code": "000001",
+          "close": 3622.14,
+          "change_pct": -0.15
+        },
+        {
+          "code": "399001",
+          "close": 10806.19,
+          "change_pct": 0.32
+        },
+        {
+          "code": "399006",
+          "close": 2359.21,
+          "change_pct": 1.29
+        },
+        {
+          "code": "000985",
+          "close": 4989.18,
+          "change_pct": -0.08
+        }
+      ],
+      "limit_up": 32,
+      "limit_down": 25,
+      "breadth": null,
+      "overseas": [
+        {
+          "name": "费城半导体",
+          "change_pct": 5.99,
+          "close": 9369.93,
+          "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
+        },
+        {
+          "name": "纳斯达克综合",
+          "change_pct": 1.48,
+          "close": 23448.5,
+          "url": "https://finance.eastmoney.com/a/202612173957302782.html"
+        },
+        {
+          "name": "标普500",
+          "change_pct": 1.17,
+          "close": 6974.08,
+          "url": "https://finance.eastmoney.com/a/202612173957302782.html"
+        },
+        {
+          "name": "道琼斯",
+          "change_pct": 0.43,
+          "close": 47916.42,
+          "url": "https://finance.eastmoney.com/a/202612173957302782.html"
+        },
+        {
+          "name": "纳斯达克金龙",
+          "change_pct": -0.55,
+          "close": 5380.04,
+          "url": "https://ca.investing.com/indices/nq-golden-dragon-china-historical-data"
+        },
+        {
+          "name": "恒生科技",
+          "change_pct": -1.1,
+          "close": 3556.93,
+          "url": "https://finance.eastmoney.com/a/202612173957292947.html"
+        },
+        {
+          "name": "德国DAX",
+          "change_pct": -1.27,
+          "close": 24823.37,
+          "url": "https://finance.eastmoney.com/a/202612173957292947.html"
+        },
+        {
+          "name": "法国CAC40",
+          "change_pct": -1.37,
+          "close": 8012.95,
+          "url": "https://finance.eastmoney.com/a/202612173957292947.html"
+        },
+        {
+          "name": "英国富时100",
+          "change_pct": -1.02,
+          "close": 10496.61,
+          "url": "https://finance.eastmoney.com/a/202612173957292947.html"
+        },
+        {
+          "name": "日经225",
+          "change_pct": -0.28,
+          "close": 58033.11,
+          "url": "https://finance.eastmoney.com/a/202612173957292947.html"
+        },
+        {
+          "name": "韩国KOSPI",
+          "change_pct": 0.59,
+          "close": 5039.69,
+          "url": "https://finance.eastmoney.com/a/202612173957292947.html"
+        },
+        {
+          "name": "A50连续期指夜盘",
+          "change_pct": 0.19,
+          "close": 12686,
+          "url": "https://www.cls.cn/detail/2564330"
+        }
+      ],
+      "vix_close": 23.77,
+      "yield10y_pct": 4.9,
+      "yield10y_bp_change": 6,
+      "usdcnh": 6.7188,
+      "outlook": "海外科技反弹不等于全市场转强，关注半导体细分扩散和沪深广度。"
+    },
+    "boards": [],
+    "stocks": [],
+    "news": [
+      {
+        "summary": "上交所部署稳市场、防风险并支持科技创新；这是政策方向，不等同于资金已到账。",
+        "url": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml"
+      }
+    ],
+    "audit": {
+      "observations": "本轮无选股、无交易。12月16日信号留原始版本；当日第一个到期标签须等待12月17日收盘，早盘不预填。PARAMETERS 与 EXPERIENCE 无独立结束标记，已按同一提交完整读取并核版本。"
+    }
+  }
+}
