@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.2",
+  "version": "v0.9.3",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -230,5 +230,20 @@
       "largest_positive_contribution_sensitivity": true,
       "observation_not_trade_return": true
     }
+  },
+  "principles_v093": {
+    "objective": "maximize risk-adjusted short-term net return per capital and time subject to existing hard constraints",
+    "research_priorities": [
+      "opportunity_discovery",
+      "risk_avoidance",
+      "net_return_efficiency"
+    ],
+    "hard_risk_override": false,
+    "existing_ranking_changed": false,
+    "unverified_probabilities_allowed": false,
+    "capital_efficiency_requires_executable_net_pnl_and_capital_days": true,
+    "prefer_simplification_with_evidence": true,
+    "automatic_changes": false,
+    "changes_schedule": false
   }
 }

@@ -11,7 +11,10 @@ if version not in header.splitlines()[0]:
     raise SystemExit('DOT header version mismatch')
 market = read('docs/market.md')
 start, end = '<!-- MARKET START -->', '<!-- MARKET END -->'
-parts = [header, start+'\n'+market+'\n'+end]
+principles = read('docs/principles.md')
+principles_start, principles_end = '<!-- PRINCIPLES START -->', '<!-- PRINCIPLES END -->'
+principles_block = principles_start+'\n'+principles+'\n'+principles_end
+parts = [header.split('\n',1)[0]+'\n\n'+principles_block+'\n'+header.split('\n',1)[1], start+'\n'+market+'\n'+end]
 parts += [read(name) for name in ('docs/research.md','docs/heat.md','docs/screen.md','docs/risk.md','templates/report.md')]
 body = '\n\n'.join(parts)+'\n\n<!-- END DOT '+version+' -->\n'
 targets = {'DOT.md': body}
@@ -20,6 +23,9 @@ for filename in ('INTRADAY','WEEKEND'):
     raw=(root/path).read_text(encoding='utf-8')
     if raw.count(start)!=1 or raw.count(end)!=1 or start not in raw.split(end)[0]:
         raise SystemExit(path+' market markers invalid')
+    if raw.count(principles_start)!=1 or raw.count(principles_end)!=1 or principles_start not in raw.split(principles_end)[0]:
+        raise SystemExit(path+' principles markers invalid')
+    raw=raw.split(principles_start,1)[0]+principles_block+raw.split(principles_end,1)[1]
     updated=raw.split(start)[0]+start+'\n'+market+'\n'+end+raw.split(end)[1]
     if version not in updated.splitlines()[0] or not updated.strip().endswith(f'<!-- END {filename} {version} -->'):
         raise SystemExit(path+' version mismatch')
