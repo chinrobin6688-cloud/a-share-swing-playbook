@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "correction",
+  "record_id": "data/corrections/2026-12-17/1100-002475-usitc337.json",
+  "date": "2026-12-17",
+  "slot": "1100",
+  "created_at": "2026-12-17T12:57:09+08:00",
+  "as_of": "2026-12-17T12:57:09+08:00",
+  "rules_commit": "9c8cb38202cfb0177a4ef434db0c3ebf397ccdfe",
+  "rules_blob": "520b0dec195363a6760dd4b7d9cc2f9cf1ce22f9",
+  "rules_version": "v0.8.4",
+  "coverage": {
+    "expected": 1,
+    "verified": 1,
+    "missing": 0,
+    "reason": "公告风险遗漏纠正；不覆盖原冻结信号。"
+  },
+  "sources": [
+    {
+      "url": "https://www.usitc.gov/secretary/fed_reg_notices/337/337_1526_notice12152026sgl.pdf",
+      "publication_date": "2026-12-15",
+      "basis": "USITC 通知确认审理时间表，不是判决或禁令"
+    }
+  ],
+  "status": "complete",
+  "data": {
+    "original_record_id": "data/signals/2026-12-17/1100.json",
+    "original_sha": "3c7f7d35439f78140cf87b08f884ae61d5f9dc38",
+    "code": "002475",
+    "field": "basic_risk_gate",
+    "original": "pass",
+    "corrected": "pending",
+    "effective_observation": "排除出新增研究交付，待核经营影响。原11:00冻结决策不覆盖；不得因旧报告合格而跳过复核。",
+    "basis": "337-TA-1526 立讯精密和控股子公司为被调查方之一，12/15 USITC 通知维持2028-05-15为目标完结日；不存在已查证的侵权结论或禁令。"
+  }
+}
