@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.3",
+  "version": "v0.9.4",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -245,5 +245,23 @@
     "prefer_simplification_with_evidence": true,
     "automatic_changes": false,
     "changes_schedule": false
+  },
+  "data_validation_v094": {
+    "mandatory_all_reports": true,
+    "refresh_core_each_run": true,
+    "minimum_independent_upstreams": 2,
+    "require_scope_time_unit_match": true,
+    "counts_exact_match": true,
+    "allow_documented_rounding_only": true,
+    "different_scope_separate": true,
+    "unresolved_conflict_value": null,
+    "single_source_status": "single_pending",
+    "prefer_finalized_close": true,
+    "retain_original_frozen_decision": true,
+    "append_corrections_only": true,
+    "quarantine_unresolved_fields_and_dependencies": true,
+    "retain_original_denominators": true,
+    "changes_schedule": false,
+    "formal_thresholds_changed": false
   }
 }
