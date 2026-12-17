@@ -1,0 +1,2804 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-17/1100.json",
+  "date": "2026-12-17",
+  "slot": "1100",
+  "created_at": "2026-12-17T11:03:51+08:00",
+  "as_of": "2026-12-17T11:00:00+08:00",
+  "rules_commit": "9c8cb38202cfb0177a4ef434db0c3ebf397ccdfe",
+  "rules_blob": "520b0dec195363a6760dd4b7d9cc2f9cf1ce22f9",
+  "rules_version": "v0.8.4",
+  "coverage": {
+    "expected": null,
+    "verified": 47,
+    "missing": null,
+    "reason": "定向扫描；同分钟前5日量价缺证，严格W和全市场行业排名缺证。"
+  },
+  "sources": [
+    {
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/list/",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "2026年交易日"
+    },
+    {
+      "url": "https://www.szse.cn/disclosure/notice/t20251222_618087.html",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "2026年交易日"
+    },
+    {
+      "url": "https://ifzq.gtimg.cn/appstock/app/day/query?code=sh000985",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "行情11:00，非逐笔；价格按各自11:00分钟记录"
+    },
+    {
+      "url": "https://ifzq.gtimg.cn/appstock/app/day/query?code=sh000001",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "10:45、11:00，历史同分钟成交额为同源"
+    },
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000985,day,,2026-12-16,260,qfq",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "截至12月16日完整收盘"
+    },
+    {
+      "url": "https://quote.eastmoney.com/center/",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "10:58:57–10:59:03，样本口径而非全量"
+    },
+    {
+      "url": "https://quote.eastmoney.com/ztb/",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "10:59:54，配腾讯实际限价再核"
+    },
+    {
+      "url": "https://api3.cls.cn/share/article/2564453",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "09:32:20；媒体采访/现场不是正式订单"
+    },
+    {
+      "url": "https://api3.cls.cn/share/article/2564456",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "09:33:49"
+    },
+    {
+      "url": "https://api3.cls.cn/share/article/2564462",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "09:37:12"
+    },
+    {
+      "url": "https://api3.cls.cn/share/article/2564467",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "09:38:11；文章卡片报价滚动，未采作11:00数据"
+    },
+    {
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=114934594976F57EA3F3683C13B13DB8",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "7月30日发布，2027年2月1日实施"
+    },
+    {
+      "url": "https://api3.cls.cn/share/article/2564544",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "10:31:36，事件日程尚未见主办方一手证明"
+    },
+    {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225729797.PDF",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "公司直接披露，讨论在16日下午"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612173957302782.html",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "美东12/16常规交易，北京12/17 05:00"
+    },
+    {
+      "url": "https://indexes.nasdaq.com/Index/Overview/SOX",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "同一隔夜交易日"
+    },
+    {
+      "url": "https://ca.investing.com/indices/nq-golden-dragon-china-historical-data",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "同一隔夜交易日"
+    },
+    {
+      "url": "https://www.cls.cn/detail/2564330",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "隔夜时点不同，正式收盘与期货分开"
+    },
+    {
+      "url": "https://data.eastmoney.com/executive/gdzjc.html",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "近10交易日公告截面"
+    },
+    {
+      "url": "https://data.eastmoney.com/dxf/",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "未来5个交易日"
+    },
+    {
+      "url": "https://data.eastmoney.com/bbsj/202609/yysj.html",
+      "as_of": "2026-12-17T11:00:00+08:00",
+      "basis": "未来3个交易日，未取得独立无预约证明"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "orange",
+      "risk_basis": "12/15 有独立橙色记录；近两个完整日限制未解除。10:45和11:00严格广度及昨日同分钟跌停缺证。",
+      "indices": [
+        {
+          "code": "000001",
+          "name": "上证指数",
+          "price": 3621.71,
+          "pct": -0.011871435118460116,
+          "gap_pct": 0.15239609733472825,
+          "since_open_pct": -0.16401757606830936,
+          "ma20": 3603.8065,
+          "ma20_d5": 3598.8595,
+          "low_pct": -0.0764741285538384
+        },
+        {
+          "code": "000985",
+          "name": "中证全指",
+          "price": 5009.13,
+          "pct": 0.3998653085276471,
+          "gap_pct": 0.2653742699201045,
+          "since_open_pct": 0.13413507862194418,
+          "ma20": 4929.7355,
+          "ma20_d5": 4932.142,
+          "low_pct": 0.2653742699201045
+        },
+        {
+          "code": "399001",
+          "name": "深证成指",
+          "price": 10867.67,
+          "pct": 0.5689331762628536,
+          "gap_pct": 0.4392852615028975,
+          "since_open_pct": 0.12908088147223218,
+          "ma20": 10674.857,
+          "ma20_d5": 10692.311,
+          "low_pct": 0.4392852615028975
+        },
+        {
+          "code": "399006",
+          "name": "创业板指",
+          "price": 2378.23,
+          "pct": 0.8062020761187005,
+          "gap_pct": 0.6709873220272833,
+          "since_open_pct": 0.13431352735111535,
+          "ma20": 2340.2335,
+          "ma20_d5": 2349.837,
+          "low_pct": 0.5705299655393237
+        },
+        {
+          "code": "000852",
+          "name": "中证1000",
+          "price": 6238.97,
+          "pct": 0.7497731141018038,
+          "gap_pct": 0.37335245311294063,
+          "since_open_pct": 0.37502051270501546,
+          "ma20": 6027.011,
+          "ma20_d5": 6042.9625,
+          "low_pct": 0.37335245311294063
+        },
+        {
+          "code": "000688",
+          "name": "科创50",
+          "price": 1345.69,
+          "pct": 0.14139113998468122,
+          "gap_pct": 0.5737503627799123,
+          "since_open_pct": -0.42989271180169375,
+          "ma20": 1322.464,
+          "ma20_d5": 1298.291,
+          "low_pct": -0.17115769577091822
+        }
+      ],
+      "U_verified_sample": 35,
+      "L_verified_sample": 6,
+      "broken_verified_sample": 17,
+      "pool_sample_at": "2026-12-17T10:59:54+08:00",
+      "market_breadth_proxy": {
+        "up": 3258,
+        "down": 1707,
+        "flat": 330,
+        "ratio": 0.6561933534743203
+      },
+      "exact_W": null,
+      "E": null,
+      "amount_cny": 785892119897.77,
+      "previous_same_minute_amount_cny": 704746395370.72,
+      "phase": "下行（中证全指仍低于下行MA60；不是反转）",
+      "retest_1045": [
+        [
+          "000001",
+          0.03202526683121487,
+          -0.011871435118460116
+        ],
+        [
+          "000985",
+          0.5465828051904209,
+          0.3998653085276471
+        ]
+      ],
+      "formal_candidates": 0,
+      "B_TOP3": [],
+      "nasdaq_pct": 1.48,
+      "sp500_pct": 1.17,
+      "dow_pct": 0.43,
+      "sox_pct": 5.99,
+      "hxc_pct": -0.55,
+      "next_checks": [
+        "关注端侧、执行器非封板广度。",
+        "核光链分时均价及与高速PCB同步。",
+        "用下一轮同窗和原始限价验核聚变封板。"
+      ]
+    },
+    "boards": [
+      {
+        "code": "BK1145",
+        "name": "机器人执行器",
+        "provider": "东方财富",
+        "change_pct_1000": 0.03,
+        "change_pct_1100_proxy": 1.78,
+        "up_1000": 21,
+        "down_1000": 20,
+        "up_now": 40,
+        "down_now": 2,
+        "snapshot_at": "10:59:03",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK1304",
+        "name": "锂电专用设备",
+        "provider": "东方财富",
+        "change_pct_1000": 0.28,
+        "change_pct_1100_proxy": 0.46,
+        "up_1000": 9,
+        "down_1000": 9,
+        "up_now": 15,
+        "down_now": 4,
+        "snapshot_at": "10:59:03",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK1136",
+        "name": "光通信模块",
+        "provider": "东方财富",
+        "change_pct_1000": 1.14,
+        "change_pct_1100_proxy": 1.05,
+        "up_1000": 110,
+        "down_1000": 20,
+        "up_now": 102,
+        "down_now": 29,
+        "snapshot_at": "10:59:03",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK1326",
+        "name": "半导体设备",
+        "provider": "东方财富",
+        "change_pct_1000": -0.85,
+        "change_pct_1100_proxy": -0.93,
+        "up_1000": 5,
+        "down_1000": 23,
+        "up_now": 7,
+        "down_now": 20,
+        "snapshot_at": "10:59:03",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK1137",
+        "name": "存储芯片",
+        "provider": "东方财富",
+        "change_pct_1000": 0.49,
+        "change_pct_1100_proxy": 0.57,
+        "up_1000": 90,
+        "down_1000": 53,
+        "up_now": 95,
+        "down_now": 50,
+        "snapshot_at": "10:59:03",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK1037",
+        "name": "消费电子",
+        "provider": "东方财富",
+        "change_pct_1000": 2.2,
+        "change_pct_1100_proxy": 2.77,
+        "up_1000": 81,
+        "down_1000": 13,
+        "up_now": 85,
+        "down_now": 11,
+        "snapshot_at": "10:59:03",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK0982",
+        "name": "电子车牌",
+        "provider": "东方财富",
+        "change_pct_1000": 0.76,
+        "change_pct_1100_proxy": null,
+        "up_1000": 12,
+        "down_1000": 4,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "待核",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK1173",
+        "name": "锂矿概念",
+        "provider": "东方财富",
+        "change_pct_1000": 0.59,
+        "change_pct_1100_proxy": 0.1712513581384023,
+        "up_1000": 25,
+        "down_1000": 12,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "10:59:00",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK0737",
+        "name": "软件开发",
+        "provider": "东方财富",
+        "change_pct_1000": 1.58,
+        "change_pct_1100_proxy": null,
+        "up_1000": 115,
+        "down_1000": 22,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "待核",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK0803",
+        "name": "股权转让",
+        "provider": "东方财富",
+        "change_pct_1000": 0.11,
+        "change_pct_1100_proxy": null,
+        "up_1000": 19,
+        "down_1000": 17,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "待核",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK0475",
+        "name": "银行Ⅱ",
+        "provider": "东方财富",
+        "change_pct_1000": -0.4,
+        "change_pct_1100_proxy": null,
+        "up_1000": 8,
+        "down_1000": 32,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "待核",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK0481",
+        "name": "汽车零部件",
+        "provider": "东方财富",
+        "change_pct_1000": 0.26,
+        "change_pct_1100_proxy": null,
+        "up_1000": 153,
+        "down_1000": 114,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "待核",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK0447",
+        "name": "互联网服务",
+        "provider": "东方财富",
+        "change_pct_1000": 0.78,
+        "change_pct_1100_proxy": null,
+        "up_1000": 119,
+        "down_1000": 35,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "待核",
+        "V5": null,
+        "A5": null,
+        "score": null
+      },
+      {
+        "code": "BK1263",
+        "name": "摩托车及其他",
+        "provider": "东方财富",
+        "change_pct_1000": 0.02,
+        "change_pct_1100_proxy": null,
+        "up_1000": 9,
+        "down_1000": 11,
+        "up_now": null,
+        "down_now": null,
+        "snapshot_at": "待核",
+        "V5": null,
+        "A5": null,
+        "score": null
+      }
+    ],
+    "stocks": [
+      {
+        "code": "603986",
+        "name": "兆易创新",
+        "board": "存储芯片",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 227.88,
+          "change_pct": 2.202089967260168,
+          "amount_cny": 3811361296.35,
+          "minute": "1100",
+          "return_5d_pct": 0.36113802519157634,
+          "vwap_yuan": 229.2162099826796,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900026561&stockCode=603986",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 3,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": "股东已披露增持，不是减持；另见7月股东减持结果、控股股东/实控人不减持承诺。"
+        },
+        "business": {
+          "product": "NOR Flash、SLC NAND、利基型 DRAM",
+          "revenue_and_gross_profit": "存储芯片约 84.97%；存储芯片也是最大毛利来源（约66.41亿元，收入减成本）",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF"
+        },
+        "checks": {
+          "reason": "强于板块，较10:00回落且低于分时均价；美股存储走强未传到设备。",
+          "confirm_or_invalidate": "两只独立存储成分跟上并收回分时均价才确认；否则撤出优先研究。"
+        }
+      },
+      {
+        "code": "002463",
+        "name": "沪电股份",
+        "board": "高速PCB",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 83.03,
+          "change_pct": 4.400855023261663,
+          "amount_cny": 4282743922.82,
+          "minute": "1100",
+          "return_5d_pct": 4.427116086026905,
+          "vwap_yuan": 83.60439701520508,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900013929&stockCode=002463",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 3,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": "公司公开的回购、实控人拟增持是计划，不能当作已全额执行；1.6T交换机用板批量出货是公司披露。"
+        },
+        "business": {
+          "product": "高多层数据通讯 PCB",
+          "revenue_and_gross_profit": "数据通讯收入 113.30 亿元；数据通讯毛利约 49.01 亿元，为主要来源",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF"
+        },
+        "checks": {
+          "reason": "公司披露1.6T交换机用板批量出货；涨幅仍领先同组样本，低于分时均价。",
+          "confirm_or_invalidate": "与景旺同步收复分时均价、同组继续扩散才确认；两股同时走弱就降级。"
+        }
+      },
+      {
+        "code": "603228",
+        "name": "景旺电子",
+        "board": "高速PCB",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 59.23,
+          "change_pct": 3.2421126024054336,
+          "amount_cny": 1300824659.09,
+          "minute": "1100",
+          "return_5d_pct": 3.712134477324458,
+          "vwap_yuan": 59.56784180980598,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900029802&stockCode=603228",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 4,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": {
+          "product": "高频高速多层 PCB、高速光模块板",
+          "revenue_and_gross_profit": "PCB 为主营；细分最大收入/毛利未能核实，不将算力应用等同现有收入",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493416.PDF"
+        },
+        "checks": {
+          "reason": "与沪电同涨，个股当前仍低于分时均价；不把全部PCB收入算作AI。",
+          "confirm_or_invalidate": "若重回分时均价、且和沪电同向修复，前瞻证据改善；反之撤。"
+        }
+      },
+      {
+        "code": "002938",
+        "name": "鹏鼎控股",
+        "board": "消费电子",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 46.76,
+          "change_pct": 2.7240773286467457,
+          "amount_cny": 685186144.53,
+          "minute": "1100",
+          "return_5d_pct": 1.4536775873291274,
+          "vwap_yuan": 46.91095806067327,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900036236&stockCode=002938",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 3,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": {
+          "product": "多层板、FPC、SLP",
+          "revenue_and_gross_profit": "通讯用板收入占 58.36%；按披露产品数据，通讯用板毛利约 20.03 亿元",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468757.PDF"
+        },
+        "checks": {
+          "reason": "端侧硬件入口真实，但涨幅已略落后消费电子，且低于分时均价。",
+          "confirm_or_invalidate": "收回分时均价并重跑赢消费电子才改善；若相对差继续拉大则撤。"
+        }
+      },
+      {
+        "code": "300502",
+        "name": "新易盛",
+        "board": "光互连",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 202.36,
+          "change_pct": 1.611850364047207,
+          "amount_cny": 10352303956.29,
+          "minute": "1100",
+          "return_5d_pct": 10.259903013131378,
+          "vwap_yuan": 203.83366063420493,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900026455&stockCode=300502",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 22,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": "实控人部分股份质押是已披露风险，不等于减持；未按减持比例计入。"
+        },
+        "business": {
+          "product": "800G/1.6T 光互联产品",
+          "revenue_and_gross_profit": "光互联产品收入 208.83 亿元，毛利约 101.19 亿元（收入减成本）",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+        },
+        "checks": {
+          "reason": "仍跑赢板块，但较10:00降温，现价低于分时均价；披露的0.25%股份质押并非减持。",
+          "confirm_or_invalidate": "验证光模块同组红盘占比回升且收复分时均价；反之只作景气验证。"
+        }
+      },
+      {
+        "code": "300394",
+        "name": "天孚通信",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 154.12,
+          "change_pct": 0.8308799476611117,
+          "amount_cny": 5714553023.78,
+          "minute": "1100",
+          "return_5d_pct": 11.237820281486833,
+          "vwap_yuan": 155.41938022606243,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "+0.83%，落后光通信模块，且较10:00回落约1.40个百分点。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900023911&stockCode=300394",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 7,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300661",
+        "name": "圣邦股份",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 72.2,
+          "change_pct": 2.805069058806775,
+          "amount_cny": 611721288.54,
+          "minute": "1100",
+          "return_5d_pct": 5.973873477175995,
+          "vwap_yuan": 72.75294219214575,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "+2.81%，仍有相对强度，低于分时均价；本轮优先新的扩散样本。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900024859&stockCode=300661",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 1,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603893",
+        "name": "瑞芯微",
+        "board": "消费电子",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 240.44,
+          "change_pct": 7.603490713806216,
+          "amount_cny": 6153173544.97,
+          "minute": "1100",
+          "return_5d_pct": 10.996214569291851,
+          "vwap_yuan": 241.02587028019008,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900033186&stockCode=603893",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 1,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": "涨幅超过前瞻B当日5%上限，且有触板未封；9月公告中的减持计划已披露结果。"
+        },
+        "business": {
+          "product": "RK系列智能应用处理器、数模混合芯片",
+          "revenue_and_gross_profit": "智能应用处理器占营收约90.37%，毛利约11.88亿元，为主要贡献",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478618.PDF"
+        },
+        "checks": {
+          "reason": "触板后未封，涨幅已高；只验证端侧热度，不列补涨。",
+          "confirm_or_invalidate": "看同组非封板股跟随，不凭二次冲高确认；炸板扩大或弱于板块时撤。"
+        }
+      },
+      {
+        "code": "603160",
+        "name": "汇顶科技",
+        "board": "消费电子",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 58.93,
+          "change_pct": 3.4222534222534184,
+          "amount_cny": 684001928.32,
+          "minute": "1100",
+          "return_5d_pct": 9.433611884865357,
+          "vwap_yuan": 58.31566490071872,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900027319&stockCode=603160",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 6,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": {
+          "product": "光学/超声波指纹、触控芯片",
+          "revenue_and_gross_profit": "指纹识别芯片收入8.79亿元为最大；触控芯片毛利约3.78亿元，高于指纹",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484729.PDF"
+        },
+        "checks": {
+          "reason": "原名单中改善最明显，从 +1.05% 到 +3.42%，跑赢消费电子。",
+          "confirm_or_invalidate": "看价能否继续守住分时均价且超额仍为正；失去其中两项、或端侧封板大面积松动，撤出重点。"
+        }
+      },
+      {
+        "code": "300782",
+        "name": "卓胜微",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 50.31,
+          "change_pct": 1.6363636363636358,
+          "amount_cny": 194467138.3,
+          "minute": "1100",
+          "return_5d_pct": -0.6908803789972273,
+          "vwap_yuan": 50.40228554026385,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "+1.64%，低于消费电子板块；不因涨幅略提高而留榜。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900036858&stockCode=300782",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 1,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603728",
+        "name": "鸣志电器",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 66.5,
+          "change_pct": 10.008271298593874,
+          "amount_cny": 1549481269.65,
+          "minute": "1100",
+          "return_5d_pct": 27.029608404966577,
+          "vwap_yuan": 65.8627839806341,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900030819&stockCode=603728",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 0,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002837",
+        "name": "英维克",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 35.15,
+          "change_pct": 0.6010303377218085,
+          "amount_cny": 491873447.47,
+          "minute": "1100",
+          "return_5d_pct": -2.4694783573806944,
+          "vwap_yuan": 35.40135074131652,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900029666&stockCode=002837",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 0,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "301018",
+        "name": "申菱环境",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 67.92,
+          "change_pct": 0.652045050385297,
+          "amount_cny": 294844195.08,
+          "minute": "1100",
+          "return_5d_pct": -6.135986733001653,
+          "vwap_yuan": 68.29998264495356,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900035574&stockCode=301018",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 0,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603757",
+        "name": "大元泵业",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 35.49,
+          "change_pct": 0.7952286282306265,
+          "amount_cny": 68390476.0,
+          "minute": "1100",
+          "return_5d_pct": 1.082312731415569,
+          "vwap_yuan": 35.54413803856348,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900031903&stockCode=603757",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 0,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603009",
+        "name": "北特科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 79.86,
+          "change_pct": 10.000000000000009,
+          "amount_cny": 1078908800.89,
+          "minute": "1100",
+          "return_5d_pct": 14.560321331229398,
+          "vwap_yuan": 78.93684525095114,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900022982&stockCode=603009",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 4,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603667",
+        "name": "五洲新春",
+        "board": "机器人执行器",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 65.89,
+          "change_pct": 1.9969040247678205,
+          "amount_cny": 3517663717.31,
+          "minute": "1100",
+          "return_5d_pct": 25.242349363238926,
+          "vwap_yuan": 65.24691990091462,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900027666&stockCode=603667",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 5,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": "半年报已披露机器人业务尚未盈利，5日涨超25%；本轮仅作强势观察，不是尚未上涨。"
+        },
+        "business": {
+          "product": "轴承、精密零部件和行星滚柱丝杠",
+          "revenue_and_gross_profit": "2026H1 轴承、精密零部件是基本盘；最大收入细分和毛利贡献排名未核实。机器人零部件约0.20亿元、仍未盈利。",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225519527.PDF#page=12"
+        },
+        "checks": {
+          "reason": "已超涨，只看扩散；半年报称机器人零件营收约0.20亿元、尚未盈利。",
+          "confirm_or_invalidate": "非封板组广度保持且有真实交付增量才提高关注；封板破裂、广度收窄或披露风险则撤。"
+        }
+      },
+      {
+        "code": "605133",
+        "name": "嵘泰股份",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 25.29,
+          "change_pct": 6.52906486941871,
+          "amount_cny": 266928643.45,
+          "minute": "1100",
+          "return_5d_pct": 6.844106463878319,
+          "vwap_yuan": 24.984896799767867,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900039741&stockCode=605133",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 3,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603011",
+        "name": "合锻智能",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 20.22,
+          "change_pct": 3.0581039755351647,
+          "amount_cny": 534904574.5,
+          "minute": "1100",
+          "return_5d_pct": 8.128342245989305,
+          "vwap_yuan": 20.102846262834294,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900023764&stockCode=603011",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 3,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "003021",
+        "name": "兆威机电",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 111.81,
+          "change_pct": 1.765723127332297,
+          "amount_cny": 1601826281.55,
+          "minute": "1100",
+          "return_5d_pct": 21.085120207927233,
+          "vwap_yuan": 112.3079817111647,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900039718&stockCode=003021",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 5,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002600",
+        "name": "领益智造",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 11.51,
+          "change_pct": 1.5887025595763493,
+          "amount_cny": 736161958.46,
+          "minute": "1100",
+          "return_5d_pct": 7.26933830382106,
+          "vwap_yuan": 11.53869720498939,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900020848&stockCode=002600",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 24,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300433",
+        "name": "蓝思科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 24.13,
+          "change_pct": 2.4193548387096753,
+          "amount_cny": 854336071.91,
+          "minute": "1100",
+          "return_5d_pct": 2.768313458262339,
+          "vwap_yuan": 24.031416224388764,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900023791&stockCode=300433",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 1,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300684",
+        "name": "中石科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 58.02,
+          "change_pct": 0.03448275862070194,
+          "amount_cny": 615417248.51,
+          "minute": "1100",
+          "return_5d_pct": 4.2025862068965525,
+          "vwap_yuan": 58.09824204499325,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900030081&stockCode=300684",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 1,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002475",
+        "name": "立讯精密",
+        "board": "消费电子",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 49.76,
+          "change_pct": 4.93462673977223,
+          "amount_cny": 4544219384.49,
+          "minute": "1100",
+          "return_5d_pct": 8.979413053000451,
+          "vwap_yuan": 49.30023286823673,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900014448&stockCode=002475",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 4,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": "消费电子毛利率10.25%；不能据AI器件主题把公司全部业绩算作算力。"
+        },
+        "business": {
+          "product": "精密零组件、模组、系统整机",
+          "revenue_and_gross_profit": "2026H1 消费电子占营收70.18%，毛利约125.55亿元，均为最大；通讯及数据中心占9.52%。",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225500221.PDF#page=12"
+        },
+        "checks": {
+          "reason": "现价在分时均价上，跑赢消费电子；并非纯算力公司。",
+          "confirm_or_invalidate": "午后零部件扩散且仍强于消费电子才确认；跌回分时均价下并相对转弱则撤。"
+        }
+      },
+      {
+        "code": "688008",
+        "name": "澜起科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 149.03,
+          "change_pct": 1.7616934107203885,
+          "amount_cny": 2265209954.0,
+          "minute": "1100",
+          "return_5d_pct": 1.1058344640434203,
+          "vwap_yuan": null,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900039002&stockCode=688008",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002881",
+        "name": "美格智能",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 43.05,
+          "change_pct": 9.989780275932535,
+          "amount_cny": 632607232.54,
+          "minute": "1100",
+          "return_5d_pct": 16.445766837976738,
+          "vwap_yuan": 42.5287891292656,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900032572&stockCode=002881",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603496",
+        "name": "恒为科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 21.05,
+          "change_pct": 3.8993089832181527,
+          "amount_cny": 232089652.49,
+          "minute": "1100",
+          "return_5d_pct": -3.084714548802936,
+          "vwap_yuan": 20.93878245520651,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900030822&stockCode=603496",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300548",
+        "name": "长芯博创",
+        "board": "光互连",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 128.29,
+          "change_pct": 2.6977265449887877,
+          "amount_cny": 1708487885.74,
+          "minute": "1100",
+          "return_5d_pct": 2.5827602750679635,
+          "vwap_yuan": 128.80541354030805,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "逐项证据不足/未执行完整路径；缺同分钟V5/A5及完整板块条件。",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900026673&stockCode=300548",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 0,
+          "active_disposal_reaches_threshold": false,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": "9月已披露特定股东减持完成；10月另见特定股东6个月不减持承诺，不将过去减持完成继续计为新计划。"
+        },
+        "business": {
+          "product": "光纤阵列、高速有源光缆及互连组件",
+          "revenue_and_gross_profit": "2026H1 数据通信、消费及工业互联网合计占营收87.67%；该合并口径毛利约7.83亿元，为披露组中最大；不能拆出单一产品利润。",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225492397.PDF#page=16"
+        },
+        "checks": {
+          "reason": "比同轮光通信指数强；仍低于分时均价，不能当成已确认接力。",
+          "confirm_or_invalidate": "先看光通信扩散回升，再看收回分时均价；若核心转弱且本股失去相对优势则撤。"
+        }
+      },
+      {
+        "code": "300476",
+        "name": "胜宏科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 132.35,
+          "change_pct": 2.3351117296837476,
+          "amount_cny": 2701342617.33,
+          "minute": "1100",
+          "return_5d_pct": 1.5343306482547003,
+          "vwap_yuan": 133.07106489310345,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900024582&stockCode=300476",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "000050",
+        "name": "深天马Ａ",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 5.35,
+          "change_pct": -0.3724394785847407,
+          "amount_cny": 28212664.0,
+          "minute": "1100",
+          "return_5d_pct": -1.291512915129156,
+          "vwap_yuan": 5.36791049887743,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssz0000050&stockCode=000050",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002594",
+        "name": "比亚迪",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 75.04,
+          "change_pct": 0.17354158323321656,
+          "amount_cny": 716940797.1,
+          "minute": "1100",
+          "return_5d_pct": 3.2329068647682035,
+          "vwap_yuan": 75.1833384473411,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gshk0001211&stockCode=002594",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002158",
+        "name": "汉钟精机",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 20.08,
+          "change_pct": 0.14962593516207878,
+          "amount_cny": 35947649.0,
+          "minute": "1100",
+          "return_5d_pct": -2.000976085895556,
+          "vwap_yuan": 20.155676478833755,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900003433&stockCode=002158",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 0,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603297",
+        "name": "永新光学",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 98.98,
+          "change_pct": 0.8148299042574747,
+          "amount_cny": 67065597.0,
+          "minute": "1100",
+          "return_5d_pct": 0.2329113924050663,
+          "vwap_yuan": 99.01904178355235,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900035546&stockCode=603297",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002281",
+        "name": "光迅科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 107.55,
+          "change_pct": 1.6636733150581229,
+          "amount_cny": 3413409243.8,
+          "minute": "1100",
+          "return_5d_pct": 0.42016806722688926,
+          "vwap_yuan": 107.88442433666778,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900007888&stockCode=002281",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": 8,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300990",
+        "name": "同飞股份",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 70.82,
+          "change_pct": 0.028248587570622874,
+          "amount_cny": 171082688.58,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 71.64866763548036,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900041512&stockCode=300990",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603516",
+        "name": "淳中科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 48.1,
+          "change_pct": 4.610700304480209,
+          "amount_cny": 566127029.38,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 48.88665584781182,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gfbj0834801&stockCode=603516",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300857",
+        "name": "协创数据",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 133.93,
+          "change_pct": 1.7705167173252434,
+          "amount_cny": 1268401786.3,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 134.83738386716132,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900039793&stockCode=300857",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "603920",
+        "name": "世运电路",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 39.71,
+          "change_pct": 2.0822622107969257,
+          "amount_cny": 629328048.01,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 39.80922080449882,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900030580&stockCode=603920",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "601138",
+        "name": "工业富联",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 38.65,
+          "change_pct": 2.3298914482393407,
+          "amount_cny": 3933065775.51,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 39.03380566303264,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900036731&stockCode=601138",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "600183",
+        "name": "生益科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 67.17,
+          "change_pct": 4.010529575720034,
+          "amount_cny": 3072538789.17,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 67.1673925645706,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600183&stockCode=600183",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "600498",
+        "name": "烽火通信",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 29.65,
+          "change_pct": 0.30446549391069944,
+          "amount_cny": 695049145.67,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 29.788118409898384,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600498&stockCode=600498",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "600487",
+        "name": "亨通光电",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 39.64,
+          "change_pct": 1.3810741687979577,
+          "amount_cny": 2421285213.31,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 39.823114970312986,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600487&stockCode=600487",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "600522",
+        "name": "中天科技",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 22.99,
+          "change_pct": 0.17429193899782813,
+          "amount_cny": 895166924.43,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 23.10710467579937,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600522&stockCode=600522",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300308",
+        "name": "中际旭创",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 455.6,
+          "change_pct": 2.382022471910128,
+          "amount_cny": 12681318737.19,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 459.6162797855106,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900022016&stockCode=300308",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "600105",
+        "name": "永鼎股份",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 22.63,
+          "change_pct": -0.4837291116974507,
+          "amount_cny": 1226218003.98,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 22.763722710294946,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600105&stockCode=600105",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "600345",
+        "name": "长江通信",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 36.26,
+          "change_pct": 4.646464646464654,
+          "amount_cny": 284149861.13,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 36.343735435639005,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssh0600345&stockCode=600345",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "300115",
+        "name": "长盈精密",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 28.32,
+          "change_pct": 1.2513407222023654,
+          "amount_cny": 1561518319.24,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 28.495743832199175,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900013488&stockCode=300115",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      },
+      {
+        "code": "002850",
+        "name": "科达利",
+        "board": null,
+        "role": "scanned",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 164.2,
+          "change_pct": 0.41585127201564376,
+          "amount_cny": 427039119.22,
+          "minute": "1100",
+          "return_5d_pct": null,
+          "vwap_yuan": 164.89906908908367,
+          "V5": null,
+          "A5": null
+        },
+        "S": null,
+        "J": null,
+        "S2": null,
+        "J2": null,
+        "paths": {
+          "T": null,
+          "R": null,
+          "S": null,
+          "N": null
+        },
+        "qualification_gap": "未入交付；追高、相对强度、上市范围或基础排雷等未完成独立核实。",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T11:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900029916&stockCode=002850",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/"
+          ],
+          "recent_announcements_reviewed": null,
+          "active_disposal_reaches_threshold": null,
+          "actual_recent_disposal_pct": null,
+          "unlock_5d_pct": null,
+          "report_appointment_verified": null,
+          "major_items": null
+        },
+        "business": null,
+        "checks": null
+      }
+    ],
+    "news": [
+      {
+        "as_of": "2026-12-17T10:31:36+08:00",
+        "url": "https://api3.cls.cn/share/article/2564544",
+        "fact": "核聚变盘中拉升；会议证据暂为二手。"
+      },
+      {
+        "as_of": "2026-12-17T09:38:11+08:00",
+        "url": "https://api3.cls.cn/share/article/2564467",
+        "fact": "液冷服务器抽样上涨；相关国标7月30日发布不是当日新增。"
+      }
+    ],
+    "audit": {
+      "research_count": 10,
+      "research_shortfall": 0,
+      "B_qualified": 0,
+      "C_qualified": 0,
+      "windvanes_qualified": 0,
+      "formal": 0,
+      "previous_1000_original_report_stock_count": 43,
+      "previous_1000_original_research_count": 10,
+      "previous_1000_valid_research_comparisons": 10,
+      "label_status": "12/16 14:30及18:30信号的D+1收盘标签尚未到期。",
+      "path_gaps": "同分钟前5日累计量额缺日；缺完整申万排行和动态成分；不报分数或胜率。"
+    }
+  }
+}
