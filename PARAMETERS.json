@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.0",
+  "version": "v0.9.1",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -167,5 +167,21 @@
       "shadow_trading_days": 60
     },
     "automatic_promotion": false
+  },
+  "report_v091": {
+    "delivery": "existing_dot_conversation",
+    "default_html": false,
+    "default_attachment": false,
+    "export_only_on_explicit_request": true,
+    "prefer_native_charts_and_tables": true,
+    "chart_target_when_supported": {
+      "intraday_min": 2,
+      "close_preferred": [
+        4,
+        6
+      ]
+    },
+    "retain_existing_research_and_risk": true,
+    "changes_schedule": false
   }
 }

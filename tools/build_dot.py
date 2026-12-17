@@ -32,12 +32,12 @@ for filename in ('INTRADAY','WEEKEND'):
     updated = updated.split(research_start,1)[0]+research_text+'\n\n'+research_end+updated.split(research_end,1)[1]
     if filename == 'INTRADAY':
         report = read('templates/report.md')
-        report_start = '## 极简交互式HTML报告'
+        report_start = '## 极简对话图表报告'
         report_end = '<!-- END INTRADAY'
         if updated.count(report_start)!=1 or updated.count(report_end)!=1:
             raise SystemExit(path+' report markers invalid')
-        shared_html = report[report.index(report_start):report.index('## 上线前自检')].strip()
-        updated = updated.split(report_start,1)[0]+shared_html+'\n\n'+report_end+updated.split(report_end,1)[1]
+        shared_report = report[report.index(report_start):report.index('## 上线前自检')].strip()
+        updated = updated.split(report_start,1)[0]+shared_report+'\n\n'+report_end+updated.split(report_end,1)[1]
     targets[path]=updated
 for path, value in targets.items():
     file=root/path
