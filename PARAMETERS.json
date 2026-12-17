@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.8.4",
+  "version": "v0.9.0",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -107,5 +107,65 @@
       "report_lookahead_trading_days": 3,
       "material_black_swan_excluded": true
     }
+  },
+  "report_v090": {
+    "risk_thresholds_changed": false,
+    "delivery_rank_only_today_return": false,
+    "priority_review_max": 3,
+    "hot_board_max": 5,
+    "future_direction_home_max": 3,
+    "core_source_fallback_required": true,
+    "risk_snapshot_recovery": "existing_slots_or_verified_history_only",
+    "chart_date_price_validation": true,
+    "browser_test_if_available": true,
+    "changes_schedule": false
+  },
+  "shadow_v090": {
+    "enabled": true,
+    "affects_formal_qualification": false,
+    "affects_original_research_rank": false,
+    "strategies": [
+      "O1",
+      "P1",
+      "L1",
+      "B1",
+      "E1",
+      "T1"
+    ],
+    "initial_hypotheses": {
+      "P1": {
+        "ma10_distance_pct": 2,
+        "volume_ratio_3_to_prior_10_max": 0.7
+      },
+      "L1": {
+        "v5_min": 1.2
+      },
+      "B1": {
+        "lookback_high_days": 20,
+        "v5_min": 1.5,
+        "prior_10_range_max_pct": 10
+      },
+      "E1": {
+        "event_window_trading_days": [
+          1,
+          5
+        ]
+      }
+    },
+    "breadth_observation_pct": [
+      45,
+      60
+    ],
+    "promotion_research_targets": {
+      "historical_years_min": 3,
+      "effective_executable_samples_min": 500,
+      "oos_net_win_rate_min": 0.6,
+      "average_profit_loss_ratio_min": 1.5,
+      "profit_factor_min": 1.5,
+      "portfolio_max_drawdown_max": 0.15,
+      "positive_after_cost": true,
+      "shadow_trading_days": 60
+    },
+    "automatic_promotion": false
   }
 }
