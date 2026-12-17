@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.1",
+  "version": "v0.9.2",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -183,5 +183,52 @@
     },
     "retain_existing_research_and_risk": true,
     "changes_schedule": false
+  },
+  "intraday_v092": {
+    "changes_schedule": false,
+    "formal_thresholds_changed": false,
+    "free_public_sources_preferred": true,
+    "independent_data_app_paused": true,
+    "optional_existing_browser_assist": true,
+    "preopen_stock_selection": false,
+    "opportunity_groups": [
+      "continuation",
+      "catch_up",
+      "new_start"
+    ],
+    "observation_windows_trading_minutes": [
+      15,
+      30
+    ],
+    "new_hard_score_thresholds": false,
+    "require_fresh_scan": true,
+    "delta_statuses": [
+      "added",
+      "retained",
+      "downgraded",
+      "removed",
+      "pending"
+    ],
+    "risk_gate_evidence": {
+      "longstanding_unresolved_required": true,
+      "required_checks": [
+        "recent_announcements",
+        "active_reductions",
+        "executed_reductions",
+        "unlocks",
+        "report_appointment",
+        "unresolved_material_events",
+        "latest_updates"
+      ],
+      "unknown_required_check_excluded": true,
+      "evidenced_not_applicable_allowed": true
+    },
+    "same_session_review": {
+      "original_denominator_first": true,
+      "mean_and_median": true,
+      "benchmark_excess": true,
+      "largest_positive_contribution_sensitivity": true,
+      "observation_not_trade_return": true
+    }
   }
 }
