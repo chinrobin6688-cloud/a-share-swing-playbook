@@ -1,0 +1,1501 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-17/1000.json",
+  "date": "2026-12-17",
+  "slot": "1000",
+  "created_at": "2026-12-17T10:04:19.963020+08:00",
+  "as_of": "2026-12-17T10:00:00+08:00",
+  "rules_commit": "9c8cb38202cfb0177a4ef434db0c3ebf397ccdfe",
+  "rules_blob": "520b0dec195363a6760dd4b7d9cc2f9cf1ce22f9",
+  "rules_version": "v0.8.4",
+  "coverage": {
+    "expected": null,
+    "verified": 43,
+    "missing": null,
+    "reason": "定向取样，不是全市场。10只通过基础排雷，V5/A5及完整B均未完成。"
+  },
+  "sources": [
+    {
+      "url": "https://push2.eastmoney.com/api/qt/ulist.np/get?secids=1.000001,0.399001,1.000985&fltt=2&fields=f12,f14,f2,f3,f6,f104,f105,f106,f124",
+      "as_of": "2026-12-17T10:00:00+08:00",
+      "basis": "沪深面板供应商口径，09:59:18–21"
+    },
+    {
+      "url": "https://quote.eastmoney.com/ztb/",
+      "as_of": "2026-12-17T10:00:00+08:00",
+      "basis": "10:00分钟实价交叉核验样本，排除北交所"
+    },
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/day/query?code=sh000985",
+      "as_of": "2026-12-17T10:00:00+08:00",
+      "basis": "10:00 分钟中证全指"
+    },
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/day/query?code=sh000001",
+      "as_of": "2026-12-17T10:00:00+08:00",
+      "basis": "10:00 分钟上证"
+    },
+    {
+      "url": "https://data.eastmoney.com/executive/gdzjc.html",
+      "as_of": "2026-12-17T10:00:00+08:00",
+      "basis": "实际减持对照"
+    },
+    {
+      "url": "https://data.eastmoney.com/dxf/",
+      "as_of": "2026-12-17T10:00:00+08:00",
+      "basis": "近五交易日解禁对照"
+    },
+    {
+      "url": "https://data.eastmoney.com/bbsj/202609/yysj.html",
+      "as_of": "2026-12-17T10:00:00+08:00",
+      "basis": "近三交易日报告预约对照"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "orange",
+      "risk_basis": "前两个完整交易日有独立橙色；当前未满足正式解除条件",
+      "indices": [
+        {
+          "code": "sh000001",
+          "price": 3626.74,
+          "pct": 0.1269967477789402,
+          "prev": 3622.14,
+          "at": "1000"
+        },
+        {
+          "code": "sh000985",
+          "price": 5012.48,
+          "pct": 0.46701061096210417,
+          "prev": 4989.18,
+          "at": "1000"
+        },
+        {
+          "code": "sz399001",
+          "price": 10888.28,
+          "pct": 0.7596571964772147,
+          "prev": 10806.19,
+          "at": "1000"
+        },
+        {
+          "code": "sz399006",
+          "price": 2386.79,
+          "pct": 1.1690353974423529,
+          "prev": 2359.21,
+          "at": "1000"
+        },
+        {
+          "code": "sh000852",
+          "price": 6231.87,
+          "pct": 0.6351190303171217,
+          "prev": 6192.54,
+          "at": "1000"
+        },
+        {
+          "code": "sh000688",
+          "price": 1348.49,
+          "pct": 0.3497570304884068,
+          "prev": 1343.79,
+          "at": "1000"
+        }
+      ],
+      "first_half_hour_hs_amount_cny": 435027879813.55005,
+      "provider_proxy_breadth": 0.5935311083642357,
+      "exact_W": null,
+      "limit_up_known": 23,
+      "limit_down_known": 5,
+      "opened_known": 13
+    },
+    "boards": [
+      {
+        "code": "BK1145",
+        "name": "机器人执行器",
+        "change_pct": 0.03,
+        "up": 21,
+        "down": 20,
+        "amount_cny": 14603841814.0,
+        "A5": null
+      },
+      {
+        "code": "BK1304",
+        "name": "锂电专用设备",
+        "change_pct": 0.28,
+        "up": 9,
+        "down": 9,
+        "amount_cny": 1298620249.0,
+        "A5": null
+      },
+      {
+        "code": "BK1136",
+        "name": "光通信模块",
+        "change_pct": 1.14,
+        "up": 110,
+        "down": 20,
+        "amount_cny": 57989211557.0,
+        "A5": null
+      },
+      {
+        "code": "BK1326",
+        "name": "半导体设备",
+        "change_pct": -0.85,
+        "up": 5,
+        "down": 23,
+        "amount_cny": 11361069880.0,
+        "A5": null
+      },
+      {
+        "code": "BK1137",
+        "name": "存储芯片",
+        "change_pct": 0.49,
+        "up": 90,
+        "down": 53,
+        "amount_cny": 47433878643.0,
+        "A5": null
+      },
+      {
+        "code": "BK1037",
+        "name": "消费电子",
+        "change_pct": 2.2,
+        "up": 81,
+        "down": 13,
+        "amount_cny": 14066758988.0,
+        "A5": null
+      },
+      {
+        "code": "BK0982",
+        "name": "电子车牌",
+        "change_pct": 0.76,
+        "up": 12,
+        "down": 4,
+        "amount_cny": 373513242.0,
+        "A5": null
+      },
+      {
+        "code": "BK1173",
+        "name": "锂矿概念",
+        "change_pct": 0.59,
+        "up": 25,
+        "down": 12,
+        "amount_cny": 7143277406.0,
+        "A5": null
+      },
+      {
+        "code": "BK0737",
+        "name": "软件开发",
+        "change_pct": 1.58,
+        "up": 115,
+        "down": 22,
+        "amount_cny": 13721770043.0,
+        "A5": null
+      },
+      {
+        "code": "BK0803",
+        "name": "股权转让",
+        "change_pct": 0.11,
+        "up": 19,
+        "down": 17,
+        "amount_cny": 2368371775.0,
+        "A5": null
+      },
+      {
+        "code": "BK0475",
+        "name": "银行Ⅱ",
+        "change_pct": -0.4,
+        "up": 8,
+        "down": 32,
+        "amount_cny": 6722524815.0,
+        "A5": null
+      },
+      {
+        "code": "BK0481",
+        "name": "汽车零部件",
+        "change_pct": 0.26,
+        "up": 153,
+        "down": 114,
+        "amount_cny": 18834265559.0,
+        "A5": null
+      },
+      {
+        "code": "BK0447",
+        "name": "互联网服务",
+        "change_pct": 0.78,
+        "up": 119,
+        "down": 35,
+        "amount_cny": 20251902119.0,
+        "A5": null
+      },
+      {
+        "code": "BK1263",
+        "name": "摩托车及其他",
+        "change_pct": 0.02,
+        "up": 9,
+        "down": 11,
+        "amount_cny": 857581899.0,
+        "A5": null
+      }
+    ],
+    "stocks": [
+      {
+        "code": "603005",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 21.22,
+          "change_pct": 0.37842951750235443,
+          "amount_cny": 83207854.53,
+          "at": "1000",
+          "intraday_upper_yuan": 23.25,
+          "return_5d_pct": -1.1644154634373516,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "603083",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 106.9,
+          "change_pct": 0.5644402634054746,
+          "amount_cny": 1278367831.55,
+          "at": "1000",
+          "intraday_upper_yuan": 116.93,
+          "return_5d_pct": 6.910691069106911,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "603160",
+        "board": "端侧指纹/触控",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 57.58,
+          "change_pct": 1.053001053001057,
+          "amount_cny": 362242174.7,
+          "at": "1000",
+          "intraday_upper_yuan": 62.68,
+          "return_5d_pct": 6.926648096564536,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "光学/超声波指纹、触控芯片",
+          "revenue_and_gross_profit": "指纹识别芯片收入8.79亿元为最大；触控芯片毛利约3.78亿元，高于指纹",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484729.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603160",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "与手机相关而非存储，验证消费电子扩散和个股承接"
+        }
+      },
+      {
+        "code": "603228",
+        "board": "光模块/服务器 PCB",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 59.4,
+          "change_pct": 3.5384347219801215,
+          "amount_cny": 712324646.0,
+          "at": "1000",
+          "intraday_upper_yuan": 63.11,
+          "return_5d_pct": 4.009805638241981,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "高频高速多层 PCB、高速光模块板",
+          "revenue_and_gross_profit": "PCB 为主营；细分最大收入/毛利未能核实，不将算力应用等同现有收入",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493416.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603228",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "跟踪高阶PCB与光器件联动；中期价格尚未收复 MA20"
+        }
+      },
+      {
+        "code": "603501",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 81.47,
+          "change_pct": 2.866161616161622,
+          "amount_cny": 620703942.49,
+          "at": "1000",
+          "intraday_upper_yuan": 87.12,
+          "return_5d_pct": 8.050397877984071,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "603659",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 18.19,
+          "change_pct": -0.4923413566739643,
+          "amount_cny": 90165698.74,
+          "at": "1000",
+          "intraday_upper_yuan": 20.11,
+          "return_5d_pct": 3.942857142857159,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "603728",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 65.78,
+          "change_pct": 8.817204301075265,
+          "amount_cny": 1329715584.76,
+          "at": "1000",
+          "intraday_upper_yuan": 66.5,
+          "return_5d_pct": 25.654250238777454,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "603893",
+        "board": "端侧AI SoC",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 237.03,
+          "change_pct": 6.07742224211234,
+          "amount_cny": 4065558583.03,
+          "at": "1000",
+          "intraday_upper_yuan": 245.8,
+          "return_5d_pct": 9.42202936016987,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "RK系列智能应用处理器、数模混合芯片",
+          "revenue_and_gross_profit": "智能应用处理器占营收约90.37%，毛利约11.88亿元，为主要贡献",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478618.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603893",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "曾触板后开板；>MA20约10%，仅强势背景；股东捐赠非二级市场减持，公告称过户后锁定六个月"
+        }
+      },
+      {
+        "code": "603986",
+        "board": "存储芯片设计",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 229.72,
+          "change_pct": 3.0273130914472812,
+          "amount_cny": 2438397593.83,
+          "at": "1000",
+          "intraday_upper_yuan": 245.27,
+          "return_5d_pct": 1.1714965207434203,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "NOR Flash、SLC NAND、利基型 DRAM",
+          "revenue_and_gross_profit": "存储芯片约 84.97%；存储芯片也是最大毛利来源（约66.41亿元，收入减成本）",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603986",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "实控人累计增持的权益变动，不是减持；存储板块扩散能否持续"
+        }
+      },
+      {
+        "code": "688072",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 627.72,
+          "change_pct": -1.5788896031609045,
+          "amount_cny": 1554746313.0,
+          "at": "1000",
+          "intraday_upper_yuan": 765.35,
+          "return_5d_pct": null,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "688498",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 825.01,
+          "change_pct": 1.1041666666666616,
+          "amount_cny": 2602584449.0,
+          "at": "1000",
+          "intraday_upper_yuan": 979.2,
+          "return_5d_pct": null,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002050",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 35.88,
+          "change_pct": 0.25146689019279744,
+          "amount_cny": 1235116196.26,
+          "at": "1000",
+          "intraday_upper_yuan": 39.37,
+          "return_5d_pct": 6.753942279083613,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002156",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 43.04,
+          "change_pct": 0.5842486562280813,
+          "amount_cny": 522618648.46,
+          "at": "1000",
+          "intraday_upper_yuan": 47.07,
+          "return_5d_pct": -4.057066428889877,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002371",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 553.45,
+          "change_pct": -0.3708304080934588,
+          "amount_cny": 1302888967.09,
+          "at": "1000",
+          "intraday_upper_yuan": 611.06,
+          "return_5d_pct": -0.007226869500798205,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002463",
+        "board": "服务器/交换机 PCB",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 83.7,
+          "change_pct": 5.243304413428906,
+          "amount_cny": 2626594935.35,
+          "at": "1000",
+          "intraday_upper_yuan": 87.48,
+          "return_5d_pct": 5.269777386492258,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "高多层数据通讯 PCB",
+          "revenue_and_gross_profit": "数据通讯收入 113.30 亿元；数据通讯毛利约 49.01 亿元，为主要来源",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002463",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "板块强度样本；本轮涨幅已超过前瞻线，避免追高"
+        }
+      },
+      {
+        "code": "002472",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 49.16,
+          "change_pct": -1.24548011249499,
+          "amount_cny": 1348652336.89,
+          "at": "1000",
+          "intraday_upper_yuan": 54.76,
+          "return_5d_pct": 18.887545344619095,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002747",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 28.54,
+          "change_pct": -2.0254033642293168,
+          "amount_cny": 649142866.83,
+          "at": "1000",
+          "intraday_upper_yuan": 32.04,
+          "return_5d_pct": null,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002812",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 41.86,
+          "change_pct": -0.19074868860275984,
+          "amount_cny": 120104962.62,
+          "at": "1000",
+          "intraday_upper_yuan": 46.13,
+          "return_5d_pct": 2.8753993610223683,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002850",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 162.83,
+          "change_pct": -0.42196673189823786,
+          "amount_cny": 255629617.6,
+          "at": "1000",
+          "intraday_upper_yuan": 179.87,
+          "return_5d_pct": 11.55796108522884,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002916",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 222.5,
+          "change_pct": 3.8361022960612168,
+          "amount_cny": 1530274199.11,
+          "at": "1000",
+          "intraday_upper_yuan": 235.71,
+          "return_5d_pct": -1.6922193257632667,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "002938",
+        "board": "通信/端侧 PCB",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 46.85,
+          "change_pct": 2.921792618629171,
+          "amount_cny": 347744635.31,
+          "at": "1000",
+          "intraday_upper_yuan": 50.07,
+          "return_5d_pct": 1.6489477110002149,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "多层板、FPC、SLP",
+          "revenue_and_gross_profit": "通讯用板收入占 58.36%；按披露产品数据，通讯用板毛利约 20.03 亿元",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468757.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=002938",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "光模块为部分应用，不把全部通讯用板算为光通信；未收复MA20"
+        }
+      },
+      {
+        "code": "002979",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 57.49,
+          "change_pct": -0.8622176237282342,
+          "amount_cny": 613774604.39,
+          "at": "1000",
+          "intraday_upper_yuan": 63.79,
+          "return_5d_pct": 12.285156249999996,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300073",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 32.36,
+          "change_pct": -0.9185548071034777,
+          "amount_cny": 107361002.64,
+          "at": "1000",
+          "intraday_upper_yuan": 39.19,
+          "return_5d_pct": 3.817773500160393,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300124",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 57.38,
+          "change_pct": -0.863856254319284,
+          "amount_cny": 437523951.69,
+          "at": "1000",
+          "intraday_upper_yuan": 69.46,
+          "return_5d_pct": 5.672191528545123,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300223",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 92.94,
+          "change_pct": 1.7628380597832116,
+          "amount_cny": 671950673.0,
+          "at": "1000",
+          "intraday_upper_yuan": 109.6,
+          "return_5d_pct": -1.754756871035934,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300308",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 465.0,
+          "change_pct": 4.494382022471921,
+          "amount_cny": 7761874198.84,
+          "at": "1000",
+          "intraday_upper_yuan": 534.0,
+          "return_5d_pct": 12.4410591222343,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300316",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 31.11,
+          "change_pct": -0.3204101249599578,
+          "amount_cny": 40536196.0,
+          "at": "1000",
+          "intraday_upper_yuan": 37.45,
+          "return_5d_pct": -0.03213367609254947,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300327",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 20.93,
+          "change_pct": 1.1111111111111072,
+          "amount_cny": 32955363.72,
+          "at": "1000",
+          "intraday_upper_yuan": 24.84,
+          "return_5d_pct": 2.6483570377636045,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300346",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 44.65,
+          "change_pct": 0.04481290611695332,
+          "amount_cny": 239592210.76,
+          "at": "1000",
+          "intraday_upper_yuan": 53.56,
+          "return_5d_pct": -5.522640710960647,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300394",
+        "board": "精密光器件",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 156.26,
+          "change_pct": 2.230945371279036,
+          "amount_cny": 3306137608.64,
+          "at": "1000",
+          "intraday_upper_yuan": 183.42,
+          "return_5d_pct": 12.7823890292313,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "无源光器件、精密耦合与封装",
+          "revenue_and_gross_profit": "已披露产品中无源光器件收入 15.30 亿元、毛利约 11.00 亿元，均居首",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480328.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300394",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "正偏离MA20约13%，已明显上涨；仅看光器件联动、非前瞻"
+        }
+      },
+      {
+        "code": "300433",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 23.81,
+          "change_pct": 1.0611205432937254,
+          "amount_cny": 400371863.26,
+          "at": "1000",
+          "intraday_upper_yuan": 28.27,
+          "return_5d_pct": null,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300457",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 16.88,
+          "change_pct": -0.11834319526626835,
+          "amount_cny": 54340041.63,
+          "at": "1000",
+          "intraday_upper_yuan": 20.28,
+          "return_5d_pct": 4.649721016738995,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300458",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 28.03,
+          "change_pct": 2.9379360998898374,
+          "amount_cny": 607443033.52,
+          "at": "1000",
+          "intraday_upper_yuan": 32.68,
+          "return_5d_pct": 4.9026946107784575,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300474",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 44.69,
+          "change_pct": 0.562556255625557,
+          "amount_cny": 75535231.94,
+          "at": "1000",
+          "intraday_upper_yuan": 53.33,
+          "return_5d_pct": -5.377937751429174,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300502",
+        "board": "高速光模块",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 206.31,
+          "change_pct": 3.5952799397439117,
+          "amount_cny": 6028197901.29,
+          "at": "1000",
+          "intraday_upper_yuan": 238.98,
+          "return_5d_pct": 12.412139704680424,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "800G/1.6T 光互联产品",
+          "revenue_and_gross_profit": "光互联产品收入 208.83 亿元，毛利约 101.19 亿元（收入减成本）",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300502",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "近3/5日偏热；官方披露实控人本次质押占总股本0.25%，并称无平仓风险"
+        }
+      },
+      {
+        "code": "300508",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 56.73,
+          "change_pct": 3.220524017467241,
+          "amount_cny": 598713361.88,
+          "at": "1000",
+          "intraday_upper_yuan": 65.95,
+          "return_5d_pct": null,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300567",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 128.28,
+          "change_pct": -1.2775126981683815,
+          "amount_cny": 654023055.24,
+          "at": "1000",
+          "intraday_upper_yuan": 155.93,
+          "return_5d_pct": null,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300604",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 216.92,
+          "change_pct": -1.7038245423237397,
+          "amount_cny": 1150925519.05,
+          "at": "1000",
+          "intraday_upper_yuan": 264.82,
+          "return_5d_pct": -8.00678541136557,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300661",
+        "board": "端侧/工业模拟IC",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 72.53,
+          "change_pct": 3.2749537234799897,
+          "amount_cny": 401346765.67,
+          "at": "1000",
+          "intraday_upper_yuan": 84.28,
+          "return_5d_pct": 6.458241596947012,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "电源管理芯片、信号链芯片",
+          "revenue_and_gross_profit": "电源管理产品收入 15.21 亿元，按披露产品计算毛利约7.30亿元，高于信号链",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531990.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300661",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "前3日涨幅约8.11%；模拟器件不等于存储，等待信号链同步"
+        }
+      },
+      {
+        "code": "300672",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 127.2,
+          "change_pct": 2.407213589888091,
+          "amount_cny": 326667845.92,
+          "at": "1000",
+          "intraday_upper_yuan": 149.05,
+          "return_5d_pct": 0.3154574132492094,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300750",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 206.5,
+          "change_pct": 0.16492045013580814,
+          "amount_cny": 1832446902.97,
+          "at": "1000",
+          "intraday_upper_yuan": 247.39,
+          "return_5d_pct": 2.167029487433214,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      },
+      {
+        "code": "300782",
+        "board": "射频前端",
+        "role": "relative_research",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": true,
+        "delivery_role": "relative_research",
+        "metrics": {
+          "price_yuan": 50.17,
+          "change_pct": 1.3535353535353511,
+          "amount_cny": 84915442.26,
+          "at": "1000",
+          "intraday_upper_yuan": 59.4,
+          "return_5d_pct": -0.9672325305961182,
+          "V5": null,
+          "A5": null
+        },
+        "business": {
+          "product": "射频模组、滤波和分立器件",
+          "revenue_and_gross_profit": "射频模组收入9.29亿元，超过分立器件；已披露产品中，分立器件毛利约1.47亿元较高",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506703.PDF"
+        },
+        "qualification_gap": "缺同口径V5/A5及完整正式门槛/研究分，不能加入合格前瞻",
+        "basic_risk_gate": {
+          "status": "pass",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [
+            "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=300782",
+            "https://data.eastmoney.com/executive/gdzjc.html",
+            "https://data.eastmoney.com/dxf/",
+            "https://data.eastmoney.com/bbsj/202609/yysj.html"
+          ],
+          "major_items": "端侧备选，仅相对观察；仍在MA20下方，看板块上涨能否扩展"
+        }
+      },
+      {
+        "code": "301308",
+        "board": null,
+        "role": "screened",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "delivery_role": null,
+        "metrics": {
+          "price_yuan": 202.25,
+          "change_pct": 2.151623819384807,
+          "amount_cny": 695331560.61,
+          "at": "1000",
+          "intraday_upper_yuan": 237.59,
+          "return_5d_pct": null,
+          "V5": null,
+          "A5": null
+        },
+        "business": null,
+        "qualification_gap": "未完成全部基本风险及业务验证，不入榜",
+        "basic_risk_gate": {
+          "status": "pending",
+          "checked_at": "2026-12-17T10:00:00+08:00",
+          "sources": [],
+          "major_items": null
+        }
+      }
+    ],
+    "news": [],
+    "audit": {
+      "research_count": 10,
+      "watchlist_gap": 0,
+      "formal": 0,
+      "technical_data_gap": "同分钟前5个交易日样本不足；没有填充概率或完整评分。",
+      "history": "此前盘前冻结信号已回读，原日1后续尚未收盘。"
+    }
+  }
+}
