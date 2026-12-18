@@ -1,0 +1,1289 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-18/1430.json",
+  "date": "2026-12-18",
+  "slot": "14:30",
+  "created_at": "2026-12-18T06:33:13.751Z",
+  "as_of": "2026-12-18T14:30:00+08:00",
+  "rules_commit": "bbe031418a7cad8a62be46099c7b6ceeabed93f6",
+  "rules_blob": "b2880367e8fb3304c12c30e030ff2700ecd64a4b",
+  "rules_version": "v0.9.6",
+  "coverage": {
+    "expected": null,
+    "verified": 61,
+    "missing": null,
+    "reason": "Public price sample; exact official breadth, comparable sector VWAP and eligibility gates not complete."
+  },
+  "sources": [
+    {
+      "url": "https://quotes.sina.cn/cn/api/json.php/CN_MarketDataService.getKLineData?symbol=sh000001&scale=5&ma=no&datalen=62",
+      "as_of": "2026-12-18T14:30:00+08:00",
+      "basis": "5-min closes"
+    },
+    {
+      "url": "https://x-quote.cls.cn/quote/index/home",
+      "as_of": null,
+      "basis": "post-slot provider snapshot"
+    },
+    {
+      "url": "https://data.10jqka.com.cn/funds/hyzjl/",
+      "as_of": null,
+      "basis": "post-slot industry sample"
+    },
+    {
+      "url": "https://data.10jqka.com.cn/funds/gnzjl/",
+      "as_of": null,
+      "basis": "post-slot concept sample"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "gray",
+      "w": null,
+      "u": null,
+      "l": null,
+      "indices": [
+        {
+          "code": "000001",
+          "prev": 3616.042,
+          "close": 3609.26,
+          "change_pct": -0.19,
+          "pct_1330": -0.14,
+          "price_1415": 3611.656,
+          "return_15m_pct": -0.0663407589205578
+        },
+        {
+          "code": "399001",
+          "prev": 10813.228,
+          "close": 10720.536,
+          "change_pct": -0.86,
+          "pct_1330": -0.83,
+          "price_1415": 10734.199,
+          "return_15m_pct": -0.12728476526288057
+        },
+        {
+          "code": "399006",
+          "prev": 2366.471,
+          "close": 2339.916,
+          "change_pct": -1.12,
+          "pct_1330": -1,
+          "price_1415": 2346.338,
+          "return_15m_pct": -0.2737031067135298
+        },
+        {
+          "code": "000688",
+          "prev": 1340.118,
+          "close": 1340.364,
+          "change_pct": 0.02,
+          "pct_1330": 0.06,
+          "price_1415": 1343.414,
+          "return_15m_pct": -0.22703351312401976
+        },
+        {
+          "code": "000852",
+          "prev": 6203.242,
+          "close": 6133.507,
+          "change_pct": -1.12,
+          "pct_1330": -1.06,
+          "price_1415": 6141.36,
+          "return_15m_pct": -0.1278706996495904
+        }
+      ],
+      "provider_snapshot": {
+        "provider": "CLS",
+        "rise": 1437,
+        "fall": 3578,
+        "flat": 208,
+        "up_limit_field": 52,
+        "down_limit_field": 18,
+        "scope": "post-slot provider snapshot; not official W/U/L"
+      }
+    },
+    "boards": [
+      {
+        "name": "海南自贸",
+        "state": "relative_strength_narrowing"
+      },
+      {
+        "name": "半导体设备",
+        "state": "partial_rebound"
+      },
+      {
+        "name": "光模块",
+        "state": "weakening_15m"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "600515",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600515",
+          "prev": 2.32,
+          "close": 2.4,
+          "change_pct": 3.45,
+          "pct_1330": 3.88,
+          "price_1415": 2.41,
+          "return_15m_pct": -0.4149377593361092
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "601888",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601888",
+          "prev": 51.64,
+          "close": 51.93,
+          "change_pct": 0.56,
+          "pct_1330": 0.77,
+          "price_1415": 52,
+          "return_15m_pct": -0.13461538461538858
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "000796",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000796",
+          "prev": 3.07,
+          "close": 3.38,
+          "change_pct": 10.1,
+          "pct_1330": 10.1,
+          "price_1415": 3.38,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002320",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002320",
+          "prev": 5.17,
+          "close": 5.69,
+          "change_pct": 10.06,
+          "pct_1330": 10.06,
+          "price_1415": 5.69,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "000572",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000572",
+          "prev": 3.18,
+          "close": 3.5,
+          "change_pct": 10.06,
+          "pct_1330": 10.06,
+          "price_1415": 3.5,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "000566",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000566",
+          "prev": 3.44,
+          "close": 3.78,
+          "change_pct": 9.88,
+          "pct_1330": 9.88,
+          "price_1415": 3.78,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "300086",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300086",
+          "prev": 4.58,
+          "close": 5.5,
+          "change_pct": 20.09,
+          "pct_1330": 20.09,
+          "price_1415": 5.5,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688012",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688012",
+          "prev": 271,
+          "close": 273.4,
+          "change_pct": 0.89,
+          "pct_1330": 0.51,
+          "price_1415": 272.88,
+          "return_15m_pct": 0.19055995309291696
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002371",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002371",
+          "prev": 547.47,
+          "close": 554,
+          "change_pct": 1.19,
+          "pct_1330": 0.83,
+          "price_1415": 554.2,
+          "return_15m_pct": -0.03608805485385558
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688072",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688072",
+          "prev": 600.83,
+          "close": 602.52,
+          "change_pct": 0.28,
+          "pct_1330": -0.14,
+          "price_1415": 602.03,
+          "return_15m_pct": 0.08139129279272073
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "301629",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "301629",
+          "prev": 199.88,
+          "close": 191.39,
+          "change_pct": -4.25,
+          "pct_1330": -4.48,
+          "price_1415": 192.26,
+          "return_15m_pct": -0.45251222303130945
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "300308",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300308",
+          "prev": 457.99,
+          "close": 451.97,
+          "change_pct": -1.31,
+          "pct_1330": -1.01,
+          "price_1415": 454.85,
+          "return_15m_pct": -0.6331757722326081
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "300394",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300394",
+          "prev": 154.2,
+          "close": 149.7,
+          "change_pct": -2.92,
+          "pct_1330": -2.09,
+          "price_1415": 150.89,
+          "return_15m_pct": -0.7886539863476649
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688498",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688498",
+          "prev": 808.99,
+          "close": 791.28,
+          "change_pct": -2.19,
+          "pct_1330": -0.47,
+          "price_1415": 796.41,
+          "return_15m_pct": -0.6441405808565892
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "603228",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603228",
+          "prev": 59.04,
+          "close": 57.74,
+          "change_pct": -2.2,
+          "pct_1330": -2.05,
+          "price_1415": 57.91,
+          "return_15m_pct": -0.2935589708167763
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002938",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002938",
+          "prev": 46.5,
+          "close": 45.95,
+          "change_pct": -1.18,
+          "pct_1330": -1.08,
+          "price_1415": 46,
+          "return_15m_pct": -0.10869565217390686
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600183",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600183",
+          "prev": 66.68,
+          "close": 65.04,
+          "change_pct": -2.46,
+          "pct_1330": -2.01,
+          "price_1415": 65.37,
+          "return_15m_pct": -0.5048187241854074
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "300602",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300602",
+          "prev": 31.26,
+          "close": 27.96,
+          "change_pct": -10.56,
+          "pct_1330": -9.88,
+          "price_1415": 27.94,
+          "return_15m_pct": 0.07158196134573469
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002837",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002837",
+          "prev": 35.43,
+          "close": 34.24,
+          "change_pct": -3.36,
+          "pct_1330": -3.25,
+          "price_1415": 34.34,
+          "return_15m_pct": -0.2912055911473588
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "301018",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "301018",
+          "prev": 68.49,
+          "close": 67.24,
+          "change_pct": -1.83,
+          "pct_1330": -1.77,
+          "price_1415": 67.5,
+          "return_15m_pct": -0.3851851851851884
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "300499",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300499",
+          "prev": 22.32,
+          "close": 21.77,
+          "change_pct": -2.46,
+          "pct_1330": -2.37,
+          "price_1415": 21.83,
+          "return_15m_pct": -0.2748511223087391
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "000977",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000977",
+          "prev": 47.23,
+          "close": 46.73,
+          "change_pct": -1.06,
+          "pct_1330": -0.76,
+          "price_1415": 46.79,
+          "return_15m_pct": -0.12823252831801746
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "603019",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603019",
+          "prev": 81.19,
+          "close": 80.36,
+          "change_pct": -1.02,
+          "pct_1330": -0.85,
+          "price_1415": 80.4,
+          "return_15m_pct": -0.04975124378110429
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600036",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600036",
+          "prev": 42.24,
+          "close": 42.59,
+          "change_pct": 0.83,
+          "pct_1330": 0.52,
+          "price_1415": 42.51,
+          "return_15m_pct": 0.1881910138791021
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "601398",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601398",
+          "prev": 8.69,
+          "close": 8.67,
+          "change_pct": -0.23,
+          "pct_1330": 0,
+          "price_1415": 8.67,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600396",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600396",
+          "prev": 8.92,
+          "close": 9.81,
+          "change_pct": 9.98,
+          "pct_1330": 9.98,
+          "price_1415": 9.81,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600098",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600098",
+          "prev": 6.65,
+          "close": 6.78,
+          "change_pct": 1.95,
+          "pct_1330": 1.8,
+          "price_1415": 6.77,
+          "return_15m_pct": 0.1477104874446189
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "000539",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000539",
+          "prev": 5.02,
+          "close": 5.12,
+          "change_pct": 1.99,
+          "pct_1330": 1.79,
+          "price_1415": 5.11,
+          "return_15m_pct": 0.1956947162426559
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600900",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600900",
+          "prev": 30.37,
+          "close": 30.3,
+          "change_pct": -0.23,
+          "pct_1330": -0.53,
+          "price_1415": 30.25,
+          "return_15m_pct": 0.16528925619834212
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600905",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600905",
+          "prev": 3.16,
+          "close": 3.09,
+          "change_pct": -2.22,
+          "pct_1330": -2.22,
+          "price_1415": 3.08,
+          "return_15m_pct": 0.32467532467532756
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "601016",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601016",
+          "prev": 2.79,
+          "close": 2.79,
+          "change_pct": 0,
+          "pct_1330": 0,
+          "price_1415": 2.79,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002241",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002241",
+          "prev": 22.53,
+          "close": 22.3,
+          "change_pct": -1.02,
+          "pct_1330": -0.75,
+          "price_1415": 22.3,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002600",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002600",
+          "prev": 11.36,
+          "close": 11.01,
+          "change_pct": -3.08,
+          "pct_1330": -3.26,
+          "price_1415": 11.02,
+          "return_15m_pct": -0.09074410163338875
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002273",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002273",
+          "prev": 22.8,
+          "close": 22.22,
+          "change_pct": -2.54,
+          "pct_1330": -2.72,
+          "price_1415": 22.29,
+          "return_15m_pct": -0.3140421713773045
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002045",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002045",
+          "prev": 12.24,
+          "close": 13.46,
+          "change_pct": 9.97,
+          "pct_1330": 9.97,
+          "price_1415": 13.46,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600703",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600703",
+          "prev": 7.94,
+          "close": 7.89,
+          "change_pct": -0.63,
+          "pct_1330": -0.76,
+          "price_1415": 7.9,
+          "return_15m_pct": -0.12658227848102444
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600171",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600171",
+          "prev": 23.61,
+          "close": 24.65,
+          "change_pct": 4.4,
+          "pct_1330": -6.18,
+          "price_1415": 24.95,
+          "return_15m_pct": -1.2024048096192397
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "603986",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603986",
+          "prev": 226.95,
+          "close": 224.92,
+          "change_pct": -0.89,
+          "pct_1330": -0.79,
+          "price_1415": 225.7,
+          "return_15m_pct": -0.34559149313247994
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688008",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688008",
+          "prev": 149.95,
+          "close": 148.85,
+          "change_pct": -0.73,
+          "pct_1330": -1.15,
+          "price_1415": 149.32,
+          "return_15m_pct": -0.3147602464505739
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "603501",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603501",
+          "prev": 82.43,
+          "close": 79.55,
+          "change_pct": -3.49,
+          "pct_1330": -2.56,
+          "price_1415": 79.55,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688981",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688981",
+          "prev": 119.25,
+          "close": 119.8,
+          "change_pct": 0.46,
+          "pct_1330": 0.74,
+          "price_1415": 120.25,
+          "return_15m_pct": -0.3742203742203798
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688256",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688256",
+          "prev": 947.04,
+          "close": 937.48,
+          "change_pct": -1.01,
+          "pct_1330": -0.01,
+          "price_1415": 944.3,
+          "return_15m_pct": -0.7222281054749535
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688041",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688041",
+          "prev": 194.4,
+          "close": 196.63,
+          "change_pct": 1.15,
+          "pct_1330": 1.27,
+          "price_1415": 197.03,
+          "return_15m_pct": -0.20301476932447216
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002156",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002156",
+          "prev": 42.63,
+          "close": 42.18,
+          "change_pct": -1.06,
+          "pct_1330": -0.61,
+          "price_1415": 42.32,
+          "return_15m_pct": -0.33081285444234165
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002185",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002185",
+          "prev": 13.62,
+          "close": 13.48,
+          "change_pct": -1.03,
+          "pct_1330": -0.88,
+          "price_1415": 13.49,
+          "return_15m_pct": -0.0741289844329085
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600584",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600584",
+          "prev": 55.18,
+          "close": 54.6,
+          "change_pct": -1.05,
+          "pct_1330": -0.45,
+          "price_1415": 54.81,
+          "return_15m_pct": -0.3831417624521105
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "603005",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603005",
+          "prev": 21.05,
+          "close": 20.76,
+          "change_pct": -1.38,
+          "pct_1330": -1.09,
+          "price_1415": 20.83,
+          "return_15m_pct": -0.3360537686029619
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "603690",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603690",
+          "prev": 19.32,
+          "close": 21.25,
+          "change_pct": 9.99,
+          "pct_1330": -0.67,
+          "price_1415": 21.25,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688120",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688120",
+          "prev": 217.29,
+          "close": 221.12,
+          "change_pct": 1.76,
+          "pct_1330": 2.48,
+          "price_1415": 222.44,
+          "return_15m_pct": -0.5934184499190809
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688361",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688361",
+          "prev": 316.1,
+          "close": 315.17,
+          "change_pct": -0.29,
+          "pct_1330": -0.03,
+          "price_1415": 315.5,
+          "return_15m_pct": -0.10459587955625738
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688019",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688019",
+          "prev": 238.91,
+          "close": 237,
+          "change_pct": -0.8,
+          "pct_1330": -0.98,
+          "price_1415": 236.88,
+          "return_15m_pct": 0.050658561296867965
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688596",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688596",
+          "prev": 53.81,
+          "close": 53.33,
+          "change_pct": -0.89,
+          "pct_1330": -0.76,
+          "price_1415": 53.46,
+          "return_15m_pct": -0.24317246539469206
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "688126",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688126",
+          "prev": 26.18,
+          "close": 26.12,
+          "change_pct": -0.23,
+          "pct_1330": -0.92,
+          "price_1415": 26.22,
+          "return_15m_pct": -0.3813882532417878
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "300782",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300782",
+          "prev": 49.81,
+          "close": 48.89,
+          "change_pct": -1.85,
+          "pct_1330": -1.81,
+          "price_1415": 48.86,
+          "return_15m_pct": 0.06139991813345347
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600549",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600549",
+          "prev": 33.52,
+          "close": 33.78,
+          "change_pct": 0.78,
+          "pct_1330": 0.66,
+          "price_1415": 33.8,
+          "return_15m_pct": -0.059171597633123074
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "601600",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601600",
+          "prev": 7.78,
+          "close": 7.79,
+          "change_pct": 0.13,
+          "pct_1330": 0.13,
+          "price_1415": 7.81,
+          "return_15m_pct": -0.2560819462227859
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002460",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002460",
+          "prev": 33.95,
+          "close": 33.61,
+          "change_pct": -1,
+          "pct_1330": -1.09,
+          "price_1415": 33.61,
+          "return_15m_pct": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "002466",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002466",
+          "prev": 32.91,
+          "close": 32.46,
+          "change_pct": -1.37,
+          "pct_1330": -1.31,
+          "price_1415": 32.49,
+          "return_15m_pct": -0.09233610341643494
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "601899",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601899",
+          "prev": 25.25,
+          "close": 24.9,
+          "change_pct": -1.39,
+          "pct_1330": -1.23,
+          "price_1415": 24.94,
+          "return_15m_pct": -0.1603849238171695
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "600547",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600547",
+          "prev": 25.39,
+          "close": 25,
+          "change_pct": -1.54,
+          "pct_1330": -1.58,
+          "price_1415": 25.01,
+          "return_15m_pct": -0.03998400639744215
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      },
+      {
+        "code": "601088",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601088",
+          "prev": 50.2,
+          "close": 50.45,
+          "change_pct": 0.5,
+          "pct_1330": 0.56,
+          "price_1415": 50.43,
+          "return_15m_pct": 0.03965893317470215
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Dual-layer recent/ongoing disclosed-event evidence not complete."
+        }
+      }
+    ],
+    "audit": {
+      "formal_count": 0,
+      "independent_delivered_count": 0,
+      "overnight_pass_count": 0,
+      "overnight_probability": null,
+      "qualification_coverage": "incomplete",
+      "chart_checks": "verified text tables only",
+      "outcomes": "no newly mature 14:30 outcome frozen"
+    }
+  }
+}
