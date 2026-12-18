@@ -1,0 +1,1823 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-18/1330.json",
+  "date": "2026-12-18",
+  "slot": "13:30",
+  "created_at": "2026-12-18T05:35:49.780Z",
+  "as_of": "2026-12-18T13:30:00+08:00",
+  "rules_commit": "bbe031418a7cad8a62be46099c7b6ceeabed93f6",
+  "rules_blob": "b2880367e8fb3304c12c30e030ff2700ecd64a4b",
+  "rules_version": "v0.9.6",
+  "coverage": {
+    "expected": null,
+    "verified": 89,
+    "missing": null,
+    "reason": "Public sample only; risk gates and exact breadth not fully verified."
+  },
+  "sources": [
+    {
+      "url": "https://quotes.sina.cn/cn/api/json.php/CN_MarketDataService.getKLineData?symbol=sh000001&scale=5&ma=no&datalen=57",
+      "basis": "5-minute closes",
+      "as_of": "2026-12-18T13:30:00+08:00"
+    },
+    {
+      "url": "https://x-quote.cls.cn/quote/index/home",
+      "basis": "post-slot approximate snapshot, no quote timestamp",
+      "as_of": null
+    },
+    {
+      "url": "https://data.10jqka.com.cn/funds/hyzjl/",
+      "basis": "post-slot approximate sector snapshot, first 50 only",
+      "as_of": null
+    },
+    {
+      "url": "https://data.10jqka.com.cn/funds/gnzjl/",
+      "basis": "post-slot approximate concept snapshot, first 50 only",
+      "as_of": null
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "gray",
+      "w": null,
+      "u": null,
+      "l": null,
+      "indices": [
+        {
+          "code": "000001",
+          "prev": 3616.042,
+          "close": 3611.055,
+          "change_pct": -0.14,
+          "pct_1100": 0.41,
+          "pct_1130": 0.28,
+          "pct_1305": 0.02
+        },
+        {
+          "code": "399001",
+          "prev": 10813.228,
+          "close": 10723.087,
+          "change_pct": -0.83,
+          "pct_1100": 0.11,
+          "pct_1130": -0.11,
+          "pct_1305": -0.42
+        },
+        {
+          "code": "399006",
+          "prev": 2366.471,
+          "close": 2342.787,
+          "change_pct": -1,
+          "pct_1100": 0.16,
+          "pct_1130": -0.1,
+          "pct_1305": -0.45
+        },
+        {
+          "code": "000688",
+          "prev": 1340.118,
+          "close": 1340.892,
+          "change_pct": 0.06,
+          "pct_1100": 0.93,
+          "pct_1130": 0.75,
+          "pct_1305": 0.59
+        },
+        {
+          "code": "000852",
+          "prev": 6203.242,
+          "close": 6137.377,
+          "change_pct": -1.06,
+          "pct_1100": 0.02,
+          "pct_1130": -0.23,
+          "pct_1305": -0.63
+        }
+      ],
+      "provider_snapshot": {
+        "provider": "CLS",
+        "rise": 1205,
+        "fall": 3843,
+        "flat": 175,
+        "up_limit_field": 45,
+        "down_limit_field": 14,
+        "scope": "post-slot, not exact or verified official W/U/L"
+      }
+    },
+    "boards": [
+      {
+        "name": "海南客运与免税",
+        "state": "relative_strength_narrowing"
+      },
+      {
+        "name": "半导体设备",
+        "state": "fading"
+      },
+      {
+        "name": "光模块与高速PCB",
+        "state": "weakening"
+      },
+      {
+        "name": "银行",
+        "state": "post_slot_flow_snapshot_defensive"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "600515",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600515",
+          "prev": 2.32,
+          "close": 2.41,
+          "change_pct": 3.88,
+          "pct_1100": 3.88,
+          "pct_1130": 5.6,
+          "pct_1305": 4.74
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601888",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601888",
+          "prev": 51.64,
+          "close": 52.04,
+          "change_pct": 0.77,
+          "pct_1100": 1.49,
+          "pct_1130": 1.24,
+          "pct_1305": 1.22
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "000796",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000796",
+          "prev": 3.07,
+          "close": 3.38,
+          "change_pct": 10.1,
+          "pct_1100": 10.1,
+          "pct_1130": 10.1,
+          "pct_1305": 10.1
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002320",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002320",
+          "prev": 5.17,
+          "close": 5.69,
+          "change_pct": 10.06,
+          "pct_1100": 10.06,
+          "pct_1130": 10.06,
+          "pct_1305": 10.06
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688012",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688012",
+          "prev": 271,
+          "close": 272.39,
+          "change_pct": 0.51,
+          "pct_1100": 1.05,
+          "pct_1130": 0.89,
+          "pct_1305": 0.85
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002371",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002371",
+          "prev": 547.47,
+          "close": 552,
+          "change_pct": 0.83,
+          "pct_1100": 2.52,
+          "pct_1130": 1.95,
+          "pct_1305": 1.41
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688072",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688072",
+          "prev": 600.83,
+          "close": 600,
+          "change_pct": -0.14,
+          "pct_1100": 0.7,
+          "pct_1130": 0.42,
+          "pct_1305": 0.19
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "301629",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "301629",
+          "prev": 199.88,
+          "close": 190.93,
+          "change_pct": -4.48,
+          "pct_1100": -2.17,
+          "pct_1130": -2.98,
+          "pct_1305": -3.44
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "300308",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300308",
+          "prev": 457.99,
+          "close": 453.37,
+          "change_pct": -1.01,
+          "pct_1100": 0.44,
+          "pct_1130": 0.26,
+          "pct_1305": -0.43
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "300394",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300394",
+          "prev": 154.2,
+          "close": 150.98,
+          "change_pct": -2.09,
+          "pct_1100": -0.37,
+          "pct_1130": -0.69,
+          "pct_1305": -1.41
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688498",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688498",
+          "prev": 808.99,
+          "close": 805.15,
+          "change_pct": -0.47,
+          "pct_1100": 0.62,
+          "pct_1130": 0.62,
+          "pct_1305": 0.12
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603228",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603228",
+          "prev": 59.04,
+          "close": 57.83,
+          "change_pct": -2.05,
+          "pct_1100": -0.78,
+          "pct_1130": -1.27,
+          "pct_1305": -1.86
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "300602",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300602",
+          "prev": 31.26,
+          "close": 28.17,
+          "change_pct": -9.88,
+          "pct_1100": -7.04,
+          "pct_1130": -7.58,
+          "pct_1305": -8.64
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "300274",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300274",
+          "prev": 66.69,
+          "close": 65.35,
+          "change_pct": -2.01,
+          "pct_1100": -0.49,
+          "pct_1130": -0.67,
+          "pct_1305": -0.88
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601899",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601899",
+          "prev": 25.25,
+          "close": 24.94,
+          "change_pct": -1.23,
+          "pct_1100": -0.83,
+          "pct_1130": -0.99,
+          "pct_1305": -1.31
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600547",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600547",
+          "prev": 25.39,
+          "close": 24.99,
+          "change_pct": -1.58,
+          "pct_1100": -1.02,
+          "pct_1130": -1.3,
+          "pct_1305": -1.69
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601088",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601088",
+          "prev": 50.2,
+          "close": 50.48,
+          "change_pct": 0.56,
+          "pct_1100": 0.56,
+          "pct_1130": 0.68,
+          "pct_1305": 0.58
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600036",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600036",
+          "prev": 42.24,
+          "close": 42.46,
+          "change_pct": 0.52,
+          "pct_1100": 0.57,
+          "pct_1130": 0.36,
+          "pct_1305": 0.26
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "000858",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000858",
+          "prev": 75.98,
+          "close": 75.72,
+          "change_pct": -0.34,
+          "pct_1100": 0.39,
+          "pct_1130": 0.07,
+          "pct_1305": -0.07
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "000723",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000723",
+          "prev": 2.8,
+          "close": 2.76,
+          "change_pct": -1.43,
+          "pct_1100": -1.43,
+          "pct_1130": -0.71,
+          "pct_1305": -1.43
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600395",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600395",
+          "prev": 4.83,
+          "close": 4.84,
+          "change_pct": 0.21,
+          "pct_1100": -0.21,
+          "pct_1130": 0,
+          "pct_1305": 0
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600863",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600863",
+          "prev": 5.39,
+          "close": 5.48,
+          "change_pct": 1.67,
+          "pct_1100": 1.48,
+          "pct_1130": 2.23,
+          "pct_1305": 1.67
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600396",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600396",
+          "prev": 8.92,
+          "close": 9.81,
+          "change_pct": 9.98,
+          "pct_1100": 1.35,
+          "pct_1130": 9.98,
+          "pct_1305": 9.98
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600098",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600098",
+          "prev": 6.65,
+          "close": 6.77,
+          "change_pct": 1.8,
+          "pct_1100": 0.9,
+          "pct_1130": 2.11,
+          "pct_1305": 1.95
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "000539",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000539",
+          "prev": 5.02,
+          "close": 5.11,
+          "change_pct": 1.79,
+          "pct_1100": 1.2,
+          "pct_1130": 2.79,
+          "pct_1305": 1.99
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600900",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600900",
+          "prev": 30.37,
+          "close": 30.21,
+          "change_pct": -0.53,
+          "pct_1100": -0.26,
+          "pct_1130": -0.33,
+          "pct_1305": -0.46
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600905",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600905",
+          "prev": 3.16,
+          "close": 3.09,
+          "change_pct": -2.22,
+          "pct_1100": -2.22,
+          "pct_1130": -1.9,
+          "pct_1305": -2.22
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601016",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601016",
+          "prev": 2.79,
+          "close": 2.79,
+          "change_pct": 0,
+          "pct_1100": -0.36,
+          "pct_1130": 0.72,
+          "pct_1305": 0.36
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600111",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600111",
+          "prev": 33.18,
+          "close": 32.71,
+          "change_pct": -1.42,
+          "pct_1100": -0.54,
+          "pct_1130": -0.45,
+          "pct_1305": -0.75
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600549",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600549",
+          "prev": 33.52,
+          "close": 33.74,
+          "change_pct": 0.66,
+          "pct_1100": 1.4,
+          "pct_1130": 1.25,
+          "pct_1305": 0.78
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601600",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601600",
+          "prev": 7.78,
+          "close": 7.79,
+          "change_pct": 0.13,
+          "pct_1100": 0.51,
+          "pct_1130": 0.39,
+          "pct_1305": 0.39
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002460",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002460",
+          "prev": 33.95,
+          "close": 33.58,
+          "change_pct": -1.09,
+          "pct_1100": -0.21,
+          "pct_1130": -0.44,
+          "pct_1305": -0.91
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002466",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002466",
+          "prev": 32.91,
+          "close": 32.48,
+          "change_pct": -1.31,
+          "pct_1100": -0.61,
+          "pct_1130": -0.79,
+          "pct_1305": -1.06
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601166",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601166",
+          "prev": 19.26,
+          "close": 19.23,
+          "change_pct": -0.16,
+          "pct_1100": 0.16,
+          "pct_1130": 0,
+          "pct_1305": -0.36
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601398",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601398",
+          "prev": 8.69,
+          "close": 8.69,
+          "change_pct": 0,
+          "pct_1100": 0.23,
+          "pct_1130": -0.12,
+          "pct_1305": -0.35
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002241",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002241",
+          "prev": 22.53,
+          "close": 22.36,
+          "change_pct": -0.75,
+          "pct_1100": 0.31,
+          "pct_1130": 0.04,
+          "pct_1305": -0.18
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002475",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002475",
+          "prev": 48.89,
+          "close": 48.9,
+          "change_pct": 0.02,
+          "pct_1100": 1.15,
+          "pct_1130": 0.84,
+          "pct_1305": 0.51
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002600",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002600",
+          "prev": 11.36,
+          "close": 10.99,
+          "change_pct": -3.26,
+          "pct_1100": -1.32,
+          "pct_1130": -1.94,
+          "pct_1305": -2.29
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002273",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002273",
+          "prev": 22.8,
+          "close": 22.18,
+          "change_pct": -2.72,
+          "pct_1100": -1.27,
+          "pct_1130": -1.75,
+          "pct_1305": -2.28
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "000810",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000810",
+          "prev": 10.57,
+          "close": 9.73,
+          "change_pct": -7.95,
+          "pct_1100": -5.77,
+          "pct_1130": -6.15,
+          "pct_1305": -6.72
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002045",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002045",
+          "prev": 12.24,
+          "close": 13.46,
+          "change_pct": 9.97,
+          "pct_1100": 9.97,
+          "pct_1130": 9.97,
+          "pct_1305": 9.97
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002050",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002050",
+          "prev": 35.52,
+          "close": 34.24,
+          "change_pct": -3.6,
+          "pct_1100": -1.38,
+          "pct_1130": -1.72,
+          "pct_1305": -2.08
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603009",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603009",
+          "prev": 79.86,
+          "close": 72.02,
+          "change_pct": -9.82,
+          "pct_1100": -6.8,
+          "pct_1130": -8.46,
+          "pct_1305": -8.97
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002747",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002747",
+          "prev": 28.7,
+          "close": 27.75,
+          "change_pct": -3.31,
+          "pct_1100": -1.29,
+          "pct_1130": -1.5,
+          "pct_1305": -2.13
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603728",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603728",
+          "prev": 66.5,
+          "close": 62.88,
+          "change_pct": -5.44,
+          "pct_1100": -3.58,
+          "pct_1130": -4.11,
+          "pct_1305": -4.56
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688017",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688017",
+          "prev": 299.19,
+          "close": 289.62,
+          "change_pct": -3.2,
+          "pct_1100": -0.65,
+          "pct_1130": -1.26,
+          "pct_1305": -1.73
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "300124",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300124",
+          "prev": 56.97,
+          "close": 56.57,
+          "change_pct": -0.7,
+          "pct_1100": 0.3,
+          "pct_1130": 0.04,
+          "pct_1305": -0.28
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603915",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603915",
+          "prev": 17.96,
+          "close": 17.46,
+          "change_pct": -2.78,
+          "pct_1100": 0,
+          "pct_1130": -0.61,
+          "pct_1305": -1.45
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "601137",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601137",
+          "prev": 14.98,
+          "close": 14.84,
+          "change_pct": -0.93,
+          "pct_1100": 0,
+          "pct_1130": -0.33,
+          "pct_1305": -0.73
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002837",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002837",
+          "prev": 35.43,
+          "close": 34.28,
+          "change_pct": -3.25,
+          "pct_1100": -1.83,
+          "pct_1130": -1.95,
+          "pct_1305": -2.54
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603005",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603005",
+          "prev": 21.05,
+          "close": 20.82,
+          "change_pct": -1.09,
+          "pct_1100": 0.19,
+          "pct_1130": -0.05,
+          "pct_1305": -0.48
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600584",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600584",
+          "prev": 55.18,
+          "close": 54.93,
+          "change_pct": -0.45,
+          "pct_1100": 0.33,
+          "pct_1130": 0.22,
+          "pct_1305": 0.04
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002156",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002156",
+          "prev": 42.63,
+          "close": 42.37,
+          "change_pct": -0.61,
+          "pct_1100": 0.49,
+          "pct_1130": 0.35,
+          "pct_1305": -0.05
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "002185",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002185",
+          "prev": 13.62,
+          "close": 13.5,
+          "change_pct": -0.88,
+          "pct_1100": 0.15,
+          "pct_1130": 0.07,
+          "pct_1305": -0.29
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603690",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603690",
+          "prev": 19.32,
+          "close": 19.19,
+          "change_pct": -0.67,
+          "pct_1100": 1.04,
+          "pct_1130": 0.26,
+          "pct_1305": 0.1
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688120",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688120",
+          "prev": 217.29,
+          "close": 222.67,
+          "change_pct": 2.48,
+          "pct_1100": 2.65,
+          "pct_1130": 2.88,
+          "pct_1305": 2.54
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688981",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688981",
+          "prev": 119.25,
+          "close": 120.13,
+          "change_pct": 0.74,
+          "pct_1100": 1.38,
+          "pct_1130": 1.08,
+          "pct_1305": 1.24
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688256",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688256",
+          "prev": 947.04,
+          "close": 946.94,
+          "change_pct": -0.01,
+          "pct_1100": 0.97,
+          "pct_1130": 0.54,
+          "pct_1305": 0.75
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688041",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688041",
+          "prev": 194.4,
+          "close": 196.86,
+          "change_pct": 1.27,
+          "pct_1100": 1.68,
+          "pct_1130": 1.69,
+          "pct_1305": 2.08
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603986",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603986",
+          "prev": 226.95,
+          "close": 225.15,
+          "change_pct": -0.79,
+          "pct_1100": 0.15,
+          "pct_1130": -0.07,
+          "pct_1305": -0.51
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688008",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688008",
+          "prev": 149.95,
+          "close": 148.22,
+          "change_pct": -1.15,
+          "pct_1100": 0.19,
+          "pct_1130": 0.09,
+          "pct_1305": -0.55
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "603501",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603501",
+          "prev": 82.43,
+          "close": 80.32,
+          "change_pct": -2.56,
+          "pct_1100": -0.96,
+          "pct_1130": -1.15,
+          "pct_1305": -1.49
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "300782",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300782",
+          "prev": 49.81,
+          "close": 48.91,
+          "change_pct": -1.81,
+          "pct_1100": -0.36,
+          "pct_1130": -0.74,
+          "pct_1305": -1.18
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600703",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600703",
+          "prev": 7.94,
+          "close": 7.88,
+          "change_pct": -0.76,
+          "pct_1100": 0.76,
+          "pct_1130": 0.38,
+          "pct_1305": -0.38
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "600171",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600171",
+          "prev": 23.61,
+          "close": 22.15,
+          "change_pct": -6.18,
+          "pct_1100": -4.83,
+          "pct_1130": -4.79,
+          "pct_1305": -5.42
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688099",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688099",
+          "prev": 90.94,
+          "close": 90.04,
+          "change_pct": -0.99,
+          "pct_1100": 0.47,
+          "pct_1130": 0.37,
+          "pct_1305": -0.13
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688123",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688123",
+          "prev": 82.23,
+          "close": 79.87,
+          "change_pct": -2.87,
+          "pct_1100": -0.91,
+          "pct_1130": -1.5,
+          "pct_1305": -2.12
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688052",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688052",
+          "prev": 152.82,
+          "close": 148.73,
+          "change_pct": -2.68,
+          "pct_1100": -0.99,
+          "pct_1130": -1.15,
+          "pct_1305": -2
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688361",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688361",
+          "prev": 316.1,
+          "close": 316.02,
+          "change_pct": -0.03,
+          "pct_1100": 0.67,
+          "pct_1130": 0.31,
+          "pct_1305": 0.39
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688200",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688200",
+          "prev": 253.55,
+          "close": 252.5,
+          "change_pct": -0.41,
+          "pct_1100": 1.33,
+          "pct_1130": 0.73,
+          "pct_1305": 0.2
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688596",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688596",
+          "prev": 53.81,
+          "close": 53.4,
+          "change_pct": -0.76,
+          "pct_1100": 2.01,
+          "pct_1130": 1.17,
+          "pct_1305": 0.2
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688126",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688126",
+          "prev": 26.18,
+          "close": 25.94,
+          "change_pct": -0.92,
+          "pct_1100": -0.42,
+          "pct_1130": -0.46,
+          "pct_1305": -0.5
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688019",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688019",
+          "prev": 238.91,
+          "close": 236.56,
+          "change_pct": -0.98,
+          "pct_1100": 0.33,
+          "pct_1130": -0.02,
+          "pct_1305": -0.12
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688396",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688396",
+          "prev": 47.58,
+          "close": 47.67,
+          "change_pct": 0.19,
+          "pct_1100": 1.07,
+          "pct_1130": 0.82,
+          "pct_1305": 0.57
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688002",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688002",
+          "prev": 125.66,
+          "close": 125.12,
+          "change_pct": -0.43,
+          "pct_1100": 0.5,
+          "pct_1130": 0.25,
+          "pct_1305": -0.2
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688037",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688037",
+          "prev": 313.26,
+          "close": 309.1,
+          "change_pct": -1.33,
+          "pct_1100": 0.41,
+          "pct_1130": -0.17,
+          "pct_1305": -0.63
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688107",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688107",
+          "prev": 26.48,
+          "close": 26.3,
+          "change_pct": -0.68,
+          "pct_1100": 0.83,
+          "pct_1130": 0.38,
+          "pct_1305": -0.19
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688262",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688262",
+          "prev": 33.06,
+          "close": 32.34,
+          "change_pct": -2.18,
+          "pct_1100": 1.81,
+          "pct_1130": -0.36,
+          "pct_1305": -0.97
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688403",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688403",
+          "prev": 13.93,
+          "close": 13.74,
+          "change_pct": -1.36,
+          "pct_1100": 0.5,
+          "pct_1130": 0.14,
+          "pct_1305": -0.65
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688521",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688521",
+          "prev": 91.31,
+          "close": 90.22,
+          "change_pct": -1.19,
+          "pct_1100": 0.21,
+          "pct_1130": 0.43,
+          "pct_1305": -0.31
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688213",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688213",
+          "prev": 80.05,
+          "close": 79.29,
+          "change_pct": -0.95,
+          "pct_1100": 0.26,
+          "pct_1130": 0.19,
+          "pct_1305": -0.39
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688429",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688429",
+          "prev": 8.26,
+          "close": 8.06,
+          "change_pct": -2.42,
+          "pct_1100": -0.36,
+          "pct_1130": -0.97,
+          "pct_1305": -1.82
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688469",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688469",
+          "prev": 6.72,
+          "close": 6.7,
+          "change_pct": -0.3,
+          "pct_1100": 1.19,
+          "pct_1130": 0.6,
+          "pct_1305": 0.45
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688515",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688515",
+          "prev": 106.96,
+          "close": 105,
+          "change_pct": -1.83,
+          "pct_1100": -0.16,
+          "pct_1130": -0.75,
+          "pct_1305": -1.44
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688502",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688502",
+          "prev": 430,
+          "close": 432.5,
+          "change_pct": 0.58,
+          "pct_1100": 2.47,
+          "pct_1130": 1.85,
+          "pct_1305": 1.28
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688432",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688432",
+          "prev": 36.74,
+          "close": 36.56,
+          "change_pct": -0.49,
+          "pct_1100": 0.57,
+          "pct_1130": 0.3,
+          "pct_1305": -0.05
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688409",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688409",
+          "prev": 125,
+          "close": 123.49,
+          "change_pct": -1.21,
+          "pct_1100": 1.11,
+          "pct_1130": 0.38,
+          "pct_1305": -0.27
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688612",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688612",
+          "prev": 25.91,
+          "close": 25.28,
+          "change_pct": -2.43,
+          "pct_1100": -0.85,
+          "pct_1130": -0.85,
+          "pct_1305": -1.85
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      },
+      {
+        "code": "688629",
+        "formal": false,
+        "qualification": "pending",
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688629",
+          "prev": 129.06,
+          "close": 125.28,
+          "change_pct": -2.93,
+          "pct_1100": -1.84,
+          "pct_1130": -0.78,
+          "pct_1305": -1.25
+        },
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Full recent and ongoing disclosed-event check incomplete."
+        }
+      }
+    ],
+    "audit": {
+      "formal_count": 0,
+      "independent_delivered_count": 0,
+      "qualified_coverage": "incomplete",
+      "chart_checks": "text with table; no synthetic charts",
+      "outcomes": "not attributed to this slot; same-day reports not mature"
+    }
+  }
+}
