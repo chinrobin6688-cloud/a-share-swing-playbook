@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "kind": "outcome",
+  "record_id": "data/outcomes/2026-12-17/2026-12-18-1830.json",
+  "date": "2026-12-18",
+  "slot": "18:30",
+  "created_at": "2026-12-18T10:29:13.483Z",
+  "as_of": "2026-12-18T15:00:00+08:00",
+  "rules_commit": "bbe031418a7cad8a62be46099c7b6ceeabed93f6",
+  "rules_blob": "a3cc94b0a4fe0bc6d7becb248a6b026ff3aa266f",
+  "rules_version": "v0.9.6",
+  "coverage": {
+    "expected": 76,
+    "verified": 19,
+    "missing": 57,
+    "reason": "D+1 comparable public overlap only; other horizons immature; private portfolio excluded."
+  },
+  "sources": [
+    {
+      "url": "https://finance.sina.com.cn/stock/",
+      "as_of": "2026-12-18T15:00:00+08:00",
+      "basis": "unadjusted close"
+    },
+    {
+      "url": "https://gu.qq.com/",
+      "as_of": "2026-12-18T15:00:00+08:00",
+      "basis": "daily price supplementation"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "original_record_id": "data/signals/2026-12-17/1830.json",
+    "original_sha": "44c17f3e764d9e611e648e0c9d7df07a55f54ecd",
+    "stocks": [
+      {
+        "code": "300548",
+        "original_qualification": "pending",
+        "original_observation": true,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 128.62,
+        "observed_close": 123.79,
+        "price_return_pct": -3.7552480174156466,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "603986",
+        "original_qualification": "pending",
+        "original_observation": true,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 226.95,
+        "observed_close": 225.12,
+        "price_return_pct": -0.8063450099140668,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "300602",
+        "original_qualification": "pending",
+        "original_observation": true,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 31.26,
+        "observed_close": 27.86,
+        "price_return_pct": -10.8765195137556,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "002938",
+        "original_qualification": "pending",
+        "original_observation": true,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 46.5,
+        "observed_close": 45.71,
+        "price_return_pct": -1.6989247311827937,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "603228",
+        "original_qualification": "pending",
+        "original_observation": true,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 59.04,
+        "observed_close": 57.83,
+        "price_return_pct": -2.0494579945799507,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "300661",
+        "original_qualification": "pending",
+        "original_observation": true,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 71.81,
+        "observed_close": 72,
+        "price_return_pct": 0.2645871048600368,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "300782",
+        "original_qualification": "pending",
+        "original_observation": true,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 49.81,
+        "observed_close": 48.82,
+        "price_return_pct": -1.9875527002609972,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "300394",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 154.2,
+        "observed_close": 151,
+        "price_return_pct": -2.075226977950706,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "002045",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 12.24,
+        "observed_close": 13.46,
+        "price_return_pct": 9.967320261437917,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "002273",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 22.8,
+        "observed_close": 22.28,
+        "price_return_pct": -2.280701754385961,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "600584",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 55.18,
+        "observed_close": 54.77,
+        "price_return_pct": -0.743022834360274,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "300308",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 457.99,
+        "observed_close": 452,
+        "price_return_pct": -1.3078888185331539,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "002241",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 22.53,
+        "observed_close": 22.3,
+        "price_return_pct": -1.0208610741233914,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "601899",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 25.25,
+        "observed_close": 25.04,
+        "price_return_pct": -0.8316831683168324,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "002460",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 33.95,
+        "observed_close": 33.64,
+        "price_return_pct": -0.9131075110456632,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "002371",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 547.47,
+        "observed_close": 556.58,
+        "price_return_pct": 1.6640181197143278,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "603690",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 19.32,
+        "observed_close": 21.25,
+        "price_return_pct": 9.989648033126297,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "301629",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 199.88,
+        "observed_close": 191.65,
+        "price_return_pct": -4.117470482289365,
+        "status": "observed_price_return_only"
+      },
+      {
+        "code": "000881",
+        "original_qualification": "reference",
+        "original_observation": false,
+        "window_trading_days": 1,
+        "original_as_of": "2026-12-17T15:00:00+08:00",
+        "observed_as_of": "2026-12-18T15:00:00+08:00",
+        "base_close": 6.25,
+        "observed_close": 6.88,
+        "price_return_pct": 10.08,
+        "status": "observed_price_return_only"
+      }
+    ]
+  }
+}
