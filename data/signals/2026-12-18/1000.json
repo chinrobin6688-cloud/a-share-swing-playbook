@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-18/1000.json",
+  "date": "2026-12-18",
+  "slot": "10:00",
+  "created_at": "2026-12-18T10:10:59.497+08:00",
+  "as_of": "2026-12-18T10:00:00+08:00",
+  "rules_commit": "bbe031418a7cad8a62be46099c7b6ceeabed93f6",
+  "rules_blob": "b2880367e8fb3304c12c30e030ff2700ecd64a4b",
+  "rules_version": "v0.9.6",
+  "coverage": {
+    "expected": null,
+    "verified": 23,
+    "missing": null,
+    "reason": "Public non-private ticker sample only; full universe breadth unavailable."
+  },
+  "sources": [
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh000001",
+      "basis": "Tencent 10:00 minute bar"
+    },
+    {
+      "url": "https://quotes.sina.cn/cn/api/json.php/CN_MarketDataService.getKLineData?symbol=sh000001&scale=5&ma=no&datalen=8",
+      "basis": "Sina 10:00 five-minute close"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "gray",
+      "formal_count": 0,
+      "indices": [
+        {
+          "code": "sh000001",
+          "date": "20261218",
+          "prev": 3616.04,
+          "open": 3625.95,
+          "price": 3634.87,
+          "amount": 188590641393,
+          "low": 3625.01,
+          "high": 3640.65,
+          "n": 31,
+          "pct": "0.52"
+        },
+        {
+          "code": "sz399001",
+          "date": "20261218",
+          "prev": 10813.23,
+          "open": 10909.47,
+          "price": 10873.14,
+          "amount": 240057727851.6,
+          "low": 10858.39,
+          "high": 10914.84,
+          "n": 31,
+          "pct": "0.55"
+        },
+        {
+          "code": "sz399006",
+          "date": "20261218",
+          "prev": 2366.47,
+          "open": 2397.66,
+          "price": 2379.84,
+          "amount": 113912118190.44,
+          "low": 2374.61,
+          "high": 2397.66,
+          "n": 31,
+          "pct": "0.56"
+        },
+        {
+          "code": "sh000985",
+          "date": "20261218",
+          "prev": 4989.82,
+          "open": 5020.11,
+          "price": 5019.25,
+          "amount": 415872570853.57,
+          "low": 5012.67,
+          "high": 5033.63,
+          "n": 31,
+          "pct": "0.59"
+        },
+        {
+          "code": "sh000688",
+          "date": "20261218",
+          "prev": 1340.12,
+          "open": 1355.61,
+          "price": 1357.49,
+          "amount": 27072087202.8,
+          "low": 1349.31,
+          "high": 1364.33,
+          "n": 31,
+          "pct": "1.30"
+        },
+        {
+          "code": "sh000852",
+          "date": "20261218",
+          "prev": 6203.24,
+          "open": 6261.47,
+          "price": 6243.61,
+          "amount": 88564621556.7,
+          "low": 6233.31,
+          "high": 6273.7,
+          "n": 31,
+          "pct": "0.65"
+        }
+      ],
+      "w": null,
+      "u": null,
+      "l": null
+    },
+    "boards": [
+      {
+        "name": "半导体设备与封测",
+        "status": "partial",
+        "basis": "设备样本正收益，封测样本未同步"
+      },
+      {
+        "name": "高速光互连",
+        "status": "no_confirmation",
+        "basis": "代表样本未守开盘"
+      },
+      {
+        "name": "海南入境游",
+        "status": "partial",
+        "basis": "机场与免税走强，未验证完整旅游链扩散"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "300308",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 457.99,
+          "open": 467.98,
+          "price": 460.55,
+          "amount": 6773649189.04,
+          "low": 455,
+          "high": 467.98,
+          "n": 31,
+          "pct": "0.56"
+        }
+      },
+      {
+        "code": "300394",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 154.2,
+          "open": 157,
+          "price": 154.46,
+          "amount": 2851212391.66,
+          "low": 151.45,
+          "high": 157.12,
+          "n": 31,
+          "pct": "0.17"
+        }
+      },
+      {
+        "code": "603228",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 59.04,
+          "open": 60.15,
+          "price": 59.15,
+          "amount": 542857590.19,
+          "low": 58.43,
+          "high": 60.28,
+          "n": 31,
+          "pct": "0.19"
+        }
+      },
+      {
+        "code": "002938",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 46.5,
+          "open": 47.55,
+          "price": 46.95,
+          "amount": 254485229.67,
+          "low": 46.71,
+          "high": 47.55,
+          "n": 31,
+          "pct": "0.97"
+        }
+      },
+      {
+        "code": "603986",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 226.95,
+          "open": 231,
+          "price": 227.88,
+          "amount": 1855094182.31,
+          "low": 227.61,
+          "high": 231,
+          "n": 31,
+          "pct": "0.41"
+        }
+      },
+      {
+        "code": "301629",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 199.88,
+          "open": 203,
+          "price": 197.13,
+          "amount": 138671864.64,
+          "low": 196.18,
+          "high": 203,
+          "n": 31,
+          "pct": "-1.38"
+        }
+      },
+      {
+        "code": "688361",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 316.1,
+          "open": 319,
+          "price": 319.6,
+          "amount": 570767914,
+          "low": 315.97,
+          "high": 322,
+          "n": 31,
+          "pct": "1.11"
+        }
+      },
+      {
+        "code": "688012",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 271,
+          "open": 272,
+          "price": 275.98,
+          "amount": 1253834053,
+          "low": 272,
+          "high": 279,
+          "n": 31,
+          "pct": "1.84"
+        }
+      },
+      {
+        "code": "688072",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 600.83,
+          "open": 609,
+          "price": 606.92,
+          "amount": 960137470,
+          "low": 601.17,
+          "high": 614.59,
+          "n": 31,
+          "pct": "1.01"
+        }
+      },
+      {
+        "code": "600258",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 14.33,
+          "open": 14.32,
+          "price": 14.51,
+          "amount": 38402267.45,
+          "low": 14.29,
+          "high": 14.52,
+          "n": 31,
+          "pct": "1.26"
+        }
+      },
+      {
+        "code": "600009",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 24.77,
+          "open": 24.7,
+          "price": 24.84,
+          "amount": 56698303,
+          "low": 24.65,
+          "high": 24.84,
+          "n": 31,
+          "pct": "0.28"
+        }
+      },
+      {
+        "code": "601888",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 51.64,
+          "open": 51.98,
+          "price": 52.95,
+          "amount": 581209224.98,
+          "low": 51.98,
+          "high": 53.08,
+          "n": 31,
+          "pct": "2.54"
+        }
+      },
+      {
+        "code": "600515",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 2.32,
+          "open": 2.37,
+          "price": 2.45,
+          "amount": 261785143.84,
+          "low": 2.37,
+          "high": 2.45,
+          "n": 31,
+          "pct": "5.60"
+        }
+      },
+      {
+        "code": "688498",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 808.99,
+          "open": 832,
+          "price": 824.9,
+          "amount": 1960487644,
+          "low": 802.83,
+          "high": 832,
+          "n": 31,
+          "pct": "1.97"
+        }
+      },
+      {
+        "code": "300548",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 128.62,
+          "open": 131,
+          "price": 129.04,
+          "amount": 814052432.32,
+          "low": 127.16,
+          "high": 131,
+          "n": 31,
+          "pct": "0.33"
+        }
+      },
+      {
+        "code": "300602",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 31.26,
+          "open": 31.5,
+          "price": 29.9,
+          "amount": 517058665.74,
+          "low": 29.88,
+          "high": 31.5,
+          "n": 31,
+          "pct": "-4.35"
+        }
+      },
+      {
+        "code": "688008",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 149.95,
+          "open": 152.58,
+          "price": 150.3,
+          "amount": 967156948,
+          "low": 149.76,
+          "high": 152.58,
+          "n": 31,
+          "pct": "0.23"
+        }
+      },
+      {
+        "code": "600877",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 13.7,
+          "open": 14.3,
+          "price": 14.38,
+          "amount": 1242607705.47,
+          "low": 13.8,
+          "high": 14.99,
+          "n": 31,
+          "pct": "4.96"
+        }
+      },
+      {
+        "code": "300661",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 71.81,
+          "open": 73,
+          "price": 73.22,
+          "amount": 253290452.38,
+          "low": 72.57,
+          "high": 73.69,
+          "n": 31,
+          "pct": "1.96"
+        }
+      },
+      {
+        "code": "603920",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 38.64,
+          "open": 39.14,
+          "price": 38.46,
+          "amount": 196394175.5,
+          "low": 38.35,
+          "high": 39.14,
+          "n": 31,
+          "pct": "-0.47"
+        }
+      },
+      {
+        "code": "002916",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 218.6,
+          "open": 223.29,
+          "price": 223.95,
+          "amount": 1047393708.24,
+          "low": 220.62,
+          "high": 225.76,
+          "n": 31,
+          "pct": "2.45"
+        }
+      },
+      {
+        "code": "600008",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 2.72,
+          "open": 2.73,
+          "price": 2.72,
+          "amount": 18693041,
+          "low": 2.71,
+          "high": 2.73,
+          "n": 31,
+          "pct": "0.00"
+        }
+      },
+      {
+        "code": "000544",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "No complete block of regulatory/issuer evidence at cutoff."
+        },
+        "metrics": {
+          "date": "20261218",
+          "prev": 6.94,
+          "open": 6.94,
+          "price": 6.93,
+          "amount": 10872992,
+          "low": 6.93,
+          "high": 6.96,
+          "n": 31,
+          "pct": "-0.14"
+        }
+      }
+    ],
+    "audit": {
+      "scheduled": "10:00",
+      "task_started": "10:04:44",
+      "recovered": true,
+      "open_gap_comparison": true,
+      "independent_total": 0,
+      "reason": "All-market breadth and full per-stock risk evidence incomplete.",
+      "premarket_stock_tracking": "not_applicable_no_frozen_tickers",
+      "delay_root_cause": "not_verified"
+    }
+  }
+}
