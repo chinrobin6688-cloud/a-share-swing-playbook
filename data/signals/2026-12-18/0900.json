@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-18/0900.json",
+  "date": "2026-12-18",
+  "slot": "09:00",
+  "created_at": "2026-12-18T09:05:12.986+08:00",
+  "as_of": "2026-12-18T09:00:00+08:00",
+  "rules_commit": "bf1b6c392a3959ad65fde549b95bee8dad00cf5b",
+  "rules_blob": "77071508107a8bc282127aae468c343e47340c2f",
+  "rules_version": "v0.9.5",
+  "coverage": {
+    "expected": 13,
+    "verified": 7,
+    "missing": null,
+    "reason": "Seven matched direction/return checks; remaining fields single source or required scope unresolved."
+  },
+  "sources": [
+    {
+      "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+      "basis": "ap",
+      "as_of": "2026-12-18T05:00:00+08:00"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+      "basis": "em",
+      "as_of": "2026-12-18T05:00:00+08:00"
+    },
+    {
+      "url": "https://m.cls.cn/telegraph?id=1271691",
+      "basis": "cls",
+      "as_of": null
+    },
+    {
+      "url": "https://www.csindex.com.cn/sseportal/csiportal/gywm/gsdt/20141226_2.html",
+      "basis": "csi",
+      "as_of": "2026-12-17T15:00:00+08:00"
+    },
+    {
+      "url": "https://m.thepaper.cn/newsDetail_forward_34721695",
+      "basis": "paper",
+      "as_of": "2026-12-17T15:00:00+08:00"
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.hr.html",
+      "basis": "ecb",
+      "as_of": null
+    },
+    {
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content",
+      "basis": "boe",
+      "as_of": null
+    },
+    {
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "basis": "micron",
+      "as_of": null
+    },
+    {
+      "url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html",
+      "basis": "nia",
+      "as_of": null
+    },
+    {
+      "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html",
+      "basis": "mof",
+      "as_of": null
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/calendar",
+      "basis": "boj",
+      "as_of": null
+    },
+    {
+      "url": "https://news.ifeng.com/c/8ywkn77ntkS",
+      "basis": "cnh",
+      "as_of": null
+    },
+    {
+      "url": "https://www.insiderfinance.io/vix",
+      "basis": "vix",
+      "as_of": null
+    },
+    {
+      "url": "https://qhweb.eastmoney.com/news/202612173958254765.html",
+      "basis": "yield",
+      "as_of": null
+    },
+    {
+      "url": "https://finance.eastmoney.com/yaowen.html",
+      "basis": "a50",
+      "as_of": null
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "gray",
+      "risk_basis": "Prior complete close report; same universe breadth and consecutive-day recovery not established.",
+      "indices": {
+        "sse": 3616.04,
+        "szse": 10813.23,
+        "chinext": 2366.47
+      },
+      "overseas_pct": {
+        "nasdaq": 4.14,
+        "sp500": 3.19,
+        "dow": 2.21,
+        "sox": 8.6,
+        "hxc": null
+      },
+      "vix": null,
+      "ten_year_pct": null,
+      "cnh": null,
+      "a50_same_contract_pct": null,
+      "outlook": {
+        "strong": "Hold opening level, advancing breadth improves, semis expand beyond leaders.",
+        "range": "Early strength stays concentrated and breadth does not expand.",
+        "weak": "Indices give back gap and weak breadth/active down limits increase."
+      }
+    },
+    "boards": [
+      {
+        "name": "HBM及先进封装检测",
+        "trigger": "Micron first-quarter results after U.S. close; verify segment breadth and opening price retention",
+        "counter": "Existing overnight rally and supply chain exposure cannot be assumed."
+      },
+      {
+        "name": "数据中心高速光互连",
+        "trigger": "US AI infrastructure rally; compare optical communications with domestic broad market at 10:00",
+        "counter": "Weak previous session diffusion; overseas AI equities not domestic order disclosure."
+      },
+      {
+        "name": "海南入境游服务",
+        "trigger": "Dec18 new visa waiver; compare airport, tourism, and hotel breadth at 10:00",
+        "counter": "Visa facilitation is not visitor/revenue proof."
+      }
+    ],
+    "stocks": [],
+    "news": [
+      {
+        "event": "美光财报盘后公布",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "event": "欧洲央行加息25bp；英国央行维持4%",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.hr.html"
+      },
+      {
+        "event": "海南面向新增20国入境免签生效",
+        "url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html"
+      },
+      {
+        "event": "商务部12月17日例行发布会",
+        "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html"
+      },
+      {
+        "event": "日本央行12月18日会议日程",
+        "url": "https://www.boj.or.jp/en/about/calendar"
+      }
+    ],
+    "audit": {
+      "core_market_validation": [
+        {
+          "field": "nasdaq",
+          "unit": "%",
+          "market_as_of": "2026-12-18T05:00:00+08:00",
+          "session": "US regular close",
+          "universe_definition": "US regular close",
+          "source_a": {
+            "upstream": "em",
+            "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US regular close",
+            "value": 4.14,
+            "status": "reported"
+          },
+          "source_b": {
+            "upstream": "ap",
+            "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US regular close",
+            "value": 4.14,
+            "status": "reported"
+          },
+          "independence_evidence": "Independent published result, matched or consistent rounded figures; market benchmark is common.",
+          "validation_status": "dual_verified",
+          "accepted_value": 4.14,
+          "reason": null,
+          "affected_metrics": []
+        },
+        {
+          "field": "sp500",
+          "unit": "%",
+          "market_as_of": "2026-12-18T05:00:00+08:00",
+          "session": "US regular close",
+          "universe_definition": "US regular close",
+          "source_a": {
+            "upstream": "em",
+            "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US regular close",
+            "value": 3.19,
+            "status": "reported"
+          },
+          "source_b": {
+            "upstream": "ap",
+            "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US regular close",
+            "value": 3.19,
+            "status": "reported"
+          },
+          "independence_evidence": "Independent published result, matched or consistent rounded figures; market benchmark is common.",
+          "validation_status": "dual_verified",
+          "accepted_value": 3.19,
+          "reason": null,
+          "affected_metrics": []
+        },
+        {
+          "field": "dow",
+          "unit": "%",
+          "market_as_of": "2026-12-18T05:00:00+08:00",
+          "session": "US regular close",
+          "universe_definition": "US regular close",
+          "source_a": {
+            "upstream": "em",
+            "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US regular close",
+            "value": 2.21,
+            "status": "reported"
+          },
+          "source_b": {
+            "upstream": "ap",
+            "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US regular close",
+            "value": 2.21,
+            "status": "reported"
+          },
+          "independence_evidence": "Independent published result, matched or consistent rounded figures; market benchmark is common.",
+          "validation_status": "dual_verified",
+          "accepted_value": 2.21,
+          "reason": null,
+          "affected_metrics": []
+        },
+        {
+          "field": "SOX",
+          "unit": "%",
+          "market_as_of": "2026-12-18T05:00:00+08:00",
+          "session": "US close; right-hand source reports over 8%",
+          "universe_definition": "US close; right-hand source reports over 8%",
+          "source_a": {
+            "upstream": "cls",
+            "url": "https://m.cls.cn/telegraph?id=1271691",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US close; right-hand source reports over 8%",
+            "value": 8.6,
+            "status": "reported"
+          },
+          "source_b": {
+            "upstream": "em",
+            "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US close; right-hand source reports over 8%",
+            "value": 8.6,
+            "status": "reported"
+          },
+          "independence_evidence": "Independent published result, matched or consistent rounded figures; market benchmark is common.",
+          "validation_status": "dual_verified",
+          "accepted_value": 8.6,
+          "reason": null,
+          "affected_metrics": []
+        },
+        {
+          "field": "HXC",
+          "unit": "%",
+          "market_as_of": "2026-12-18T05:00:00+08:00",
+          "session": "US regular close",
+          "universe_definition": "US regular close",
+          "source_a": {
+            "upstream": "em",
+            "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-18T05:00:00+08:00",
+            "scope": "US regular close",
+            "value": 0.34,
+            "status": "reported"
+          },
+          "source_b": null,
+          "independence_evidence": null,
+          "validation_status": "single_pending",
+          "accepted_value": null,
+          "reason": "Same-window independent value not confirmed.",
+          "affected_metrics": []
+        },
+        {
+          "field": "SSE",
+          "unit": "%",
+          "market_as_of": "2026-12-17T15:00:00+08:00",
+          "session": "CN regular close",
+          "universe_definition": "CN regular close",
+          "source_a": {
+            "upstream": "csi",
+            "url": "https://www.csindex.com.cn/sseportal/csiportal/gywm/gsdt/20141226_2.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-17T15:00:00+08:00",
+            "scope": "CN regular close",
+            "value": -0.17,
+            "status": "reported"
+          },
+          "source_b": {
+            "upstream": "paper",
+            "url": "https://m.thepaper.cn/newsDetail_forward_34721695",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-17T15:00:00+08:00",
+            "scope": "CN regular close",
+            "value": -0.17,
+            "status": "reported"
+          },
+          "independence_evidence": "Independent published result, matched or consistent rounded figures; market benchmark is common.",
+          "validation_status": "dual_verified",
+          "accepted_value": -0.17,
+          "reason": null,
+          "affected_metrics": []
+        },
+        {
+          "field": "SZSE",
+          "unit": "%",
+          "market_as_of": "2026-12-17T15:00:00+08:00",
+          "session": "CN regular close",
+          "universe_definition": "CN regular close",
+          "source_a": {
+            "upstream": "csi",
+            "url": "https://www.csindex.com.cn/sseportal/csiportal/gywm/gsdt/20141226_2.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-17T15:00:00+08:00",
+            "scope": "CN regular close",
+            "value": 0.07,
+            "status": "reported"
+          },
+          "source_b": {
+            "upstream": "paper",
+            "url": "https://m.thepaper.cn/newsDetail_forward_34721695",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-17T15:00:00+08:00",
+            "scope": "CN regular close",
+            "value": 0.07,
+            "status": "reported"
+          },
+          "independence_evidence": "Independent published result, matched or consistent rounded figures; market benchmark is common.",
+          "validation_status": "dual_verified",
+          "accepted_value": 0.07,
+          "reason": null,
+          "affected_metrics": []
+        },
+        {
+          "field": "ChiNext",
+          "unit": "%",
+          "market_as_of": "2026-12-17T15:00:00+08:00",
+          "session": "CN regular close",
+          "universe_definition": "CN regular close",
+          "source_a": {
+            "upstream": "csi",
+            "url": "https://www.csindex.com.cn/sseportal/csiportal/gywm/gsdt/20141226_2.html",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-17T15:00:00+08:00",
+            "scope": "CN regular close",
+            "value": 0.31,
+            "status": "reported"
+          },
+          "source_b": {
+            "upstream": "paper",
+            "url": "https://m.thepaper.cn/newsDetail_forward_34721695",
+            "retrieved_at": "2026-12-18T01:05:12.985Z",
+            "market_as_of": "2026-12-17T15:00:00+08:00",
+            "scope": "CN regular close",
+            "value": 0.31,
+            "status": "reported"
+          },
+          "independence_evidence": "Independent published result, matched or consistent rounded figures; market benchmark is common.",
+          "validation_status": "dual_verified",
+          "accepted_value": 0.31,
+          "reason": null,
+          "affected_metrics": []
+        }
+      ],
+      "unresolved": [
+        "VIX close crosscheck",
+        "CNH same timestamp independent corroboration",
+        "A50 same-contract comparison",
+        "10Y sources measured at differing times",
+        "industry 5/10 day comparable relative returns",
+        "official closing breadth and recovery sequence"
+      ],
+      "next_check": "10:00 initial 30 minutes; retain prior assessment and compare before changing risk"
+    }
+  }
+}
