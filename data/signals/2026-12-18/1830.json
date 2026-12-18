@@ -1,0 +1,1254 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-18/1830.json",
+  "date": "2026-12-18",
+  "slot": "18:30",
+  "created_at": "2026-12-18T10:28:47.580Z",
+  "as_of": "2026-12-18T15:00:00+08:00",
+  "rules_commit": "bbe031418a7cad8a62be46099c7b6ceeabed93f6",
+  "rules_blob": "a3cc94b0a4fe0bc6d7becb248a6b026ff3aa266f",
+  "rules_version": "v0.9.6",
+  "coverage": {
+    "expected": null,
+    "verified": 70,
+    "missing": null,
+    "reason": "Public sample; HOT and complete disclosure gates unresolved"
+  },
+  "sources": [
+    {
+      "url": "https://finance.sina.com.cn/stock/",
+      "as_of": "2026-12-18T15:00:00+08:00",
+      "basis": "daily bars"
+    },
+    {
+      "url": "https://gu.qq.com/sh000985",
+      "as_of": "2026-12-18T15:00:00+08:00",
+      "basis": "daily close"
+    },
+    {
+      "url": "https://x-quote.cls.cn/quote/index/home",
+      "as_of": null,
+      "basis": "provider breadth, not strict rule universe"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "gray",
+      "w": null,
+      "u": null,
+      "l": null,
+      "indices": [
+        {
+          "code": "000001",
+          "close": 3619.74,
+          "change_pct": 0.1,
+          "ma20": 3610.025,
+          "ma20_five_sessions_prior": 3598.441,
+          "low": 3603.734,
+          "prev": 3616.042,
+          "high": 3641.237
+        },
+        {
+          "code": "399001",
+          "close": 10722.548,
+          "change_pct": -0.84,
+          "ma20": 10709.666,
+          "ma20_five_sessions_prior": 10657.946,
+          "low": 10692.828,
+          "prev": 10813.229,
+          "high": 10917.909
+        },
+        {
+          "code": "399006",
+          "close": 2338.389,
+          "change_pct": -1.19,
+          "ma20": 2350.204,
+          "ma20_five_sessions_prior": 2335.876,
+          "low": 2330.015,
+          "prev": 2366.471,
+          "high": 2397.76
+        },
+        {
+          "code": "000688",
+          "close": 1343.896,
+          "change_pct": 0.28,
+          "ma20": 1331.572,
+          "ma20_five_sessions_prior": 1305.572,
+          "low": 1336.542,
+          "prev": 1340.118,
+          "high": 1365.128
+        },
+        {
+          "code": "000852",
+          "close": 6130.159,
+          "change_pct": -1.18,
+          "ma20": 6064.304,
+          "ma20_five_sessions_prior": 6014.408,
+          "low": 6105.12,
+          "prev": 6203.242,
+          "high": 6276.243
+        },
+        {
+          "code": "000300",
+          "close": 3990.696,
+          "change_pct": -0.05,
+          "ma20": 4005.044,
+          "ma20_five_sessions_prior": 4000.615,
+          "low": 3974.105,
+          "prev": 3992.542,
+          "high": 4018.043
+        }
+      ],
+      "provider_snapshot": {
+        "rise": 1585,
+        "fall": 3422,
+        "flat": 216,
+        "up_limit_field": 57,
+        "down_limit_field": 20
+      }
+    },
+    "boards": [
+      {
+        "name": "海南自贸",
+        "state": "regional_strength"
+      },
+      {
+        "name": "半导体设备",
+        "state": "selective_strength"
+      },
+      {
+        "name": "火电",
+        "state": "late_strength"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "600515",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600515",
+          "close": 2.41,
+          "change_pct": 3.88,
+          "ma20": 2.391,
+          "ma20_five_sessions_prior": 2.43,
+          "low": 2.37,
+          "prev": 2.32,
+          "high": 2.46
+        }
+      },
+      {
+        "code": "601888",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601888",
+          "close": 52.27,
+          "change_pct": 1.22,
+          "ma20": 50.964,
+          "ma20_five_sessions_prior": 50.608,
+          "low": 51.85,
+          "prev": 51.64,
+          "high": 53.1
+        }
+      },
+      {
+        "code": "000796",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000796",
+          "close": 3.38,
+          "change_pct": 10.1,
+          "ma20": 3.107,
+          "ma20_five_sessions_prior": 3.089,
+          "low": 3.18,
+          "prev": 3.07,
+          "high": 3.38
+        }
+      },
+      {
+        "code": "002320",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002320",
+          "close": 5.69,
+          "change_pct": 10.06,
+          "ma20": 5.213,
+          "ma20_five_sessions_prior": 5.174,
+          "low": 5.27,
+          "prev": 5.17,
+          "high": 5.69
+        }
+      },
+      {
+        "code": "000572",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000572",
+          "close": 3.5,
+          "change_pct": 10.06,
+          "ma20": 2.923,
+          "ma20_five_sessions_prior": 2.839,
+          "low": 3.2,
+          "prev": 3.18,
+          "high": 3.5
+        }
+      },
+      {
+        "code": "000566",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000566",
+          "close": 3.78,
+          "change_pct": 9.88,
+          "ma20": 3.601,
+          "ma20_five_sessions_prior": 3.629,
+          "low": 3.55,
+          "prev": 3.44,
+          "high": 3.78
+        }
+      },
+      {
+        "code": "300086",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300086",
+          "close": 5.5,
+          "change_pct": 20.09,
+          "ma20": 5.038,
+          "ma20_five_sessions_prior": 4.909,
+          "low": 4.7,
+          "prev": 4.58,
+          "high": 5.5
+        }
+      },
+      {
+        "code": "002163",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002163",
+          "close": 6.75,
+          "change_pct": 9.93,
+          "ma20": 6.11,
+          "ma20_five_sessions_prior": 6.091,
+          "low": 6.31,
+          "prev": 6.14,
+          "high": 6.75
+        }
+      },
+      {
+        "code": "688012",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688012",
+          "close": 275,
+          "change_pct": 1.48,
+          "ma20": 267.748,
+          "ma20_five_sessions_prior": 261.691,
+          "low": 271.62,
+          "prev": 271,
+          "high": 279.2
+        }
+      },
+      {
+        "code": "002371",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002371",
+          "close": 556.58,
+          "change_pct": 1.66,
+          "ma20": 540.576,
+          "ma20_five_sessions_prior": 546.872,
+          "low": 551,
+          "prev": 547.47,
+          "high": 570.95
+        }
+      },
+      {
+        "code": "688072",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688072",
+          "close": 602.6,
+          "change_pct": 0.29,
+          "ma20": 587.007,
+          "ma20_five_sessions_prior": 560.36,
+          "low": 598,
+          "prev": 600.83,
+          "high": 615
+        }
+      },
+      {
+        "code": "301629",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "301629",
+          "close": 191.65,
+          "change_pct": -4.12,
+          "ma20": 182.988,
+          "ma20_five_sessions_prior": 179.651,
+          "low": 190.46,
+          "prev": 199.88,
+          "high": 203.64
+        }
+      },
+      {
+        "code": "300308",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300308",
+          "close": 452,
+          "change_pct": -1.31,
+          "ma20": 444.424,
+          "ma20_five_sessions_prior": 434.828,
+          "low": 448.43,
+          "prev": 457.99,
+          "high": 471
+        }
+      },
+      {
+        "code": "300394",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300394",
+          "close": 151,
+          "change_pct": -2.08,
+          "ma20": 142.968,
+          "ma20_five_sessions_prior": 132.623,
+          "low": 148.72,
+          "prev": 154.2,
+          "high": 158.8
+        }
+      },
+      {
+        "code": "688498",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688498",
+          "close": 796.98,
+          "change_pct": -1.48,
+          "ma20": 734.56,
+          "ma20_five_sessions_prior": 693.167,
+          "low": 788,
+          "prev": 808.99,
+          "high": 839.9
+        }
+      },
+      {
+        "code": "603228",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603228",
+          "close": 57.83,
+          "change_pct": -2.05,
+          "ma20": 60.427,
+          "ma20_five_sessions_prior": 59.419,
+          "low": 57.5,
+          "prev": 59.04,
+          "high": 60.7
+        }
+      },
+      {
+        "code": "002938",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002938",
+          "close": 45.71,
+          "change_pct": -1.7,
+          "ma20": 47.499,
+          "ma20_five_sessions_prior": 47.197,
+          "low": 45.38,
+          "prev": 46.5,
+          "high": 47.55
+        }
+      },
+      {
+        "code": "600183",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600183",
+          "close": 65.43,
+          "change_pct": -1.87,
+          "ma20": 66.784,
+          "ma20_five_sessions_prior": 65.533,
+          "low": 64.61,
+          "prev": 66.68,
+          "high": 68.4
+        }
+      },
+      {
+        "code": "300602",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300602",
+          "close": 27.86,
+          "change_pct": -10.88,
+          "ma20": 28.951,
+          "ma20_five_sessions_prior": 28.042,
+          "low": 27.79,
+          "prev": 31.26,
+          "high": 31.5
+        }
+      },
+      {
+        "code": "002837",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002837",
+          "close": 34.21,
+          "change_pct": -3.44,
+          "ma20": 35.099,
+          "ma20_five_sessions_prior": 34.951,
+          "low": 34.1,
+          "prev": 35.43,
+          "high": 36.3
+        }
+      },
+      {
+        "code": "301018",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "301018",
+          "close": 67.14,
+          "change_pct": -1.97,
+          "ma20": 65.458,
+          "ma20_five_sessions_prior": 62.413,
+          "low": 66.68,
+          "prev": 68.49,
+          "high": 71.2
+        }
+      },
+      {
+        "code": "300499",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300499",
+          "close": 21.67,
+          "change_pct": -2.91,
+          "ma20": 21.956,
+          "ma20_five_sessions_prior": 21.631,
+          "low": 21.59,
+          "prev": 22.32,
+          "high": 22.8
+        }
+      },
+      {
+        "code": "000977",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000977",
+          "close": 46.75,
+          "change_pct": -1.02,
+          "ma20": 47.207,
+          "ma20_five_sessions_prior": 47.605,
+          "low": 46.5,
+          "prev": 47.23,
+          "high": 48.74
+        }
+      },
+      {
+        "code": "603019",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603019",
+          "close": 80.33,
+          "change_pct": -1.06,
+          "ma20": 79.575,
+          "ma20_five_sessions_prior": 79.007,
+          "low": 80.11,
+          "prev": 81.19,
+          "high": 82.09
+        }
+      },
+      {
+        "code": "600036",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600036",
+          "close": 42.78,
+          "change_pct": 1.28,
+          "ma20": 42.551,
+          "ma20_five_sessions_prior": 42.801,
+          "low": 42.01,
+          "prev": 42.24,
+          "high": 42.79
+        }
+      },
+      {
+        "code": "601398",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601398",
+          "close": 8.73,
+          "change_pct": 0.46,
+          "ma20": 8.979,
+          "ma20_five_sessions_prior": 9.079,
+          "low": 8.58,
+          "prev": 8.69,
+          "high": 8.73
+        }
+      },
+      {
+        "code": "600396",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600396",
+          "close": 9.81,
+          "change_pct": 9.98,
+          "ma20": 8.729,
+          "ma20_five_sessions_prior": 8.516,
+          "low": 8.9,
+          "prev": 8.92,
+          "high": 9.81
+        }
+      },
+      {
+        "code": "600098",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600098",
+          "close": 6.8,
+          "change_pct": 2.26,
+          "ma20": 6.702,
+          "ma20_five_sessions_prior": 6.747,
+          "low": 6.64,
+          "prev": 6.65,
+          "high": 6.81
+        }
+      },
+      {
+        "code": "000539",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000539",
+          "close": 5.12,
+          "change_pct": 1.99,
+          "ma20": 5.029,
+          "ma20_five_sessions_prior": 4.982,
+          "low": 5.04,
+          "prev": 5.02,
+          "high": 5.18
+        }
+      },
+      {
+        "code": "600900",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600900",
+          "close": 30.44,
+          "change_pct": 0.23,
+          "ma20": 30.952,
+          "ma20_five_sessions_prior": 31.03,
+          "low": 30.16,
+          "prev": 30.37,
+          "high": 30.45
+        }
+      },
+      {
+        "code": "600905",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600905",
+          "close": 3.09,
+          "change_pct": -2.22,
+          "ma20": 3.12,
+          "ma20_five_sessions_prior": 3.157,
+          "low": 3.08,
+          "prev": 3.16,
+          "high": 3.16
+        }
+      },
+      {
+        "code": "601016",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601016",
+          "close": 2.8,
+          "change_pct": 0.36,
+          "ma20": 2.833,
+          "ma20_five_sessions_prior": 2.853,
+          "low": 2.78,
+          "prev": 2.79,
+          "high": 2.83
+        }
+      },
+      {
+        "code": "002241",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002241",
+          "close": 22.3,
+          "change_pct": -1.02,
+          "ma20": 22.105,
+          "ma20_five_sessions_prior": 22.23,
+          "low": 22.23,
+          "prev": 22.53,
+          "high": 23.23
+        }
+      },
+      {
+        "code": "002600",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002600",
+          "close": 11.06,
+          "change_pct": -2.64,
+          "ma20": 10.773,
+          "ma20_five_sessions_prior": 10.639,
+          "low": 10.97,
+          "prev": 11.36,
+          "high": 11.55
+        }
+      },
+      {
+        "code": "002273",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002273",
+          "close": 22.28,
+          "change_pct": -2.28,
+          "ma20": 22.03,
+          "ma20_five_sessions_prior": 22.066,
+          "low": 22.12,
+          "prev": 22.8,
+          "high": 23.19
+        }
+      },
+      {
+        "code": "002045",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002045",
+          "close": 13.46,
+          "change_pct": 9.97,
+          "ma20": 9.579,
+          "ma20_five_sessions_prior": 9.127,
+          "low": 13.46,
+          "prev": 12.24,
+          "high": 13.46
+        }
+      },
+      {
+        "code": "600703",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600703",
+          "close": 7.9,
+          "change_pct": -0.5,
+          "ma20": 7.981,
+          "ma20_five_sessions_prior": 8.153,
+          "low": 7.83,
+          "prev": 7.94,
+          "high": 8.49
+        }
+      },
+      {
+        "code": "600171",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600171",
+          "close": 25.01,
+          "change_pct": 5.93,
+          "ma20": 21.331,
+          "ma20_five_sessions_prior": 20.002,
+          "low": 22.08,
+          "prev": 23.61,
+          "high": 25.09
+        }
+      },
+      {
+        "code": "603986",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603986",
+          "close": 225.12,
+          "change_pct": -0.81,
+          "ma20": 223.322,
+          "ma20_five_sessions_prior": 221.743,
+          "low": 223.6,
+          "prev": 226.95,
+          "high": 231.59
+        }
+      },
+      {
+        "code": "688008",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688008",
+          "close": 149.58,
+          "change_pct": -0.25,
+          "ma20": 143.5,
+          "ma20_five_sessions_prior": 140.897,
+          "low": 147.76,
+          "prev": 149.95,
+          "high": 152.88
+        }
+      },
+      {
+        "code": "603501",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603501",
+          "close": 80.08,
+          "change_pct": -2.85,
+          "ma20": 80.484,
+          "ma20_five_sessions_prior": 82.595,
+          "low": 79.31,
+          "prev": 82.43,
+          "high": 83.58
+        }
+      },
+      {
+        "code": "688981",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688981",
+          "close": 120.15,
+          "change_pct": 0.75,
+          "ma20": 125.655,
+          "ma20_five_sessions_prior": 124.739,
+          "low": 119.59,
+          "prev": 119.25,
+          "high": 122.04
+        }
+      },
+      {
+        "code": "688256",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688256",
+          "close": 940,
+          "change_pct": -0.74,
+          "ma20": 1003.173,
+          "ma20_five_sessions_prior": 993.646,
+          "low": 935.76,
+          "prev": 947.04,
+          "high": 962
+        }
+      },
+      {
+        "code": "688041",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688041",
+          "close": 197,
+          "change_pct": 1.34,
+          "ma20": 191.839,
+          "ma20_five_sessions_prior": 188.172,
+          "low": 195.14,
+          "prev": 194.4,
+          "high": 199.18
+        }
+      },
+      {
+        "code": "002156",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002156",
+          "close": 42.3,
+          "change_pct": -0.77,
+          "ma20": 42.117,
+          "ma20_five_sessions_prior": 42.245,
+          "low": 42,
+          "prev": 42.63,
+          "high": 43.67
+        }
+      },
+      {
+        "code": "002185",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002185",
+          "close": 13.46,
+          "change_pct": -1.17,
+          "ma20": 13.924,
+          "ma20_five_sessions_prior": 14.051,
+          "low": 13.45,
+          "prev": 13.62,
+          "high": 13.85
+        }
+      },
+      {
+        "code": "600584",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600584",
+          "close": 54.77,
+          "change_pct": -0.74,
+          "ma20": 55.513,
+          "ma20_five_sessions_prior": 54.727,
+          "low": 54.19,
+          "prev": 55.18,
+          "high": 56.27
+        }
+      },
+      {
+        "code": "603005",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603005",
+          "close": 20.76,
+          "change_pct": -1.38,
+          "ma20": 21.047,
+          "ma20_five_sessions_prior": 21.014,
+          "low": 20.65,
+          "prev": 21.05,
+          "high": 21.45
+        }
+      },
+      {
+        "code": "603690",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "603690",
+          "close": 21.25,
+          "change_pct": 9.99,
+          "ma20": 18.73,
+          "ma20_five_sessions_prior": 18.418,
+          "low": 19.17,
+          "prev": 19.32,
+          "high": 21.25
+        }
+      },
+      {
+        "code": "688120",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688120",
+          "close": 223,
+          "change_pct": 2.63,
+          "ma20": 219.63,
+          "ma20_five_sessions_prior": 217.076,
+          "low": 217.55,
+          "prev": 217.29,
+          "high": 224.99
+        }
+      },
+      {
+        "code": "688361",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688361",
+          "close": 315.14,
+          "change_pct": -0.3,
+          "ma20": 289.032,
+          "ma20_five_sessions_prior": 268.699,
+          "low": 314.71,
+          "prev": 316.1,
+          "high": 322.68
+        }
+      },
+      {
+        "code": "688019",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688019",
+          "close": 237.98,
+          "change_pct": -0.39,
+          "ma20": 232.008,
+          "ma20_five_sessions_prior": 225.659,
+          "low": 235.68,
+          "prev": 238.91,
+          "high": 242.95
+        }
+      },
+      {
+        "code": "688596",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688596",
+          "close": 53.15,
+          "change_pct": -1.23,
+          "ma20": 54.76,
+          "ma20_five_sessions_prior": 53.51,
+          "low": 52.75,
+          "prev": 53.81,
+          "high": 56.25
+        }
+      },
+      {
+        "code": "688126",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "688126",
+          "close": 26.27,
+          "change_pct": 0.34,
+          "ma20": 23.297,
+          "ma20_five_sessions_prior": 22.035,
+          "low": 25.87,
+          "prev": 26.18,
+          "high": 26.5
+        }
+      },
+      {
+        "code": "300782",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "300782",
+          "close": 48.82,
+          "change_pct": -1.99,
+          "ma20": 50.365,
+          "ma20_five_sessions_prior": 50.849,
+          "low": 48.61,
+          "prev": 49.81,
+          "high": 50.69
+        }
+      },
+      {
+        "code": "600549",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600549",
+          "close": 33.9,
+          "change_pct": 1.13,
+          "ma20": 33.409,
+          "ma20_five_sessions_prior": 33.105,
+          "low": 33.63,
+          "prev": 33.52,
+          "high": 34.28
+        }
+      },
+      {
+        "code": "601600",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601600",
+          "close": 7.84,
+          "change_pct": 0.77,
+          "ma20": 7.755,
+          "ma20_five_sessions_prior": 7.758,
+          "low": 7.75,
+          "prev": 7.78,
+          "high": 7.84
+        }
+      },
+      {
+        "code": "002460",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002460",
+          "close": 33.64,
+          "change_pct": -0.91,
+          "ma20": 33.531,
+          "ma20_five_sessions_prior": 33.667,
+          "low": 33.51,
+          "prev": 33.95,
+          "high": 34.72
+        }
+      },
+      {
+        "code": "002466",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002466",
+          "close": 32.55,
+          "change_pct": -1.09,
+          "ma20": 32.485,
+          "ma20_five_sessions_prior": 32.587,
+          "low": 32.38,
+          "prev": 32.91,
+          "high": 33.5
+        }
+      },
+      {
+        "code": "601899",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601899",
+          "close": 25.04,
+          "change_pct": -0.83,
+          "ma20": 24.509,
+          "ma20_five_sessions_prior": 24.485,
+          "low": 24.88,
+          "prev": 25.25,
+          "high": 25.37
+        }
+      },
+      {
+        "code": "600547",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600547",
+          "close": 25.05,
+          "change_pct": -1.34,
+          "ma20": 24.338,
+          "ma20_five_sessions_prior": 23.98,
+          "low": 24.92,
+          "prev": 25.39,
+          "high": 25.58
+        }
+      },
+      {
+        "code": "601088",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "601088",
+          "close": 50.99,
+          "change_pct": 1.57,
+          "ma20": 50.353,
+          "ma20_five_sessions_prior": 50.536,
+          "low": 49.7,
+          "prev": 50.2,
+          "high": 50.99
+        }
+      },
+      {
+        "code": "000888",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000888",
+          "close": 14.96,
+          "change_pct": 10,
+          "ma20": 12.058,
+          "ma20_five_sessions_prior": 10.869,
+          "low": 13.02,
+          "prev": 13.6,
+          "high": 14.96
+        }
+      },
+      {
+        "code": "000721",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000721",
+          "close": 10.43,
+          "change_pct": 10.02,
+          "ma20": 7.135,
+          "ma20_five_sessions_prior": 6.101,
+          "low": 8.88,
+          "prev": 9.48,
+          "high": 10.43
+        }
+      },
+      {
+        "code": "600868",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600868",
+          "close": 2.6,
+          "change_pct": 10.17,
+          "ma20": 2.362,
+          "ma20_five_sessions_prior": 2.375,
+          "low": 2.34,
+          "prev": 2.36,
+          "high": 2.6
+        }
+      },
+      {
+        "code": "600027",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600027",
+          "close": 5.04,
+          "change_pct": -0.2,
+          "ma20": 5.1,
+          "ma20_five_sessions_prior": 5.149,
+          "low": 5.02,
+          "prev": 5.05,
+          "high": 5.08
+        }
+      },
+      {
+        "code": "002255",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "002255",
+          "close": 7.08,
+          "change_pct": 9.94,
+          "ma20": 6.235,
+          "ma20_five_sessions_prior": 6.197,
+          "low": 6.5,
+          "prev": 6.44,
+          "high": 7.08
+        }
+      },
+      {
+        "code": "000881",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000881",
+          "close": 6.88,
+          "change_pct": 10.08,
+          "ma20": 5.761,
+          "ma20_five_sessions_prior": 5.694,
+          "low": 6.66,
+          "prev": 6.25,
+          "high": 6.88
+        }
+      },
+      {
+        "code": "600383",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "600383",
+          "close": 1.77,
+          "change_pct": -3.8,
+          "ma20": 1.858,
+          "ma20_five_sessions_prior": 1.878,
+          "low": 1.76,
+          "prev": 1.84,
+          "high": 1.87
+        }
+      },
+      {
+        "code": "000656",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "metrics": {
+          "code": "000656",
+          "close": 0.51,
+          "change_pct": -10.53,
+          "ma20": 0.865,
+          "ma20_five_sessions_prior": 0.948,
+          "low": 0.51,
+          "prev": 0.57,
+          "high": 0.51
+        }
+      }
+    ],
+    "audit": {
+      "formal_count": 0,
+      "independent_delivered_count": 0,
+      "chart_checks": "direct text table"
+    }
+  }
+}
