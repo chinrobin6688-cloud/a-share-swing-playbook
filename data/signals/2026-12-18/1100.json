@@ -1,0 +1,2023 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "data/signals/2026-12-18/1100.json",
+  "date": "2026-12-18",
+  "slot": "11:00",
+  "created_at": "2026-12-18T11:01:32.946+08:00",
+  "as_of": "2026-12-18T11:00:00+08:00",
+  "rules_commit": "bbe031418a7cad8a62be46099c7b6ceeabed93f6",
+  "rules_blob": "b2880367e8fb3304c12c30e030ff2700ecd64a4b",
+  "rules_version": "v0.9.6",
+  "coverage": {
+    "expected": null,
+    "verified": 100,
+    "missing": null,
+    "reason": "100 public non-private equities with comparable 11:00 prices, not whole market and not full risk screen."
+  },
+  "sources": [
+    {
+      "url": "https://quotes.sina.cn/cn/api/json.php/CN_MarketDataService.getKLineData?symbol=sh000001&scale=5&ma=no&datalen=8",
+      "basis": "11:00 5-minute close",
+      "as_of": "2026-12-18T11:00:00+08:00"
+    },
+    {
+      "url": "https://x-quote.cls.cn/quote/index/home",
+      "basis": "Fetch time proxy, delayed/source timestamp unknown, no exact 11:00 comparator",
+      "as_of": null
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "risk": "gray",
+      "w": null,
+      "u": null,
+      "l": null,
+      "indices": [
+        {
+          "code": "000001",
+          "prev": 3616.04,
+          "close": 3631.006,
+          "change_pct": 0.4138781650645518,
+          "bar_high": 3631.742,
+          "bar_low": 3630.151,
+          "bar_amount_cny": 6066372608
+        },
+        {
+          "code": "399001",
+          "prev": 10813.23,
+          "close": 10825.301,
+          "change_pct": 0.11163176960076182,
+          "bar_high": 10827.442,
+          "bar_low": 10821.615,
+          "bar_amount_cny": 3164160000
+        },
+        {
+          "code": "399006",
+          "prev": 2366.47,
+          "close": 2370.195,
+          "change_pct": 0.15740744653429672,
+          "bar_high": 2370.765,
+          "bar_low": 2368.768,
+          "bar_amount_cny": 2996158464
+        },
+        {
+          "code": "000688",
+          "prev": 1340.12,
+          "close": 1352.559,
+          "change_pct": 0.9282004596603333,
+          "bar_high": 1352.913,
+          "bar_low": 1350.89,
+          "bar_amount_cny": 743211008
+        },
+        {
+          "code": "000852",
+          "prev": 6203.24,
+          "close": 6204.695,
+          "change_pct": 0.023455484553225325,
+          "bar_high": 6205.49,
+          "bar_low": 6199.443,
+          "bar_amount_cny": 3126820864
+        }
+      ],
+      "provider_snapshot": {
+        "fetch_at": "2026-12-18T11:00:31+08:00",
+        "provider": "CLS",
+        "rise": 2970,
+        "fall": 1987,
+        "flat": 266,
+        "up_limit_field": 44,
+        "down_limit_field": 16,
+        "scope": "unconfirmed, not W/U/L"
+      }
+    },
+    "boards": [
+      {
+        "name": "海南客运与免税",
+        "state": "partial_expansion_with_divergence"
+      },
+      {
+        "name": "半导体设备",
+        "state": "selective_strength"
+      },
+      {
+        "name": "高速光互连",
+        "state": "failed_reconfirmation"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "300308",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300308",
+          "prev": 457.99,
+          "close": 460,
+          "change_pct": 0.43887421122732473,
+          "bar_high": 460.45,
+          "bar_low": 459.3,
+          "bar_amount_cny": 82427615.9688
+        }
+      },
+      {
+        "code": "300394",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300394",
+          "prev": 154.2,
+          "close": 153.63,
+          "change_pct": -0.3696498054474695,
+          "bar_high": 153.88,
+          "bar_low": 153.22,
+          "bar_amount_cny": 37151011.3452
+        }
+      },
+      {
+        "code": "603228",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603228",
+          "prev": 59.04,
+          "close": 58.58,
+          "change_pct": -0.7791327913279189,
+          "bar_high": 58.6,
+          "bar_low": 58.48,
+          "bar_amount_cny": 10123001
+        }
+      },
+      {
+        "code": "002938",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002938",
+          "prev": 46.5,
+          "close": 46.55,
+          "change_pct": 0.10752688172042113,
+          "bar_high": 46.58,
+          "bar_low": 46.48,
+          "bar_amount_cny": 10909485.9951
+        }
+      },
+      {
+        "code": "603986",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603986",
+          "prev": 226.95,
+          "close": 227.29,
+          "change_pct": 0.1498127340823885,
+          "bar_high": 227.38,
+          "bar_low": 226.9,
+          "bar_amount_cny": 54963642
+        }
+      },
+      {
+        "code": "301629",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "301629",
+          "prev": 199.88,
+          "close": 195.55,
+          "change_pct": -2.1662997798679084,
+          "bar_high": 196,
+          "bar_low": 195.01,
+          "bar_amount_cny": 3985144.0078
+        }
+      },
+      {
+        "code": "688361",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688361",
+          "prev": 316.1,
+          "close": 318.21,
+          "change_pct": 0.6675102815564493,
+          "bar_high": 318.43,
+          "bar_low": 317.52,
+          "bar_amount_cny": 9949923.6599
+        }
+      },
+      {
+        "code": "688012",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688012",
+          "prev": 271,
+          "close": 273.85,
+          "change_pct": 1.0516605166051685,
+          "bar_high": 274.39,
+          "bar_low": 273.85,
+          "bar_amount_cny": 30677295.2599
+        }
+      },
+      {
+        "code": "688072",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688072",
+          "prev": 600.83,
+          "close": 605.06,
+          "change_pct": 0.7040260972321466,
+          "bar_high": 605.88,
+          "bar_low": 602.53,
+          "bar_amount_cny": 26804964.4364
+        }
+      },
+      {
+        "code": "600258",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600258",
+          "prev": 14.33,
+          "close": 14.44,
+          "change_pct": 0.7676203768318235,
+          "bar_high": 14.46,
+          "bar_low": 14.43,
+          "bar_amount_cny": 1814109
+        }
+      },
+      {
+        "code": "600009",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600009",
+          "prev": 24.77,
+          "close": 24.77,
+          "change_pct": 0,
+          "bar_high": 24.77,
+          "bar_low": 24.74,
+          "bar_amount_cny": 1304585
+        }
+      },
+      {
+        "code": "601888",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601888",
+          "prev": 51.64,
+          "close": 52.41,
+          "change_pct": 1.4910921766072782,
+          "bar_high": 52.43,
+          "bar_low": 52.31,
+          "bar_amount_cny": 11538445.043
+        }
+      },
+      {
+        "code": "600515",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600515",
+          "prev": 2.32,
+          "close": 2.41,
+          "change_pct": 3.8793103448276023,
+          "bar_high": 2.41,
+          "bar_low": 2.4,
+          "bar_amount_cny": 1413664.043
+        }
+      },
+      {
+        "code": "688498",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688498",
+          "prev": 808.99,
+          "close": 814.01,
+          "change_pct": 0.6205268297506672,
+          "bar_high": 814.9,
+          "bar_low": 813.01,
+          "bar_amount_cny": 22616437.6891
+        }
+      },
+      {
+        "code": "300548",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300548",
+          "prev": 128.62,
+          "close": 127.9,
+          "change_pct": -0.5597885243352474,
+          "bar_high": 128.11,
+          "bar_low": 127.82,
+          "bar_amount_cny": 15086422.001
+        }
+      },
+      {
+        "code": "300602",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300602",
+          "prev": 31.26,
+          "close": 29.06,
+          "change_pct": -7.037747920665394,
+          "bar_high": 29.11,
+          "bar_low": 29.03,
+          "bar_amount_cny": 15598761.0009
+        }
+      },
+      {
+        "code": "688008",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688008",
+          "prev": 149.95,
+          "close": 150.23,
+          "change_pct": 0.18672890963653543,
+          "bar_high": 150.45,
+          "bar_low": 150.14,
+          "bar_amount_cny": 25810037.9955
+        }
+      },
+      {
+        "code": "600877",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600877",
+          "prev": 13.7,
+          "close": 14.42,
+          "change_pct": 5.2554744525547425,
+          "bar_high": 14.44,
+          "bar_low": 14.21,
+          "bar_amount_cny": 30265003.0039
+        }
+      },
+      {
+        "code": "300661",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300661",
+          "prev": 71.81,
+          "close": 73.04,
+          "change_pct": 1.7128533630413667,
+          "bar_high": 73.14,
+          "bar_low": 72.95,
+          "bar_amount_cny": 11324923.9692
+        }
+      },
+      {
+        "code": "603920",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603920",
+          "prev": 38.64,
+          "close": 38.03,
+          "change_pct": -1.5786749482401663,
+          "bar_high": 38.12,
+          "bar_low": 38.01,
+          "bar_amount_cny": 7446548.0344
+        }
+      },
+      {
+        "code": "002916",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002916",
+          "prev": 218.6,
+          "close": 221.52,
+          "change_pct": 1.3357731015553487,
+          "bar_high": 221.52,
+          "bar_low": 220.93,
+          "bar_amount_cny": 13978474
+        }
+      },
+      {
+        "code": "600008",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600008",
+          "prev": 2.72,
+          "close": 2.73,
+          "change_pct": 0.3676470588235281,
+          "bar_high": 2.74,
+          "bar_low": 2.73,
+          "bar_amount_cny": 687826
+        }
+      },
+      {
+        "code": "000544",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000544",
+          "prev": 6.94,
+          "close": 6.95,
+          "change_pct": 0.14409221902016434,
+          "bar_high": 6.97,
+          "bar_low": 6.95,
+          "bar_amount_cny": 1050792
+        }
+      },
+      {
+        "code": "000886",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000886",
+          "prev": 3.73,
+          "close": 4.02,
+          "change_pct": 7.774798927613924,
+          "bar_high": 4.03,
+          "bar_low": 3.96,
+          "bar_amount_cny": 3736231.0444
+        }
+      },
+      {
+        "code": "000796",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000796",
+          "prev": 3.07,
+          "close": 3.38,
+          "change_pct": 10.097719869706845,
+          "bar_high": 3.38,
+          "bar_low": 3.38,
+          "bar_amount_cny": 553982.0095
+        }
+      },
+      {
+        "code": "600221",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600221",
+          "prev": 1.17,
+          "close": 1.18,
+          "change_pct": 0.8547008547008517,
+          "bar_high": 1.19,
+          "bar_low": 1.17,
+          "bar_amount_cny": 12961532.5688
+        }
+      },
+      {
+        "code": "601021",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601021",
+          "prev": 45.49,
+          "close": 46.07,
+          "change_pct": 1.2750054957133328,
+          "bar_high": 46.1,
+          "bar_low": 45.97,
+          "bar_amount_cny": 4669884.9951
+        }
+      },
+      {
+        "code": "603069",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603069",
+          "prev": 10.71,
+          "close": 11.78,
+          "change_pct": 9.990662931839388,
+          "bar_high": 11.78,
+          "bar_low": 11.78,
+          "bar_amount_cny": 77748
+        }
+      },
+      {
+        "code": "000503",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000503",
+          "prev": 6.04,
+          "close": 6,
+          "change_pct": -0.6622516556291425,
+          "bar_high": 6.01,
+          "bar_low": 5.99,
+          "bar_amount_cny": 218398.9999
+        }
+      },
+      {
+        "code": "600238",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600238",
+          "prev": 4.01,
+          "close": 4,
+          "change_pct": -0.24937655860348684,
+          "bar_high": 4.01,
+          "bar_low": 4,
+          "bar_amount_cny": 59698.0036
+        }
+      },
+      {
+        "code": "002320",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002320",
+          "prev": 5.17,
+          "close": 5.69,
+          "change_pct": 10.058027079303677,
+          "bar_high": 5.69,
+          "bar_low": 5.69,
+          "bar_amount_cny": 689628.0013
+        }
+      },
+      {
+        "code": "605123",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "605123",
+          "prev": 65.12,
+          "close": 65.41,
+          "change_pct": 0.4453316953316744,
+          "bar_high": 65.49,
+          "bar_low": 65.27,
+          "bar_amount_cny": 628043.9971
+        }
+      },
+      {
+        "code": "688256",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688256",
+          "prev": 947.04,
+          "close": 956.26,
+          "change_pct": 0.973559722926165,
+          "bar_high": 957.09,
+          "bar_low": 954.98,
+          "bar_amount_cny": 67604835.9539
+        }
+      },
+      {
+        "code": "688041",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688041",
+          "prev": 194.4,
+          "close": 197.66,
+          "change_pct": 1.676954732510283,
+          "bar_high": 197.84,
+          "bar_low": 197.34,
+          "bar_amount_cny": 37673340.028
+        }
+      },
+      {
+        "code": "300604",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300604",
+          "prev": 216.5,
+          "close": 220.86,
+          "change_pct": 2.0138568129330237,
+          "bar_high": 221.07,
+          "bar_low": 220.64,
+          "bar_amount_cny": 21238196
+        }
+      },
+      {
+        "code": "300475",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300475",
+          "prev": 99.92,
+          "close": 97.98,
+          "change_pct": -1.941553242594074,
+          "bar_high": 98,
+          "bar_low": 97.77,
+          "bar_amount_cny": 15742739.8174
+        }
+      },
+      {
+        "code": "603690",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603690",
+          "prev": 19.32,
+          "close": 19.52,
+          "change_pct": 1.0351966873705987,
+          "bar_high": 19.53,
+          "bar_low": 19.48,
+          "bar_amount_cny": 3161690.0035
+        }
+      },
+      {
+        "code": "603005",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603005",
+          "prev": 21.05,
+          "close": 21.09,
+          "change_pct": 0.19002375296912621,
+          "bar_high": 21.11,
+          "bar_low": 21.07,
+          "bar_amount_cny": 3026424
+        }
+      },
+      {
+        "code": "600584",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600584",
+          "prev": 55.18,
+          "close": 55.36,
+          "change_pct": 0.32620514679231327,
+          "bar_high": 55.38,
+          "bar_low": 55.32,
+          "bar_amount_cny": 14303388.0068
+        }
+      },
+      {
+        "code": "688230",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688230",
+          "prev": 52.59,
+          "close": 53.34,
+          "change_pct": 1.426126640045644,
+          "bar_high": 53.44,
+          "bar_low": 53.27,
+          "bar_amount_cny": 255922.377
+        }
+      },
+      {
+        "code": "002156",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002156",
+          "prev": 42.63,
+          "close": 42.84,
+          "change_pct": 0.49261083743843415,
+          "bar_high": 42.89,
+          "bar_low": 42.8,
+          "bar_amount_cny": 13665977.0625
+        }
+      },
+      {
+        "code": "300346",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300346",
+          "prev": 43.98,
+          "close": 44.18,
+          "change_pct": 0.45475216007275776,
+          "bar_high": 44.22,
+          "bar_low": 44.11,
+          "bar_amount_cny": 5807901.9893
+        }
+      },
+      {
+        "code": "688332",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688332",
+          "prev": 59.09,
+          "close": 57.98,
+          "change_pct": -1.8784904383144507,
+          "bar_high": 58.3,
+          "bar_low": 57.98,
+          "bar_amount_cny": 4242878.8896
+        }
+      },
+      {
+        "code": "688019",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688019",
+          "prev": 238.91,
+          "close": 239.71,
+          "change_pct": 0.33485412916998136,
+          "bar_high": 239.92,
+          "bar_low": 239.52,
+          "bar_amount_cny": 5207095.7732
+        }
+      },
+      {
+        "code": "688521",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688521",
+          "prev": 91.31,
+          "close": 91.5,
+          "change_pct": 0.20808235680647158,
+          "bar_high": 91.66,
+          "bar_low": 91.44,
+          "bar_amount_cny": 8440928.1821
+        }
+      },
+      {
+        "code": "688525",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688525",
+          "prev": 143.63,
+          "close": 142.8,
+          "change_pct": -0.5778737032653192,
+          "bar_high": 142.8,
+          "bar_low": 142.57,
+          "bar_amount_cny": 8902002.9088
+        }
+      },
+      {
+        "code": "688082",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688082",
+          "prev": 259.95,
+          "close": 260.88,
+          "change_pct": 0.3577611079053744,
+          "bar_high": 261.27,
+          "bar_low": 260.06,
+          "bar_amount_cny": 5242255.5788
+        }
+      },
+      {
+        "code": "603501",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603501",
+          "prev": 82.43,
+          "close": 81.64,
+          "change_pct": -0.9583889360669784,
+          "bar_high": 81.7,
+          "bar_low": 81.54,
+          "bar_amount_cny": 5110386.0347
+        }
+      },
+      {
+        "code": "002185",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002185",
+          "prev": 13.62,
+          "close": 13.64,
+          "change_pct": 0.1468428781204123,
+          "bar_high": 13.64,
+          "bar_low": 13.63,
+          "bar_amount_cny": 5014612
+        }
+      },
+      {
+        "code": "603019",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603019",
+          "prev": 81.19,
+          "close": 81.25,
+          "change_pct": 0.07390072669049008,
+          "bar_high": 81.27,
+          "bar_low": 81.08,
+          "bar_amount_cny": 12937817.9297
+        }
+      },
+      {
+        "code": "300033",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300033",
+          "prev": 193.79,
+          "close": 194.34,
+          "change_pct": 0.28381237421952754,
+          "bar_high": 194.41,
+          "bar_low": 194.11,
+          "bar_amount_cny": 10532137.1191
+        }
+      },
+      {
+        "code": "002371",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002371",
+          "prev": 547.47,
+          "close": 561.25,
+          "change_pct": 2.517032896779736,
+          "bar_high": 561.6,
+          "bar_low": 560.4,
+          "bar_amount_cny": 24065713.2227
+        }
+      },
+      {
+        "code": "600498",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600498",
+          "prev": 29.32,
+          "close": 28.94,
+          "change_pct": -1.2960436562073685,
+          "bar_high": 28.97,
+          "bar_low": 28.86,
+          "bar_amount_cny": 8376769
+        }
+      },
+      {
+        "code": "603083",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603083",
+          "prev": 105.35,
+          "close": 102.81,
+          "change_pct": -2.411010915994294,
+          "bar_high": 102.98,
+          "bar_low": 102.58,
+          "bar_amount_cny": 18965655.9863
+        }
+      },
+      {
+        "code": "002384",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002384",
+          "prev": 81.84,
+          "close": 79.74,
+          "change_pct": -2.565982404692091,
+          "bar_high": 79.87,
+          "bar_low": 79.55,
+          "bar_amount_cny": 61627530.9993
+        }
+      },
+      {
+        "code": "002126",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002126",
+          "prev": 27.46,
+          "close": 26.68,
+          "change_pct": -2.8404952658412252,
+          "bar_high": 26.73,
+          "bar_low": 26.65,
+          "bar_amount_cny": 8160062.9937
+        }
+      },
+      {
+        "code": "603009",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603009",
+          "prev": 79.86,
+          "close": 74.43,
+          "change_pct": -6.799398948159274,
+          "bar_high": 74.8,
+          "bar_low": 74,
+          "bar_amount_cny": 36106303.1089
+        }
+      },
+      {
+        "code": "603728",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603728",
+          "prev": 66.5,
+          "close": 64.12,
+          "change_pct": -3.578947368421048,
+          "bar_high": 64.26,
+          "bar_low": 64,
+          "bar_amount_cny": 18917485.2236
+        }
+      },
+      {
+        "code": "603662",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603662",
+          "prev": 63.38,
+          "close": 63.99,
+          "change_pct": 0.9624487219943134,
+          "bar_high": 64.15,
+          "bar_low": 63.94,
+          "bar_amount_cny": 6400409.9722
+        }
+      },
+      {
+        "code": "600733",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600733",
+          "prev": 3.68,
+          "close": 3.68,
+          "change_pct": 0,
+          "bar_high": 3.68,
+          "bar_low": 3.67,
+          "bar_amount_cny": 1336333
+        }
+      },
+      {
+        "code": "300476",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300476",
+          "prev": 131.5,
+          "close": 131.98,
+          "change_pct": 0.3650190114068419,
+          "bar_high": 132.17,
+          "bar_low": 131.73,
+          "bar_amount_cny": 45248982.4395
+        }
+      },
+      {
+        "code": "601137",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601137",
+          "prev": 14.98,
+          "close": 14.98,
+          "change_pct": 0,
+          "bar_high": 14.99,
+          "bar_low": 14.94,
+          "bar_amount_cny": 3116678
+        }
+      },
+      {
+        "code": "600111",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600111",
+          "prev": 33.18,
+          "close": 33,
+          "change_pct": -0.5424954792043413,
+          "bar_high": 33.04,
+          "bar_low": 32.96,
+          "bar_amount_cny": 5966279.0066
+        }
+      },
+      {
+        "code": "000831",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000831",
+          "prev": 43.25,
+          "close": 43.18,
+          "change_pct": -0.16184971098266443,
+          "bar_high": 43.21,
+          "bar_low": 43,
+          "bar_amount_cny": 14924055.9482
+        }
+      },
+      {
+        "code": "000970",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000970",
+          "prev": 9.21,
+          "close": 9.24,
+          "change_pct": 0.32573289902280145,
+          "bar_high": 9.24,
+          "bar_low": 9.23,
+          "bar_amount_cny": 428411.9782
+        }
+      },
+      {
+        "code": "603119",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603119",
+          "prev": 67.55,
+          "close": 67.79,
+          "change_pct": 0.3552923760177684,
+          "bar_high": 67.92,
+          "bar_low": 67.61,
+          "bar_amount_cny": 16782958.8594
+        }
+      },
+      {
+        "code": "603110",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603110",
+          "prev": 14.93,
+          "close": 14.82,
+          "change_pct": -0.7367716008037428,
+          "bar_high": 14.89,
+          "bar_low": 14.82,
+          "bar_amount_cny": 6715367
+        }
+      },
+      {
+        "code": "000066",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000066",
+          "prev": 12.84,
+          "close": 12.84,
+          "change_pct": 0,
+          "bar_high": 12.94,
+          "bar_low": 12.68,
+          "bar_amount_cny": 68589659.0138
+        }
+      },
+      {
+        "code": "601138",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601138",
+          "prev": 38.68,
+          "close": 38.76,
+          "change_pct": 0.20682523267838704,
+          "bar_high": 38.77,
+          "bar_low": 38.67,
+          "bar_amount_cny": 35793478.5356
+        }
+      },
+      {
+        "code": "000063",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000063",
+          "prev": 27.51,
+          "close": 27.98,
+          "change_pct": 1.7084696474009453,
+          "bar_high": 28,
+          "bar_low": 27.93,
+          "bar_amount_cny": 18314353.9902
+        }
+      },
+      {
+        "code": "300750",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300750",
+          "prev": 206.73,
+          "close": 207.01,
+          "change_pct": 0.13544236443669977,
+          "bar_high": 207.12,
+          "bar_low": 206.8,
+          "bar_amount_cny": 46640188.9141
+        }
+      },
+      {
+        "code": "300274",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300274",
+          "prev": 66.69,
+          "close": 66.36,
+          "change_pct": -0.49482681061627787,
+          "bar_high": 66.41,
+          "bar_low": 66.3,
+          "bar_amount_cny": 19915062.7905
+        }
+      },
+      {
+        "code": "601012",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601012",
+          "prev": 10.6,
+          "close": 10.55,
+          "change_pct": -0.4716981132075415,
+          "bar_high": 10.56,
+          "bar_low": 10.55,
+          "bar_amount_cny": 3966527.0725
+        }
+      },
+      {
+        "code": "002129",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002129",
+          "prev": 7.92,
+          "close": 7.9,
+          "change_pct": -0.2525252525252486,
+          "bar_high": 7.9,
+          "bar_low": 7.89,
+          "bar_amount_cny": 702669
+        }
+      },
+      {
+        "code": "601899",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601899",
+          "prev": 25.25,
+          "close": 25.04,
+          "change_pct": -0.8316831683168324,
+          "bar_high": 25.07,
+          "bar_low": 25.02,
+          "bar_amount_cny": 15935220.1036
+        }
+      },
+      {
+        "code": "600489",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600489",
+          "prev": 19.6,
+          "close": 19.44,
+          "change_pct": -0.8163265306122436,
+          "bar_high": 19.48,
+          "bar_low": 19.44,
+          "bar_amount_cny": 2821551.9221
+        }
+      },
+      {
+        "code": "600547",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600547",
+          "prev": 25.39,
+          "close": 25.13,
+          "change_pct": -1.024025206774326,
+          "bar_high": 25.15,
+          "bar_low": 25.11,
+          "bar_amount_cny": 3386961.0024
+        }
+      },
+      {
+        "code": "600019",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600019",
+          "prev": 6.06,
+          "close": 6.08,
+          "change_pct": 0.33003300330034513,
+          "bar_high": 6.1,
+          "bar_low": 6.08,
+          "bar_amount_cny": 7930151
+        }
+      },
+      {
+        "code": "000717",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000717",
+          "prev": 1.79,
+          "close": 1.78,
+          "change_pct": -0.5586592178770999,
+          "bar_high": 1.8,
+          "bar_low": 1.78,
+          "bar_amount_cny": 752137
+        }
+      },
+      {
+        "code": "600010",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600010",
+          "prev": 1.86,
+          "close": 1.85,
+          "change_pct": -0.5376344086021501,
+          "bar_high": 1.85,
+          "bar_low": 1.84,
+          "bar_amount_cny": 1390637.0022
+        }
+      },
+      {
+        "code": "600985",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600985",
+          "prev": 14.48,
+          "close": 14.45,
+          "change_pct": -0.2071823204420009,
+          "bar_high": 14.46,
+          "bar_low": 14.41,
+          "bar_amount_cny": 1551989
+        }
+      },
+      {
+        "code": "601088",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601088",
+          "prev": 50.2,
+          "close": 50.48,
+          "change_pct": 0.5577689243027706,
+          "bar_high": 50.51,
+          "bar_low": 50.43,
+          "bar_amount_cny": 13331573.0269
+        }
+      },
+      {
+        "code": "601857",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "601857",
+          "prev": 12.1,
+          "close": 12.31,
+          "change_pct": 1.7355371900826588,
+          "bar_high": 12.35,
+          "bar_low": 12.3,
+          "bar_amount_cny": 32230684.9768
+        }
+      },
+      {
+        "code": "600938",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600938",
+          "prev": 29.79,
+          "close": 29.83,
+          "change_pct": 0.1342732460557272,
+          "bar_high": 29.87,
+          "bar_low": 29.81,
+          "bar_amount_cny": 10286786
+        }
+      },
+      {
+        "code": "000554",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000554",
+          "prev": 5.56,
+          "close": 5.58,
+          "change_pct": 0.3597122302158251,
+          "bar_high": 5.59,
+          "bar_low": 5.58,
+          "bar_amount_cny": 498029
+        }
+      },
+      {
+        "code": "603619",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603619",
+          "prev": 17.39,
+          "close": 17.28,
+          "change_pct": -0.6325474410580734,
+          "bar_high": 17.29,
+          "bar_low": 17.27,
+          "bar_amount_cny": 1684763.058
+        }
+      },
+      {
+        "code": "002267",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002267",
+          "prev": 6.59,
+          "close": 6.65,
+          "change_pct": 0.9104704097116834,
+          "bar_high": 6.67,
+          "bar_low": 6.65,
+          "bar_amount_cny": 640363
+        }
+      },
+      {
+        "code": "600256",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600256",
+          "prev": 7.88,
+          "close": 8.02,
+          "change_pct": 1.7766497461928932,
+          "bar_high": 8.04,
+          "bar_low": 8.02,
+          "bar_amount_cny": 22612440.0728
+        }
+      },
+      {
+        "code": "000625",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "000625",
+          "prev": 6.43,
+          "close": 6.37,
+          "change_pct": -0.9331259720062102,
+          "bar_high": 6.38,
+          "bar_low": 6.37,
+          "bar_amount_cny": 1864773
+        }
+      },
+      {
+        "code": "002594",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002594",
+          "prev": 74.59,
+          "close": 74.67,
+          "change_pct": 0.10725298297358243,
+          "bar_high": 74.78,
+          "bar_low": 74.63,
+          "bar_amount_cny": 10091172
+        }
+      },
+      {
+        "code": "600104",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "600104",
+          "prev": 9.26,
+          "close": 9.19,
+          "change_pct": -0.7559395248380119,
+          "bar_high": 9.2,
+          "bar_low": 9.18,
+          "bar_amount_cny": 2567602.9171
+        }
+      },
+      {
+        "code": "002920",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002920",
+          "prev": 79.96,
+          "close": 79.36,
+          "change_pct": -0.7503751875937881,
+          "bar_high": 79.58,
+          "bar_low": 79.22,
+          "bar_amount_cny": 7595462.0054
+        }
+      },
+      {
+        "code": "002600",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002600",
+          "prev": 11.36,
+          "close": 11.21,
+          "change_pct": -1.320422535211252,
+          "bar_high": 11.22,
+          "bar_low": 11.2,
+          "bar_amount_cny": 4902722
+        }
+      },
+      {
+        "code": "002456",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002456",
+          "prev": 5.72,
+          "close": 5.63,
+          "change_pct": -1.5734265734265729,
+          "bar_high": 5.64,
+          "bar_low": 5.61,
+          "bar_amount_cny": 8358190
+        }
+      },
+      {
+        "code": "002045",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002045",
+          "prev": 12.24,
+          "close": 13.46,
+          "change_pct": 9.967320261437917,
+          "bar_high": 13.46,
+          "bar_low": 13.46,
+          "bar_amount_cny": 4533328
+        }
+      },
+      {
+        "code": "002881",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "002881",
+          "prev": 43.05,
+          "close": 40.92,
+          "change_pct": -4.9477351916376255,
+          "bar_high": 41.04,
+          "bar_low": 40.91,
+          "bar_amount_cny": 9659502.0032
+        }
+      },
+      {
+        "code": "603893",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "603893",
+          "prev": 239,
+          "close": 240.58,
+          "change_pct": 0.6610878661087893,
+          "bar_high": 241.33,
+          "bar_low": 240.51,
+          "bar_amount_cny": 37327415
+        }
+      },
+      {
+        "code": "688099",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688099",
+          "prev": 90.94,
+          "close": 91.37,
+          "change_pct": 0.47283923466021616,
+          "bar_high": 91.5,
+          "bar_low": 91.15,
+          "bar_amount_cny": 5850312.1603
+        }
+      },
+      {
+        "code": "688608",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "688608",
+          "prev": 130,
+          "close": 129.17,
+          "change_pct": -0.6384615384615433,
+          "bar_high": 129.6,
+          "bar_low": 129,
+          "bar_amount_cny": 19913488.1456
+        }
+      },
+      {
+        "code": "300638",
+        "qualification": "pending",
+        "formal": false,
+        "delivery_watchlist": false,
+        "basic_risk_gate": {
+          "status": "pending",
+          "reason": "Incomplete individual recent/ongoing risk and share change evidence."
+        },
+        "metrics": {
+          "code": "300638",
+          "prev": 21.25,
+          "close": 19.92,
+          "change_pct": -6.258823529411761,
+          "bar_high": 19.99,
+          "bar_low": 19.89,
+          "bar_amount_cny": 18929209.9669
+        }
+      }
+    ],
+    "audit": {
+      "prior_record_id": "data/signals/2026-12-18/1000.json",
+      "prior_sha": "c14e02c59b2a0901626961251c3c58693a1f2fca",
+      "formal_count": 0,
+      "independent_count": 0,
+      "marketwide_coverage": "partial",
+      "quote_cross_check": "Exact Tencent minute unavailable; CLS direction only.",
+      "limit_pool": "No usable same-scope 11:00 independent source.",
+      "review_cycle_trading_day": 2,
+      "outcomes": "Not matured at 11:00"
+    }
+  }
+}
