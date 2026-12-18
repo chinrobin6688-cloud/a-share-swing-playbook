@@ -1,4 +1,4 @@
-# 脱敏研究记录规范 · v0.9.5
+# 脱敏研究记录规范 · v0.9.6
 唯一自动数据写入目标：私有仓库 learning-data 分支。main永不由定时任务写入。采用UTF-8 JSON单文件追加，原记录不可覆盖。路径白名单：
 - data/signals/YYYY-MM-DD/0900.json、1000.json、1100.json、1330.json、1430.json、1830.json 或 weekend.json（按实际北京时间日期；盘中时点以计划轮次命名，不冒充准时）。
 - data/outcomes/YYYY-MM-DD/<observed-date>-<slot>.json（目录为原信号交易日，观测日与轮次确定；一个文件含该次全部可核成熟标签）。
@@ -23,5 +23,5 @@ v0.9.2 可选兼容扩展（schema_version=1，原记录不可改）：data.stoc
 ## v0.9.4 核心行情验收及纠错（兼容schema_version=1）
 新报告对适用核心字段记录data.audit.core_market_validation[]：field、instrument_or_scope、unit、adjustment、market_as_of、session、universe_definition、source_a/source_b（upstream、url、retrieved_at、market_as_of、published_at、scope、value、status）、independence_evidence、validation_status（dual_verified/single_pending/scope_diff/conflict_pending/missing/not_applicable）、accepted_value或null、reason、affected_metrics；另记日终整理状态、尝试/有效/待核数量。原数据格式不破坏；旧记录不倒填。
 纠错仍使用data/corrections/YYYY-MM-DD/<slot>-<unique-id>.json白名单，根字段按原规范。data含original_record_path、original_sha、field_path、old_value、proposed_value或null、original_scope、proposed_scope、original_as_of、observed_at、evidence、correction_status（confirmed_same_scope/pending_conflict/scope_or_display_correction）、reason、affected_metrics/records、recompute_scope、supersedes（有前次纠错时引用其路径及SHA）。实际确认同口径错误后才填已证实修正值；不同口径保留并列，不改原局部数；待核置null并隔离相关字段及依赖指标。对历史决策仅使用当时可知事实；后续重算单列修正视图、修正时间和版本，保留原始信号、当时资格、N分母与原结果；未确认受影响样本列缺失/待核，不能删分母、填零或以事后数据补历史特征。新纠错引用旧记录，不覆盖任何原文件；纠错之间冲突保持待核，不自动采用最新一条。只存合法公开脱敏数据与链接，沿用原授权、非force及读回验收。
-v0.9.5 兼容schema_version=1可选字段：data.stocks[].business可附primary_relevant_theme、secondary_direct_themes、theme_evidence、theme_relation（existing_revenue/development/indirect/pending）、largest_profit_contributing_business（name、metric_type=segment_net_profit/segment_operating_profit/gross_profit/unknown、period、amount、unit、share_or_null、scope、comparison_coverage、source、reason）、largest_revenue_business及company_net_profit_context；未核null，不改旧记录，不将毛利冒充净利润，不含私人持仓。
-<!-- END DATA_SCHEMA v0.9.5 -->
+v0.9.6 兼容schema_version=1可选字段：data.stocks[].business可附primary_relevant_theme、secondary_direct_themes、theme_evidence、theme_relation（existing_revenue/development/indirect/pending）、largest_profit_contributing_business（name、metric_type=segment_net_profit/segment_operating_profit/gross_profit/unknown、period、amount、unit、share_or_null、scope、comparison_coverage、source、reason）、largest_revenue_business及company_net_profit_context；未核null，不改旧记录，不将毛利冒充净利润，不含私人持仓。
+<!-- END DATA_SCHEMA v0.9.6 -->
