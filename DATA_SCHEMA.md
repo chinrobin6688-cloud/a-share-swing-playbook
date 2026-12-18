@@ -1,4 +1,4 @@
-# 脱敏研究记录规范 · v0.9.8
+# 脱敏研究记录规范 · v0.9.9
 唯一自动数据写入目标：私有仓库 learning-data 分支。main永不由定时任务写入。采用UTF-8 JSON单文件追加，原记录不可覆盖。路径白名单：
 - data/signals/YYYY-MM-DD/0900.json、1000.json、1100.json、1330.json、1430.json、1830.json 或 weekend.json（按实际北京时间日期；盘中时点以计划轮次命名，不冒充准时）。
 - data/outcomes/YYYY-MM-DD/<observed-date>-<slot>.json（目录为原信号交易日，观测日与轮次确定；一个文件含该次全部可核成熟标签）。
@@ -29,4 +29,6 @@ v0.9.8 兼容schema_version=1可选字段：data.stocks[].business可附primary_
 outcome可附原交付/正式/隔夜/初筛/淘汰各组original_N/recovered_R/valid_M/missing_codes、原版本与规则SHA、实际观测日期/时点及逐股开盘/收盘/同窗超额/最大不利波动/可成交状态、缺失原因、来源与补证；先原交付后全池，不改变原N，不倒填当时信号。review可附趋势状态/四层共振分组及影子对照、各阶段闭环与核验耗时、已确认风险漏查/实际可判分母、原名单追踪覆盖与图表质量；未成熟或缺数据不报收益优势。保留原字段、路径白名单、个人隐私、追加和纠错约束，历史文件不覆盖。
 ## A098 风险研究字段（兼容schema_version=1）
 可选data.audit.risk_dependencies[]记录field、scope（market/industry_theme/stock/account/auxiliary）、entity_id（公开对象）、required_for、validation_status、affected_conclusion、source_refs、reason；禁止写真实账户数据。data.market可附sentiment_shadow（same_scope_windows、counts/denominators、evidence、frozen_experiment_id、mapping_version、status/nullable_signal）、recovery_shadow（risk_type、evidence、nullable_counterfactual_tier）；影子不能覆盖原风险档。data.stocks[]可附risk_context：reduction_float_scope/ratio、remaining_reduction_value_to_avg20_turnover、unlock_event_windows（1–5/6–10/11–20）、financial_quality（period、metric、unit、source、reason）、volatility_reference（ATR算法及样本）、chase_shadow、trend_board_shadow、stop_shadow；必要风险检查仍按原字段与原状态。未核null，未知不代表0或安全；未冻结映射/缺证不报影子分、档或交易资格。review可附脱敏公开样本的误报/漏报、恢复延迟、可成交净收益/尾部损失、原/影子对照与完整分母。真实个人持仓、交易、净值、现金、风险额度、组合压力、回撤与相关性不上传；仅在私有对话或本地处理。原白名单、追加、不覆盖及纠错权限不变。
-<!-- END DATA_SCHEMA v0.9.8 -->
+## v0.9.9 业绩趋势与同类优选（兼容schema_version=1）
+可选data.stocks[].earnings_context：as_of、quarterly_actuals[]（period、revenue、attributable_profit、adjusted_profit、yoy及可比性/原文）、trend_status、forecast（coverage_period、as_of、source、institution_count或null、metric、amount、growth、revision、uncertainty）、peer_comparison（codes、comparable_driver、actuals/forecast引用、relative_opportunity_risk、reason）、recommendation_status（peer_preferred/dual_weak_caution/catalyst_exception/pending/ordinary）、exception_evidence（source、date、impact、window、priced_in、counterevidence、confirm/invalid）、original_qualification/rank_ref。未核null，禁止用累计同比冒充单季、预测冒充实际或虚构一致预期；不改原排名、历史信号及原分母。只记录可合法保存的公开脱敏证据，个人持仓不上传；09:00 stocks仍空，周末不选股。
+<!-- END DATA_SCHEMA v0.9.9 -->
