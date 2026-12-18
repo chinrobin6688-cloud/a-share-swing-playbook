@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.8",
+  "version": "v0.9.9",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -394,6 +394,21 @@
     "calculator_enforce_existing_total_exposure_cap": true,
     "shadow_requires_frozen_mapping_and_approval": true,
     "changes_existing_thresholds": false,
+    "changes_schedule": false
+  },
+  "earnings_preference_v099": {
+    "quarterly_review_target": 4,
+    "quarterly_review_minimum_target": 3,
+    "forward_months": 12,
+    "consecutive_deterioration_review_quarters": 3,
+    "mechanical_decline_threshold": null,
+    "peer_comparison_target_min": 2,
+    "prefer_better_earnings_when_opportunity_risk_comparable": true,
+    "dual_weak_default_no_active_recommendation": true,
+    "exception_requires_material_verifiable_independent_catalyst_and_existing_gates": true,
+    "missing_forecast_is_unknown": true,
+    "retain_original_model_rank_and_qualification": true,
+    "changes_numeric_thresholds": false,
     "changes_schedule": false
   }
 }
