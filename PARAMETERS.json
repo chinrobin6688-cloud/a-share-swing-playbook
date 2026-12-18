@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.7",
+  "version": "v0.9.8",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -347,6 +347,53 @@
     "prior_delivered_coverage_target": 1,
     "retain_full_original_denominator": true,
     "field_level_validation": true,
+    "changes_schedule": false
+  },
+  "risk_v098": {
+    "approved_proposals": [
+      "A098-01",
+      "A098-02",
+      "A098-03"
+    ],
+    "scope_dependencies": [
+      "market",
+      "industry_theme",
+      "stock",
+      "account",
+      "auxiliary"
+    ],
+    "retain_dual_source_and_all_existing_hard_gates": true,
+    "market_shadow": [
+      "persistent_sentiment",
+      "extreme_sentiment",
+      "recovery_by_risk_type"
+    ],
+    "additional_unlock_windows": [
+      5,
+      10,
+      20
+    ],
+    "additional_reduction_measures": [
+      "float_ratio",
+      "remaining_value_to_avg20_turnover"
+    ],
+    "financial_quality_review": true,
+    "volatility_reference_atr_days": 14,
+    "shadow_research": [
+      "overlapping_chase_metrics",
+      "trend_board_without_limit_up",
+      "volatility_adjusted_stop"
+    ],
+    "portfolio_stress_shocks_pct": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "portfolio_stress_new_hard_budget": false,
+    "calculator_enforce_existing_total_exposure_cap": true,
+    "shadow_requires_frozen_mapping_and_approval": true,
+    "changes_existing_thresholds": false,
     "changes_schedule": false
   }
 }
