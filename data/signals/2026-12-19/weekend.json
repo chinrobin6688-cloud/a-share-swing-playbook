@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "kind": "signal",
+  "record_id": "2026-12-19/weekend",
+  "date": "2026-12-19",
+  "slot": "weekend",
+  "created_at": "2026-12-19T14:16:59.547859+00:00",
+  "as_of": "2026-12-19T22:16:00+08:00",
+  "rules_commit": "2777874d16df1d1eb6a92f5763428250755eec5e",
+  "rules_blob": "7e24c2b471faadcbb469bace900d5ffa54dc74a4",
+  "rules_version": "v0.9.9",
+  "coverage": {
+    "expected": null,
+    "verified": null,
+    "missing": null,
+    "reason": "周六提前版；严格广度/涨跌停和独立档恢复未核齐，周日未发生新闻不纳入。"
+  },
+  "sources": [
+    {
+      "url": "https://yuanchuang.10jqka.com.cn/20261218/c683034328.shtml"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612183958982691.html"
+    },
+    {
+      "url": "https://www.cls.cn/detail/2566195"
+    },
+    {
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+    },
+    {
+      "url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html"
+    },
+    {
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac"
+    },
+    {
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "url": "https://www.bea.gov/news/schedule?full=1"
+    },
+    {
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml"
+    },
+    {
+      "url": "https://www.szse.cn/disclosure/notice/t20251222_618087.html"
+    }
+  ],
+  "status": "partial",
+  "data": {
+    "market": {
+      "close_date": "2026-12-18",
+      "next_session": "2026-12-21",
+      "risk_tier": "gray",
+      "E": null,
+      "public_breadth": {
+        "scope": "沪深发布口径，不用于硬风控",
+        "up": 1631,
+        "down": 3726
+      },
+      "index_changes_pct": {
+        "sse": 0.1,
+        "szse": -0.84,
+        "chinext": -1.19
+      },
+      "stated_formal_count": 0
+    },
+    "boards": [],
+    "stocks": [],
+    "news": [
+      {
+        "topic": "人形机器人产业标准体系",
+        "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html"
+      },
+      {
+        "topic": "控制权变更相关监管公告",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+      },
+      {
+        "topic": "海南免签扩围，周五已生效",
+        "url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html"
+      },
+      {
+        "topic": "美股周五收盘",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac"
+      }
+    ],
+    "audit": {
+      "delivery": "周六手动复盘，非周日定时轮次",
+      "chart_count": 2
+    }
+  }
+}
