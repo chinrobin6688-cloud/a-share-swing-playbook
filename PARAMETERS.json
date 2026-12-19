@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v0.9.9",
+  "version": "v1.0.0",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -125,7 +125,6 @@
     "affects_formal_qualification": false,
     "affects_original_research_rank": false,
     "strategies": [
-      "O1",
       "P1",
       "L1",
       "B1",
@@ -410,5 +409,111 @@
     "retain_original_model_rank_and_qualification": true,
     "changes_numeric_thresholds": false,
     "changes_schedule": false
+  },
+  "swing_v100": {
+    "approved_proposals": [
+      "A100-01",
+      "A100-02",
+      "A100-03"
+    ],
+    "baseline_commit": "2777874d16df1d1eb6a92f5763428250755eec5e",
+    "primary_horizon_trading_days": [
+      5,
+      15
+    ],
+    "target_holding_days": [
+      5,
+      10
+    ],
+    "slot_1430": "swing_review",
+    "overnight_O1": "historical_only",
+    "changes_schedule": false,
+    "shadow_only_for_scoring_and_trades": true,
+    "changes_formal_rules": false,
+    "risk_calendar_end_days": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "no_limit_up_trend": "research_only",
+    "pattern_priority": [
+      "pullback",
+      "base",
+      "restart"
+    ],
+    "pullback": {
+      "platform_days": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "days_after_breakout": [
+        2,
+        7
+      ],
+      "min_breakout_v5": 1.5,
+      "max_mean_volume_to_breakout": 0.7
+    },
+    "base": {
+      "contraction_days": 10,
+      "max_gap_to_high_pct": 5
+    },
+    "restart": {
+      "consolidation_days": [
+        3,
+        10
+      ],
+      "min_v5": 1.5
+    },
+    "weights": {
+      "industry": 20,
+      "volume_price": 20,
+      "setup": 20,
+      "fundamentals": 15,
+      "catalyst": 10,
+      "upside": 10,
+      "relative_strength": 5
+    },
+    "grade_min": {
+      "S": 90,
+      "A+": 85,
+      "A": 80,
+      "B": 75,
+      "C": 0
+    },
+    "incomplete_score": null,
+    "baseline_time_checks": [
+      3,
+      5,
+      20
+    ],
+    "shadow_time_checks": [
+      5,
+      10,
+      15
+    ],
+    "entry_day": 1,
+    "shadow_max_planned_holding_days": 15,
+    "hard_exits_override": true,
+    "observe_profit_pct": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "signal_return_days": [
+      5,
+      10,
+      15
+    ],
+    "hit_levels_pct": [
+      10,
+      15
+    ],
+    "early_exit_rebound_pct": 10,
+    "promotion_requires": "shadow_v090.promotion_research_targets",
+    "automatic_promotion": false
   }
 }

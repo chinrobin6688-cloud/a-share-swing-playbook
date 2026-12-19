@@ -1,4 +1,4 @@
-# 脱敏研究记录规范 · v0.9.9
+# 脱敏研究记录规范 · v1.0.0
 唯一自动数据写入目标：私有仓库 learning-data 分支。main永不由定时任务写入。采用UTF-8 JSON单文件追加，原记录不可覆盖。路径白名单：
 - data/signals/YYYY-MM-DD/0900.json、1000.json、1100.json、1330.json、1430.json、1830.json 或 weekend.json（按实际北京时间日期；盘中时点以计划轮次命名，不冒充准时）。
 - data/outcomes/YYYY-MM-DD/<observed-date>-<slot>.json（目录为原信号交易日，观测日与轮次确定；一个文件含该次全部可核成熟标签）。
@@ -17,7 +17,7 @@ v0.9.2兼容schema_version=1可选扩展：boards/stocks.metrics含V5/A5（各�
 v0.9.2兼容schema_version=1可选字段（只存合法公开派生事实/索引，旧记录不改）：
 - data.audit.source_attempts[]：field/source_type/public_url/as_of/scope/unit/adjustment/expected/verified/status/reason；不存受限原始行情整库或凭据。data.market.risk_snapshots[]：交易日/真实时点/来源及同口径W分子分母、U/L/Lprev/E、指数实值/MA20、触发/独立档/最终档、缺项；未知null，历史补证标recovered_at及原记录引用，禁止倒填原判断。data.market.trend_axes含短/中期证据、原阶段与辅助情景状态。
 - data.boards可附独立驱动、生命周期、今日主线/未来方向角色、跨行业覆盖和反证；data.stocks可附delivery_priority（priority/watch/pending_technical）、priority_reasons、technical_metrics（MA、相对收益、V5/A5、尾段/高点/均线偏离、各自时点/单位/缺项）、research_roles、priority_review（布尔，非原B TOP3）。风险未知不得入榜。
-- data.stocks.shadow_strategies[]：strategy_id O1/P1/L1/B1/E1/T1、experiment_version、参数、signal_as_of、原池/角色、pass/fail/pending、各项实值、缺项/拒绝原因；data.audit.strategy_counts/overlap/control（事前固定种子、池及匹配口径）、chart_checks（标的、末日、正文/图表同口径一致性、真实数据类型、检查结果/降级/浏览器实测状态）。outcome可附策略/对照组同窗收益、基准超额、真实可成交状态、费用及模拟规则ID；未冻结交易模型只存观察收益。review可附分策略成熟对照、数据和图表质量指标。全部可选，不写个人账户/交易/报告。
+- data.stocks.shadow_strategies[]：strategy_id P1/L1/B1/E1/T1（旧O1只读历史，不建新信号）、experiment_version、参数、signal_as_of、原池/角色、pass/fail/pending、各项实值、缺项/拒绝原因；data.audit.strategy_counts/overlap/control（事前固定种子、池及匹配口径）、chart_checks（标的、末日、正文/图表同口径一致性、真实数据类型、检查结果/降级/浏览器实测状态）。outcome可附策略/对照组同窗收益、基准超额、真实可成交状态、费用及模拟规则ID；未冻结交易模型只存观察收益。review可附分策略成熟对照、数据和图表质量指标。全部可选，不写个人账户/交易/报告。
 
 v0.9.2 可选兼容扩展（schema_version=1，原记录不可改）：data.stocks[].basic_risk_gate.checks 逐项记录 status(pass/fail/pending/not_applicable)、as_of、scope、sources、value/unit、reason及原始复核时点；unresolved_material_events 列最初公告/最新进展/影响/解除证据。data.audit.source_attempts 记录免费来源、查询条件、覆盖及失败；data.audit.slot_delta 记录原轮ID、added/retained/downgraded/removed/pending代码及原因；data.stocks[].opportunity_group（continuation/catch_up/new_start或未知）及intraday_observations记录15/30分钟同窗指标和缺项；data.boards可附盘前预判及确认/失效证据。outcome可附同日原N/R/M、均值/中位数、超额、极端贡献及去重；仅观察收益，未到期与缺数不写0。所有新字段可选，不倒填旧记录，不含个人账户/报告。
 ## v0.9.4 核心行情验收及纠错（兼容schema_version=1）
@@ -29,6 +29,12 @@ v0.9.8 兼容schema_version=1可选字段：data.stocks[].business可附primary_
 outcome可附原交付/正式/隔夜/初筛/淘汰各组original_N/recovered_R/valid_M/missing_codes、原版本与规则SHA、实际观测日期/时点及逐股开盘/收盘/同窗超额/最大不利波动/可成交状态、缺失原因、来源与补证；先原交付后全池，不改变原N，不倒填当时信号。review可附趋势状态/四层共振分组及影子对照、各阶段闭环与核验耗时、已确认风险漏查/实际可判分母、原名单追踪覆盖与图表质量；未成熟或缺数据不报收益优势。保留原字段、路径白名单、个人隐私、追加和纠错约束，历史文件不覆盖。
 ## A098 风险研究字段（兼容schema_version=1）
 可选data.audit.risk_dependencies[]记录field、scope（market/industry_theme/stock/account/auxiliary）、entity_id（公开对象）、required_for、validation_status、affected_conclusion、source_refs、reason；禁止写真实账户数据。data.market可附sentiment_shadow（same_scope_windows、counts/denominators、evidence、frozen_experiment_id、mapping_version、status/nullable_signal）、recovery_shadow（risk_type、evidence、nullable_counterfactual_tier）；影子不能覆盖原风险档。data.stocks[]可附risk_context：reduction_float_scope/ratio、remaining_reduction_value_to_avg20_turnover、unlock_event_windows（1–5/6–10/11–20）、financial_quality（period、metric、unit、source、reason）、volatility_reference（ATR算法及样本）、chase_shadow、trend_board_shadow、stop_shadow；必要风险检查仍按原字段与原状态。未核null，未知不代表0或安全；未冻结映射/缺证不报影子分、档或交易资格。review可附脱敏公开样本的误报/漏报、恢复延迟、可成交净收益/尾部损失、原/影子对照与完整分母。真实个人持仓、交易、净值、现金、风险额度、组合压力、回撤与相关性不上传；仅在私有对话或本地处理。原白名单、追加、不覆盖及纠错权限不变。
-## v0.9.9 业绩趋势与同类优选（兼容schema_version=1）
+## v1.0.0 业绩趋势与同类优选（兼容schema_version=1）
 可选data.stocks[].earnings_context：as_of、quarterly_actuals[]（period、revenue、attributable_profit、adjusted_profit、yoy及可比性/原文）、trend_status、forecast（coverage_period、as_of、source、institution_count或null、metric、amount、growth、revision、uncertainty）、peer_comparison（codes、comparable_driver、actuals/forecast引用、relative_opportunity_risk、reason）、recommendation_status（peer_preferred/dual_weak_caution/catalyst_exception/pending/ordinary）、exception_evidence（source、date、impact、window、priced_in、counterevidence、confirm/invalid）、original_qualification/rank_ref。未核null，禁止用累计同比冒充单季、预测冒充实际或虚构一致预期；不改原排名、历史信号及原分母。只记录可合法保存的公开脱敏证据，个人持仓不上传；09:00 stocks仍空，周末不选股。
-<!-- END DATA_SCHEMA v0.9.9 -->
+<!-- END DATA_SCHEMA v1.0.0 -->
+
+## A100 兼容扩展（schema_version=1）
+沿用原白名单和追加规则，按原信号编号关联，旧记录不重写。只保存可合法存储的公共事实、衍生指标和脱敏模拟，禁存真实账户、持仓、交易及报告。09:00、周末仍为 stocks=[]。
+- signal 的 data.stocks[].swing_v100 可含 origin_id、first_seen、tracked_days、as_of、board_trend、patterns（pullback/base/restart 各含 status、inputs、anchor_date、反证、原因）、primary_pattern、七项 components、score、grade、stage、previous_stage、next_check、invalidation、events（日期/分段/类型/规模/来源/影响/跨事件意见）、baseline_rejection。形态状态 pass/fail/pending，未核字段 null 并记原因，盘中 provisional=true。研究分与正式评分、J分账。
+- outcome 的 data.swing_v100[] 按 original_record_id、code、signal_as_of、规则SHA、观测日期关联，分别记录 signal_returns（5/10/15日及超额）、hit10/15、first_hit_day、first_barrier、mae、各标签成熟状态。模拟另带 pair_id、entry_evidence、baseline/experiment 各自第3/5/10/15/20日检查、退出触发/成交时点、部分成交、成本、可售性、净收益、资本占用日、early_exit_rebound、net_delta、extra_loss。未成熟、不可成交、缺失和同根顺序未知分列，不以0补齐。
+- review 的 data.swing_v100 可附按版本/路径/市场分组的原池、可成交、配对、到期、缺失数、基准率、置信区间、过早卖出分子分母、延迟止损代价及回撤。仅审查，不触发自动晋级。
