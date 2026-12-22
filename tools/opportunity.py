@@ -1,4 +1,4 @@
-"""A102 offline review of point-in-time evidence. No quotes, orders or live ranking.
+"""A102 and A103 offline review of point-in-time evidence. No quotes, orders or live ranking.
 
 Pass only audited inputs. None means unknown. Percent ratios use fractions unless
 the input has an explicit unit. Raw evidence and cutoffs belong in the source log.
@@ -7,6 +7,11 @@ import json
 import math
 from pathlib import Path
 from statistics import fmean
+
+if __package__:
+    from .international import assess as international_level
+else:
+    from international import assess as international_level
 
 CONFIG = json.loads((Path(__file__).resolve().parents[1] / "PARAMETERS.json").read_text())
 C = CONFIG["review_a102"]
@@ -127,9 +132,26 @@ def window(setup, event_day=None):
     return tuple(times) if times else None
 
 
+def effective_gate(row):
+    """Combine point-in-time international evidence with all existing checks."""
+    policy = CONFIG["international_risk_a103"]
+    review = row.get("international")
+    level = international_level(review, row.get("as_of"), policy)
+    decision = policy["gate_status"][level]
+    base = row.get("gate")
+    if base == "excluded" or decision == "excluded":
+        return "excluded"
+    if base != "pass" or decision != "pass":
+        return "pending"
+    # Do not override a previously recorded block or an inconsistent summary.
+    if review.get("level", level) != level or review.get("status", "pass") != "pass":
+        return "pending"
+    return "pass"
+
+
 def shadow_score(row):
     """Return diagnostic components only. No rank change, qualification or order."""
-    if (row.get("gate") != "pass" or row.get("research_ok") is not True
+    if (effective_gate(row) != "pass" or row.get("research_ok") is not True
             or row.get("reference_only") or row.get("experiment_only")):
         return None
     b = benefit(row.get("benefit", {}))
@@ -174,9 +196,10 @@ def delivery(rows, *, market="grey"):
         if code in seen:
             raise ValueError("consolidate all roles for a code before delivery")
         seen.add(code)
-        if row.get("gate") == "excluded":
+        gate = effective_gate(row)
+        if gate == "excluded":
             group = "excluded"
-        elif row.get("gate") != "pass":
+        elif gate != "pass":
             group = "pending"
         elif row.get("experiment_only") is True or row.get("reference_only") is True:
             group = "background"
@@ -202,7 +225,7 @@ def delivery(rows, *, market="grey"):
 
 def cohorts(rows):
     """Input already ordered by the frozen J tie-breaks. Do not reorder in hindsight."""
-    pool = [r for r in rows if r.get("gate") == "pass" and r.get("qualified_B") is True
+    pool = [r for r in rows if effective_gate(r) == "pass" and r.get("qualified_B") is True
             and not r.get("reference_only") and not r.get("experiment_only")
             and finite(r.get("J"))]
     if len({r["code"] for r in pool}) != len(pool):

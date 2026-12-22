@@ -56,3 +56,5 @@ v0.9.9：核对共享业绩优选纪律同步盘前/盘中/收盘，周末不选
 v1.0.0 发布检查覆盖三入口版本、O1仅历史、波段模板和配置、原退出与新模拟隔离、15日标签和周末范围。运行tests 全套（含 test_swing_rules.py），禁止用静态测试代替真实收益验证。
 
 v1.0.1 按 docs/a102-review.md 对照原始十项。核对 PARAMETERS.json 的 review_a102 与研究原文、试算工具、报告模板和生成入口。无实时数据的边界测试只验证实现，不宣称新规则有超额收益。
+
+v1.0.2 A103 以 docs/market.md、docs/research.md、templates/report.md 为准。离线 tools/opportunity.py 的交付、对照与影子计分输入 row 增加 as_of 和 international（对应 basic_risk_gate.checks.international_risk 的已核证据对象）。调用 effective_gate(row) 汇总既有 gate 与国际项，低层函数的 gates/risk_clear 须传汇总结果。旧样本按原版本复现。工具只核结构和状态，不联网，不代替人工核查来源、时点、重大性、对象及是否完整。用 python -B -m unittest discover -s tests 验证。

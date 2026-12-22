@@ -4,7 +4,10 @@ from pathlib import Path
 from tools import opportunity as o
 
 def sample(code="000001"):
-    return dict(code=code, gate="pass", research_ok=True, qualified_B=True, J=80,
+    cutoff = "2026-12-22T10:00:00+08:00"
+    review = dict(checked_at=cutoff, complete=True, sources=["mock-annual-report"],
+                  reason="Sector and suppliers reviewed, no relevant event", events=[])
+    return dict(code=code, as_of=cutoff, international=review, gate="pass", research_ok=True, qualified_B=True, J=80,
                 phase="base", signals=dict.fromkeys(o.C["volume_checks"], True),
                 benefit={"profit_and_orders": True},
                 sector=dict(trend=True, breadth=True, industry_driver=True),
@@ -16,6 +19,20 @@ def sample(code="000001"):
 
 
 class OpportunityReview(unittest.TestCase):
+    def test_advocacy_keeps_score_and_rank_until_material_risk(self):
+        candidate = sample()
+        score = o.shadow_score(candidate)
+        self.assertIsNotNone(score)
+        event = dict(stage="advocacy", impact="limited", published_at=candidate["as_of"],
+                     verified=True, official=False, conflict=False,
+                     sources=["mock-advocacy"], reason="Optical modules, no binding measure")
+        candidate["international"]["events"] = [event]
+        self.assertEqual(o.shadow_score(candidate), score)
+        self.assertEqual(o.cohorts([candidate])[0], [candidate["code"]])
+        event.update(stage="effective", official=True, impact="material")
+        self.assertIsNone(o.shadow_score(candidate))
+        self.assertEqual(o.cohorts([candidate]), ([], []))
+
     def test_01_leader_is_not_daily_winner(self):
         a = dict.fromkeys(o.C["leader_weights"], 1)
         a.update(comparable=True, company_source=True, peer_source=True, risk_clear=True)

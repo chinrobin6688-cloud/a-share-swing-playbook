@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v1.0.1",
+  "version": "v1.0.2",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -217,6 +217,7 @@
         "unlocks",
         "report_appointment",
         "unresolved_material_events",
+        "international_risk",
         "latest_updates"
       ],
       "unknown_required_check_excluded": true,
@@ -515,6 +516,34 @@
     "early_exit_rebound_pct": 10,
     "promotion_requires": "shadow_v090.promotion_research_targets",
     "automatic_promotion": false
+  },
+  "international_risk_a103": {
+    "stages": [
+      "advocacy",
+      "proposal",
+      "announced",
+      "effective",
+      "disruption",
+      "relief"
+    ],
+    "impacts": [
+      "none",
+      "limited",
+      "unresolved",
+      "material"
+    ],
+    "review_days": [
+      5,
+      10,
+      15
+    ],
+    "gate_status": {
+      "clear": "pass",
+      "watch": "pass",
+      "pending": "pending",
+      "exclude": "excluded"
+    },
+    "score_adjustment": false
   },
   "review_a102": {
     "baseline": "a4db58ebb52a2c8d58eb5eb61663eb649c1b9ed5",
