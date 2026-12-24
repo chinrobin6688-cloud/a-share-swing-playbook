@@ -1,4 +1,4 @@
-# 脱敏研究记录规范 · v1.0.2
+# 脱敏研究记录规范 · v1.0.3
 唯一自动数据写入目标：私有仓库 learning-data 分支。main永不由定时任务写入。采用UTF-8 JSON单文件追加，原记录不可覆盖。路径白名单：
 - data/signals/YYYY-MM-DD/0900.json、1000.json、1100.json、1330.json、1430.json、1830.json 或 weekend.json（按实际北京时间日期；盘中时点以计划轮次命名，不冒充准时）。
 - data/outcomes/YYYY-MM-DD/<observed-date>-<slot>.json（目录为原信号交易日，观测日与轮次确定；一个文件含该次全部可核成熟标签）。
@@ -51,4 +51,7 @@ outcome可附原交付/正式/隔夜/初筛/淘汰各组original_N/recovered_R/v
 - events 每项有事件ID、stage、impact、published_at（本次判断依据首次公开时间）、verified、official、conflict、sources、reason。stage 用 advocacy/proposal/announced/effective/disruption/relief 表示倡议、提案或调查、已公布待实施、生效、实际中断、解除复核。impact 用 none/limited/unresolved/material 表示无实质不利传导、关注、重要事实待核、明确重大不利。传言不作事实，可信重大未决线索保留 pending。记录辖区、业务链、敞口口径和期间、证据时区、生效或到期、下一复核、缓冲和解除依据。时间带时区，未知值为 null。relief 必须核 fully_resolved，部分解除拆分剩余影响；无法拆分则待核，已确认仍有重大影响部分仍排除。
 - data.audit 可记各级去重覆盖、升级与解除原因、待核和错漏。新证据按原追加协议记录，保留原决定，禁止写入账户信息。
 
-<!-- END DATA_SCHEMA v1.0.2 -->
+## A104 前瞻潜伏（兼容 schema_version=1，可选）
+data.boards[].forward_a104 可存公开事件ID、类别、来源索引、published_at、expected_window及已计价/反证/复核；data.stocks[].forward_a104 可存首次信号ID与时点、研判组（preheat/pullback/continuation）、原冻结资格、completed_session_anchor、5/10日收益、5日收盘涨停数、MA20偏离、等长窗口低点/归一振幅、近3/前5日均量、主营及业绩证据、催化窗口、逐项pass/fail/pending、阶段（pending/watch/confirmed/invalid）、confirm/invalid及next_check、来源与缺项。data.audit.forward_a104 可记50/30/20目标、独立深查实数及缺额、去重原分母、基线和影子组冻结代码及实际时点。outcome可附D+5/10/15行业超额、MAE、可核启动日期/耗时、独立模拟成本与可成交状态；无冻结模型只记观察收益。review可附覆盖、原分母、成熟/缺失/未到期、同池配对与回撤（有完整账本才报）。09:00及周末stocks仍空，只存原允许的公开方向和汇总。不回填旧记录、不开新写入路径、不存私人信息；仅核实仓库私有才按原白名单追加。
+
+<!-- END DATA_SCHEMA v1.0.3 -->

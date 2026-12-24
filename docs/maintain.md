@@ -58,3 +58,5 @@ v1.0.0 发布检查覆盖三入口版本、O1仅历史、波段模板和配置�
 v1.0.1 按 docs/a102-review.md 对照原始十项。核对 PARAMETERS.json 的 review_a102 与研究原文、试算工具、报告模板和生成入口。无实时数据的边界测试只验证实现，不宣称新规则有超额收益。
 
 v1.0.2 A103 以 docs/market.md、docs/research.md、templates/report.md 为准。离线 tools/opportunity.py 的交付、对照与影子计分输入 row 增加 as_of 和 international（对应 basic_risk_gate.checks.international_risk 的已核证据对象）。调用 effective_gate(row) 汇总既有 gate 与国际项，低层函数的 gates/risk_clear 须传汇总结果。旧样本按原版本复现。工具只核结构和状态，不联网，不代替人工核查来源、时点、重大性、对象及是否完整。用 python -B -m unittest discover -s tests 验证。
+
+v1.0.3 A104 发布核验：docs/research.md、templates/report.md、PARAMETERS.json 的 forward_a104 一致，盘前及周末范围不变，影子观察与原资格/J榜分离。运行构建和原全套离线测试，检查 A104 配置/入口/记录及原参数不变。初步观察不替代原样本外验证。

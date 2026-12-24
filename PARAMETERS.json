@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v1.0.2",
+  "version": "v1.0.3",
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,
@@ -675,6 +675,70 @@
       5,
       10,
       15
+    ]
+  },
+  "forward_a104": {
+    "baseline": "02051482761aab48a2e3ed1ba603ef3debea5d92",
+    "shadow_only": true,
+    "changes_formal_rules": false,
+    "changes_j_rank": false,
+    "changes_trade_permission": false,
+    "automatic_promotion": false,
+    "changes_schedule": false,
+    "research_effort_pct": {
+      "preheat": 50,
+      "pullback": 30,
+      "continuation": 20
+    },
+    "effort_measure": "unique_deep_checked_objects_target_not_quota",
+    "research_window_trading_days": [
+      5,
+      15
+    ],
+    "catalyst_max_trading_days": 15,
+    "preheat": {
+      "return_5d_pct_inclusive": [
+        -3,
+        5
+      ],
+      "return_10d_max_pct": 10,
+      "close_limit_up_count_5d": 0,
+      "ma20_deviation_pct_inclusive": [
+        -5,
+        5
+      ],
+      "higher_lows": true,
+      "narrower_range": true,
+      "shape_comparison_windows_days": [
+        3,
+        3
+      ],
+      "volume_recent_days": 3,
+      "volume_previous_nonoverlap_days": 5,
+      "volume_mean_relation": "strictly_less",
+      "real_direct_business_required": true,
+      "no_sustained_earnings_deterioration": true,
+      "new_verified_catalyst_required": true,
+      "missing_required": "pending"
+    },
+    "states": [
+      "pending",
+      "watch",
+      "confirmed",
+      "invalid"
+    ],
+    "confirmation": "moderate_volume_breakout_then_retest",
+    "priority_review_max_within_original": 3,
+    "preopen": "existing_direction_watch_only",
+    "weekend": "industry_news_only",
+    "outcome_days": [
+      5,
+      10,
+      15
+    ],
+    "initial_shadow_trading_days": [
+      20,
+      30
     ]
   }
 }
