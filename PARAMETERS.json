@@ -1,10 +1,12 @@
 {
   "schema_version": 1,
-  "version": "v1.1.0",
+  "version": "v1.1.1",
   "execution_v110": {
     "approved_by_user": true,
     "date": "2026-12-28",
     "recovery_completed_days": 1,
+    "us_trade_sensitive_exclude": true,
+    "prefer_domestic_and_autonomous": true,
     "tier_limits": {
       "green": { "max_candidates": 4, "risk_per_trade_pct": 1.0, "max_total_exposure_pct": 80 },
       "yellow": { "max_candidates": 2, "risk_per_trade_pct": 0.6, "max_total_exposure_pct": 50 },
