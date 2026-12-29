@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "v1.1.2",
+  "version": "v1.1.3",
   "execution_v110": {
     "approved_by_user": true,
     "date": "2026-12-28",
@@ -11,6 +11,9 @@
     "sector_flow_lookback_days": [3, 5],
     "require_outflow_to_inflow_mapping": true,
     "short_term_target_window_days": [1, 5],
+    "visual_cockpit_default": true,
+    "attach_fullscreen_html_cockpit": true,
+    "chart_first_minimal_prose": true,
     "tier_limits": {
       "green": { "max_candidates": 4, "risk_per_trade_pct": 1.0, "max_total_exposure_pct": 80 },
       "yellow": { "max_candidates": 2, "risk_per_trade_pct": 0.6, "max_total_exposure_pct": 50 },
