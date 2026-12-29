@@ -1,6 +1,44 @@
 {
   "schema_version": 1,
-  "version": "v1.0.3",
+  "version": "v1.1.0",
+  "execution_v110": {
+    "approved_by_user": true,
+    "date": "2026-12-28",
+    "recovery_completed_days": 1,
+    "tier_limits": {
+      "green": { "max_candidates": 4, "risk_per_trade_pct": 1.0, "max_total_exposure_pct": 80 },
+      "yellow": { "max_candidates": 2, "risk_per_trade_pct": 0.6, "max_total_exposure_pct": 50 },
+      "orange_non_e": { "max_candidates": 1, "risk_per_trade_pct": 0.25, "max_total_exposure_pct": 25 },
+      "limited_gray_proxy": { "max_candidates": 1, "risk_per_trade_pct": 0.25, "max_total_exposure_pct": 25 },
+      "red_or_e_or_full_gray": { "max_candidates": 0, "risk_per_trade_pct": 0.0, "max_total_exposure_pct": 0 }
+    },
+    "portfolio_caps": {
+      "max_single_stock_pct": 25,
+      "max_group_exposure_pct": 35,
+      "max_total_planned_risk_pct": 4.0
+    },
+    "stop_and_space": {
+      "fee_buffer_pct": 0.3,
+      "main_board_10cm": { "max_rp_pct": 6.5, "min_first_r": 1.5, "max_platform_width_pct": 15, "max_breakout_overshoot_pct": 4.5, "atr_stop_range": [1.2, 2.0] },
+      "growth_20cm": { "max_rp_pct": 8.0, "max_platform_width_pct": 22, "max_breakout_overshoot_pct": 6.5, "atr_stop_range": [1.5, 2.2] },
+      "min_gr_ratio": 2.0,
+      "hard_20pct_profit_cap": false,
+      "formal_new_high_E_enabled": true,
+      "formal_score_min": 75
+    },
+    "exit": {
+      "time_stop_no_profit_vs_sector_day": 5,
+      "time_stop_no_1r_day": 10,
+      "extend_beyond_day_20_if_above_ma10_and_profitable": true,
+      "partial_take_profit_fraction": [0.33, 0.5],
+      "trailing_stop": "max(original_stop, breakeven_with_fee, ma10_close, highest_close_minus_2atr)"
+    },
+    "entry_modes": ["09:30-10:00_pullback_low_gap", "14:30-14:55_breakout_confirm"],
+    "pyramiding_initial_fraction": [0.5, 0.6],
+    "dual_track_boards": ["track1_limit_up_hot", "track2_trend_no_limit_up"],
+    "industry_rank_top_pct": 40,
+    "force_10_stock_quota": false
+  },
   "cycle": {
     "start": "2026-12-17",
     "trading_days": 10,

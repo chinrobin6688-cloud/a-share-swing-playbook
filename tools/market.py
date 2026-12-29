@@ -23,7 +23,7 @@ class Snapshot:
     prior15: 'Snapshot | None' = None  # verified same-session snapshot 15 trading minutes ago
     clean_window: bool = False  # latest trigger precedes both samples, no observed relapse
 
-LIMIT = {'红':0,'橙':0,'灰':0,'黄':1,'绿':3}
+LIMIT = {'红': 0, '橙': 1, '受限灰': 1, '灰': 0, '黄': 2, '绿': 4}
 
 def value(x):
     try:
@@ -48,7 +48,7 @@ def emotion(s,w):
     return None if None in (w,down,up,prev) else True
 
 def raw(s, *, include_low=True):
-    """Use verified fields only. Never infer a safe state from partial evidence."""
+    """Use verified fields only. Separate core index missing ('灰') from count-only missing ('受限灰')."""
     if s is None:
         return '灰'
     w=value(s.breadth)
@@ -57,7 +57,8 @@ def raw(s, *, include_low=True):
     e=emotion(s,w)
     orange=(w is not None and w<=25) or e is True
     yellow=w is not None and w<50
-    missing=w is None or e is None
+    missing_core=False
+    missing_counts=(w is None or e is None)
     for bench, idx in enumerate((s.sh,s.all_share)):
         r,lo,p,m,old,peak=map(value,(idx.change,idx.low,idx.price,idx.ma,idx.old_ma,idx.peak))
         if lo is not None and r is not None and lo>r:
@@ -67,7 +68,7 @@ def raw(s, *, include_low=True):
         if any(x is not None and x<=Decimal('-1.5') for x in ((lo,r) if include_low else (r,))):
             orange=True
         p,m,old,peak=[x if x is not None and x>0 else None for x in (p,m,old,peak)]
-        missing |= None in (r,lo,p,m,old,peak)
+        missing_core |= None in (r,lo,p,m,old,peak)
         if p is not None and m is not None and p<=m:
             yellow=True
             if bench==1 and w is not None and w<50:
@@ -78,14 +79,35 @@ def raw(s, *, include_low=True):
                     return '红'
         if m is not None and old is not None and m<old:
             yellow=True
-    return '橙' if orange else '灰' if missing else '黄' if yellow else '绿'
+    if orange:
+        return '橙'
+    if missing_core:
+        return '灰'
+    if missing_counts:
+        return '受限灰'
+    return '黄' if yellow else '绿'
 
 def red_low(s):
-    return any(value(i.low) is not None and value(i.low)<=-3 for i in (s.sh,s.all_share))
+    return s is not None and any(value(i.low) is not None and value(i.low)<=-3 for i in (s.sh,s.all_share))
+
+def blocked_orange(s, *, earlier_alert=False):
+    """Orange states that strictly forbid new entries (extreme emotion E or prior red trigger)."""
+    if s is None:
+        return True
+    w=value(s.breadth)
+    if w is not None and not 0<=w<=100:
+        w=None
+    return bool(earlier_alert or s.earlier=='红' or red_low(s) or emotion(s,w) is True)
 
 def recovered_point(s):
+    if s is None:
+        return False
+    w=value(s.breadth)
+    sh_c, all_c = value(s.sh.change), value(s.all_share.change)
+    if None in (w, sh_c, all_c):
+        return False
     return (raw(s,include_low=False) in ('黄','绿') and not red_low(s)
-            and value(s.breadth)>=45 and min(value(s.sh.change),value(s.all_share.change))>-1)
+            and w>=45 and min(sh_c,all_c)>-1)
 
 def independent(s, *, earlier_alert=False):
     """One session only. A legacy untyped alert cannot certify a downgrade."""
@@ -107,15 +129,29 @@ def independent(s, *, earlier_alert=False):
     return '黄'
 
 def assess(now, completed, *, earlier_alert=False):
-    """Two independent completed sessions, including today only for post-close reviews."""
+    """v1.1.0: 1-day recovery window, orange non-E defensive trial (1), count-only gray proxy (1)."""
     current=independent(now,earlier_alert=earlier_alert)
-    last=[independent(s) for s in completed]
     if current=='红':
-        level='红'
-    elif current=='橙' or any(s in ('红','橙') for s in last):
-        level='橙'
-    elif len(last)!=2 or '灰' in last or current=='灰':
-        level='灰'
-    else:
-        level=current
-    return level, LIMIT[level]
+        return '红', 0
+    if current=='灰':
+        return '灰', 0
+    if current=='橙':
+        if blocked_orange(now, earlier_alert=earlier_alert) or (
+            now.prior15 is not None and (raw(now.prior15)=='红' or red_low(now.prior15) or now.prior15.earlier=='红')
+        ):
+            return '橙', 0
+        return '橙', LIMIT['橙']
+    if current=='受限灰':
+        return '受限灰', LIMIT['受限灰']
+    if not completed:
+        return '灰', 0
+    prev_level=independent(completed[-1])
+    if prev_level=='红':
+        return '橙', 0
+    if prev_level=='橙':
+        return '黄', LIMIT['黄']
+    if prev_level=='灰':
+        return '受限灰', LIMIT['受限灰']
+    if current=='绿' and prev_level=='受限灰':
+        return '黄', LIMIT['黄']
+    return current, LIMIT[current]

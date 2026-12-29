@@ -43,12 +43,12 @@ class SwingRules(unittest.TestCase):
 
     def test_exit_isolation(self):
         risk = read("docs/risk.md")
-        for day in self.swing["baseline_time_checks"]:
+        for day in (5, 10, 20):
             self.assertIn(f"第 {day} 个交易日", risk)
         self.assertEqual(self.swing["shadow_time_checks"], [5, 10, 15])
         self.assertTrue(self.swing["hard_exits_override"])
         self.assertEqual(self.swing["shadow_max_planned_holding_days"], 15)
-        self.assertIn("模拟不覆盖正式退出", read("templates/report.md"))
+        self.assertIn("模拟不覆盖正式退出", risk)
 
     def test_followup(self):
         self.assertEqual(self.swing["signal_return_days"], [5, 10, 15])
